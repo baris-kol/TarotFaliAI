@@ -1,7 +1,220 @@
 {
   "surum": 1,
-  "guncellendi": "2026-11-22T16:17:35Z",
+  "guncellendi": "2026-11-29T17:00:25Z",
   "donemler": [
+    {
+      "baslangic": "2026-11-30",
+      "bitis": "2026-12-06",
+      "uretildi": "2026-11-29T17:00:25Z",
+      "model": "gemini-3.6-flash",
+      "gokyuzu": {
+        "konumlar": {
+          "Güneş": {
+            "burc": "Yay",
+            "retro": false
+          },
+          "Merkür": {
+            "burc": "Akrep",
+            "retro": false
+          },
+          "Venüs": {
+            "burc": "Terazi",
+            "retro": false
+          },
+          "Mars": {
+            "burc": "Başak",
+            "retro": false
+          },
+          "Jüpiter": {
+            "burc": "Aslan",
+            "retro": false
+          },
+          "Satürn": {
+            "burc": "Koç",
+            "retro": true
+          },
+          "Uranüs": {
+            "burc": "İkizler",
+            "retro": true
+          },
+          "Neptün": {
+            "burc": "Koç",
+            "retro": true
+          },
+          "Plüton": {
+            "burc": "Kova",
+            "retro": false
+          }
+        },
+        "olaylar": [
+          {
+            "tarih": "2026-11-30",
+            "saat": "09:06",
+            "tur": "aci",
+            "metin": "Güneş–Satürn üçgen"
+          },
+          {
+            "tarih": "2026-11-30",
+            "saat": "17:13",
+            "tur": "gecis",
+            "metin": "Ay Başak burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-01",
+            "saat": "09:09",
+            "tur": "evre",
+            "metin": "Son Dördün, Başak 9°",
+            "evre": "Son Dördün"
+          },
+          {
+            "tarih": "2026-12-02",
+            "saat": "23:04",
+            "tur": "gecis",
+            "metin": "Ay Terazi burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-04",
+            "saat": "10:03",
+            "tur": "aci",
+            "metin": "Merkür–Jüpiter kare"
+          },
+          {
+            "tarih": "2026-12-04",
+            "saat": "11:12",
+            "tur": "gecis",
+            "metin": "Venüs Akrep burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-04",
+            "saat": "22:26",
+            "tur": "aci",
+            "metin": "Mars–Uranüs kare"
+          },
+          {
+            "tarih": "2026-12-05",
+            "saat": "07:35",
+            "tur": "gecis",
+            "metin": "Ay Akrep burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-06",
+            "saat": "11:33",
+            "tur": "gecis",
+            "metin": "Merkür Yay burcuna geçiyor"
+          }
+        ]
+      },
+      "burclar": {
+        "aries": {
+          "ad": "Koç",
+          "ozet": "Zihnini genişleten düşüncelerle günlük tempon arasındaki dengeyi kurarak ilerleyebilirsin.",
+          "genel": "Haftanın ilk gününde Güneş ile Koç'taki geri hareketli Satürn arasındaki uyum, uzun vadeli vizyonunu sağlam bir temele oturtmanı kolaylaştırabilir. Salı günü gerçekleşen Başak burcundaki Son Dördün ile birlikte günlük düzeninde uzun süredir biriken detayları ele alıp ayıklayabilirsin. Haftanın ilk yarısında temponu korurken Cuma gününe doğru yöneticin Mars'ın Uranüs ile oluşturduğu gerilimli açı aniden değişen planlara uyum sağlamanı gerektirebilir. Sabırsız davranmak yerine adımlarını sakince atmak işini kolaylaştıracaktır. Pazar günü Merkür'ün Yay burcuna geçişiyle birlikte ufkunu açan yeni konulara odaklanabilirsin.",
+          "askIliskide": "İlişkinde ortak gelecek hedeflerini konuşmak ve farklı bakış açılarına açık olmak bağınızı güçlendirebilir. Hafta sonuna doğru ani tepkiler vermek yerine sakin kalıp dinlemeyi seçmek, aranızdaki anlayışı artırabilir. Birlikte planladığınız seyahat ya da öğrenme süreçleri heyecan katabilir.",
+          "askYalniz": "Fikir paylaşımında bulunduğun ya da seninle aynı vizyonu paylaşan insanlarla etkileşime girebilirsin. Hafta sonuna doğru sürpriz karşılaşmalar zihninde yeni ufuklar açabilir. İletişimde aceleci davranmak yerine olayların kendi doğal akışında ilerlemesine izin vermek iyi gelebilir.",
+          "kariyer": "Günlük iş temponda biriken ayrıntıları hafta başında düzenlemek verimini belirgin biçimde artırabilir. Cuma günü çalışma ortamındaki beklenmedik gelişmeler karşısında esnek kalmak faydalı olur. Zihnindeki kapsamlı projeleri yapılandırmak ve fikirlerini netleştirmek için haftanın son günlerini değerlendirebilirsin.",
+          "saglik": "Haftanın yoğun temposunda dinlenme sürelerini aksatmamak zihinsel berraklığını korumana yardımcı olabilir. Bedensel hareketlerini gün içine dengeli dağıtmak haftanın sonuna doğru biriken stresi azaltabilir."
+        },
+        "taurus": {
+          "ad": "Boğa",
+          "ozet": "Ortaklaşa konularda derinleşirken günlük rutinlerini düzenleme fırsatı yakalayabilirsin.",
+          "genel": "Yeni haftaya başlarken odağın derin paylaşımlar ve ortaklaşa kaynaklar üzerine kayabilir. Pazartesi günü gökyüzündeki destekleyici etkiler, içsel bir olgunlukla hareket etmeni kolaylaştırıyor. Salı günü gerçekleşen Başak burcundaki Son Dördün, yaratıcı projelerinde ya da kişisel hedeflerinde neleri geride bırakman gerektiğini fark ettirebilir. Cuma günü yönetici gezegenin Venüs'ün Akrep burcuna geçişiyle ilişkilerindeki derinlik ve tutku beklentisi öne çıkabilir. Aynı gün gerçekleşen sert açılar, planlarında esneklik göstermen gerektiğini hatırlatıyor. Pazar gününden itibaren iletişim trafiğin yeni bir boyut kazanabilir.",
+          "askIliskide": "Birlikteliğinde samimiyet ve güven arayışı Cuma gününden itibaren belirginleşebilir. İletişimde güç savaşlarına girmek yerine duygularını şeffaflıkla paylaşmayı seçebilirsin. Birlikte geçireceğiniz baş başa vakitler bağınızı tazelemek için uygun bir atmosfer yaratabilir.",
+          "askYalniz": "Karşındaki kişilerden daha fazla ciddiyet ve derinlik beklediğin bir döneme giriyorsun. Hafta sonuna doğru tanışacağın kişilerle aranda güçlü bir çekim oluşabilir. Acele kararlar almadan önce karşı tarafın niyetlerini anlamaya zaman tanımak faydalı olabilir.",
+          "kariyer": "İş birliği yaptığın kişilerle finansal ya da stratejik detayları netleştirmek için uygun bir haftadasın. Cuma günü çalışma arkadaşlarınla olan ilişkilerde ani kararlar almaktan kaçınmak faydalı olur. Hafta sonuna doğru ortaklaşa projelerde yeni bir bilgi akışı hız kazanabilir.",
+          "saglik": "Zihnini meşgul eden düşüncelerden uzaklaşmak için akşam saatlerinde dinlenmeye zaman ayırabilirsin. Gün içindeki temponu aşırı zorlamadan kendi doğal ritminde kalmak enerjini korur."
+        },
+        "gemini": {
+          "ad": "İkizler",
+          "ozet": "İlişkilerinde açık ve dengeli bir iletişim kurarak zihinsel karmaşayı geride bırakabilirsin.",
+          "genel": "İkili ilişkiler ve ortaklıklar bu hafta zihnini en çok meşgul eden alanlar arasında yer alıyor. Pazartesi günü hedef ve planlarına daha kararlı adımlarla yaklaşabilirsin. Salı günü Başak burcunda beliren Son Dördün fazı, ev ve aile yaşamındaki gereksiz ayrıntıları ayıklama şansı veriyor. Cuma günü yöneticin Merkür ile Jüpiter arasındaki zorlayıcı açı, abartılı sözler vermeme konusunda bir uyarı sunuyor. Aynı gün akşam saatlerinde Mars ve Uranüs etkileşimiyle günlük temponda aniden gelişen durumlara rastlayabilirsin. Pazar günü Merkür'ün Yay burcuna yerleşmesiyle diyaloglarında çok daha net bir ifade biçimi yakalayabilirsin.",
+          "askIliskide": "Partnerinle konuşurken büyük kelimeler seçmek yerine duru ve net kalmayı seçebilirsin. Ortak kararlar alırken birbirinizin kişisel alanına saygı göstermek uyum yaratır. Hafta sonuna doğru açık yüreklilikle yapılacak sohbetler pürüzleri giderebilir.",
+          "askYalniz": "Yeni insanlarla bağ kurma isteğinin arttığı bir dönemden geçiyorsun. Cuma civarında tanıştığın kişilerin anlatılarına hemen kapılmak yerine zaman tanıyıp gözlemlemek yararlı olabilir. Hafta sonunda karşına çıkabilecek diyaloglar merakını uyandırabilir.",
+          "kariyer": "İş birliği yaptığın insanlarla yürüttüğün projelerde detayları dikkatle incelemek önem kazanıyor. Cuma günü yapacağın görüşmelerde yapabileceğinden fazlasını vaat etmek yerine gerçekçi sınırlarını koruyabilirsin. Pazar gününden itibaren yeni ortaklık fikirleri gündeme gelebilir.",
+          "saglik": "Zihinsel yoğunluğu azaltmak adına gün aralarında kısa nefes molaları vermek iyi gelebilir. Uyku ritmine özen göstererek gün içindeki bilgi akışını rahatça dengeleyebilirsin."
+        },
+        "cancer": {
+          "ad": "Yengeç",
+          "ozet": "Günlük akışını sadeleştirerek zihinsel ve bedensel dengeni koruyabilirsin.",
+          "genel": "Haftanın başlangıcında günlük sorumlulukların ve iş ortamındaki detaylar öne çıkabilir. Pazartesi günü gökyüzünün sunduğu istikrarlı etki, uzun vadeli hedeflerine yönelik plan yapmanı kolaylaştırır. Salı günü Başak burcunda gerçekleşen Son Dördün, yakın çevrenle olan diyaloglarında gereksiz kuruntuları geride bırakman gerektiğini anımsatabilir. Hafta ortasından itibaren ikili ilişkilerde daha uyumlu ve uzlaşmacı bir hava yakalayabilirsin. Cuma akşamı yaşanabilecek ani gelişmeler karşısında esnekliğini korumak faydalı olacaktır. Hafta sonu ise duygusal derinliğin artabilir.",
+          "askIliskide": "İletişimde küçük alınganlıkları büyütmemek ilişkinizin huzurunu korumanıza yardımcı olur. Hafta ortasında partnerinle ortak bir uyum yakalamak daha kolaylaşabilir. Birlikte vakit geçirirken günlük kaygıları dışarıda bırakmak bağınızı sağlamlaştırır.",
+          "askYalniz": "Günlük koşuşturmaca içinde ya da yakın çevrende ilgini çekecek detaylarla karşılaşabilirsin. Cuma gününden itibaren daha derin bağlar kurma isteğin öne çıkabilir. Kendini hemen kapatmak yerine gelişen olayları akışına bırakmak yararlı olabilir.",
+          "kariyer": "Tamamlanması gereken işleri sıraya koyarak hareket etmek haftanın ilk yarısında verimini artırır. Çalışma ortamındaki beklenmedik değişimlere karşı sakin kalıp çözüme odaklanmak gerekir. Hafta sonuna doğru finansal ya da stratejik planlarını yeniden yapılandırabilirsin.",
+          "saglik": "Günlük ritmini aşırı yüklenmelerden arındırmak zihinsel dinginlik sağlayacaktır. Akşam saatlerinde dinlenmeye zaman ayırmak ve stresi dışarıda bırakmak enerjini taze tutabilir."
+        },
+        "leo": {
+          "ad": "Aslan",
+          "ozet": "Yaratıcı projelerine odaklanırken günlük harcamalarında ve ilişkilerinde dengeyi koruyabilirsin.",
+          "genel": "Haftaya keyif aldığın konulara ve yaratıcı hedeflerine odaklanarak adım atıyorsun. Pazartesi günü yöneticin Güneş'in Satürn ile kurduğu destekleyici bağ, geleceğe yönelik planlarını sağlamlaştırabilir. Salı günü Başak burcundaki Son Dördün, bütçeni ve kişisel harcamalarını yeniden gözden geçirmene zemin hazırlıyor. Cuma günü Merkür'ün senin burcunda ilerleyen Jüpiter ile dik açısı, büyük resmi görürken küçük detayları atlamaman gerektiğini hatırlatıyor. Aynı gün Venüs'ün Akrep burcuna geçişiyle odağın daha çok ev yaşamına kayabilir. Hafta sonunda ise ikili diyaloglarında canlı bir hareketlilik gözlemleyebilirsin.",
+          "askIliskide": "İlişkinde neşeli ve tutkulu anlar öne çıkarken Cuma günü beklentilerini abartılı tutmaktan kaçınabilirsin. Partnerinle evine veya ortak geleceğine dair samimi sohbetler gerçekleştirebilirsin. Birbirinize göstereceğiniz anlayış aranızdaki duygusal bağı güçlendirecektir.",
+          "askYalniz": "Sosyal ortamlarda ya da hobilerinle ilgilenirken dikkatini çekecek insanlarla karşılaşabilirsin. Kendini anlatırken abartılı ifadeler yerine doğal halini öne çıkarman daha derin bir etki bırakır. Hafta sonuna doğru ortak zevklere sahip olduğun biriyle sohbet başlatabilirsin.",
+          "kariyer": "Yaratıcılık gerektiren işlerde yeteneklerini rahatça sergileyebileceğin bir süreçtesin. Salı günkü Son Dördün'ün etkisiyle bütçeni aşan lüks harcamalarını kontrol altına almak fayda sağlayabilir. Cuma günü büyük vaatlerde bulunmadan önce iş yükünü doğru tartmak önem taşıyor.",
+          "saglik": "Keyif aldığın uğraşlara vakit ayırarak zihinsel yorgunluğu üzerinden kolayca atabilirsin. Tempolu geçen saatlerin ardından sakin kalabileceğin alanlar yaratmak enerjini taze tutar."
+        },
+        "virgo": {
+          "ad": "Başak",
+          "ozet": "Yaşam alanını ve hedeflerini düzenlerken zihnini abartılı düşüncelerden arındırabilirsin.",
+          "genel": "Ev, aile ve içsel huzur konularının öne çıktığı bir haftaya başlıyorsun. Pazartesi günü gökyüzünün destekleyici açısı, ailevi sorumlulukları kolaylıkla üstlenmene imkan tanıyabilir. Salı günü senin burcunda gerçekleşen Son Dördün ile birlikte, artık sana hizmet etmeyen alışkanlıkları geride bırakma kararı alabilirsin. Cuma günü yöneticin Merkür'ün Jüpiter ile yapacağı gerilimli açı, iletişimde abartılı yorumlara açık olduğunu gösteriyor. Aynı gün Mars'ın Uranüs ile yapacağı açı, kariyer veya gelecek planlarında ani kararlardan kaçınmanı gerektiriyor. Pazar günü Merkür'ün Yay burcuna geçişiyle zihnin ev yaşamına odaklanabilir.",
+          "askIliskide": "Evinde huzur aradığın bu haftada partnerinle geçmiş konuları abartmadan konuşmak önem taşıyor. Cuma günü yaşanabilecek ani gerilimlerde sakin kalmak ilişkinin dengesini korur. Birlikte evinizle ilgilenmek bağınızı güçlendirmek için güzel bir fırsat olabilir.",
+          "askYalniz": "Yakın çevrenden veya aile kanalıyla yeni insanlarla diyalog kurma imkanı doğabilir. Karşındaki insanları mükemmeliyetçi gözlerle yargılamaktan kaçınmak akışı kolaylaştırır. Hafta sonuna doğru hislerini daha net kavramaya başladığını fark edebilirsin.",
+          "kariyer": "Kendi burcundaki Son Dördün, kişisel çalışma yöntemlerini ve iş projelerini sadeleştirmen gerektiğini gösteriyor. Cuma günü üstlerinle konuşurken abartılı ifadelerden kaçınıp somut verilere tutunmak faydalı olur. Ani gelişen iş değişikliklerine adapte olmak için esnekliğini koruyabilirsin.",
+          "saglik": "Zihninde biriken detaycı düşünceleri serbest bırakmak zihinsel olarak rahatlamanı sağlar. Günün sonunda sakin ortamda vakit geçirmek uyku kaliteni olumlu etkileyecektir."
+        },
+        "libra": {
+          "ad": "Terazi",
+          "ozet": "Kendini rahatça ifade ederken öz değerine odaklanabilir, ilişkilerinde dengeyi yakalayabilirsin.",
+          "genel": "Yakın çevrenle iletişiminin hız kazandığı ve kendi isteklerini berrak bir biçimde ifade ettiğin günlerden geçiyorsun. 30 Kasım Pazartesi günü Güneş ile Satürn arasındaki uyumlu görünüm, geleceğe yönelik niyetlerinde sağlam adımlar atma cesareti sunabilir. 1 Aralık Salı günü Başak burcunda şekillenen gökyüzü evresi, zihnini boş yere yoran ayrıntılardan arınmana imkan verebilir. Hafta ortasında Ay'ın senin burcuna geçmesiyle birlikte kişisel bakımına ve kendi ihtiyaçlarına zaman ayırabilirsin. 4 Aralık Cuma günü yöneticin Venüs'ün Akrep burcuna geçişiyle beraber odağın kendi değerlerine ve üretkenliğine kayabilir. 6 Aralık Pazar günü Merkür'ün burç değiştirmesi de zihinsel akışını ve yakın temalarını hareketlendirebilir.",
+          "askIliskide": "Haftanın ilk yarısında partnerinle paylaşacağın samimi sohbetler aranızdaki bağı güçlendirebilir. 4 Aralık Cuma gününden itibaren ilişkinizde derinlik ve güven ihtiyacı öne çıkabilir. Birbirinizin sınırlarına saygı duyarak ortak değerlerinizi yeniden keşfetmek ilişkinize huzur katabilir.",
+          "askYalniz": "Kendini rahat hissedebileceğin ortamlarda yeni insanlarla tanışma ihtimalin artabilir. 4 Aralık Cuma gününden sonra hayatına girmek isteyen kişilerin dürüstlüğüne ve samimiyetine daha fazla önem verebilirsin. Hafta sonu başlayabilecek diyaloglar keyifli düşüncelere kapı aralayabilir.",
+          "kariyer": "İletişim, anlaşmalar ve yazışmalar konusunda haftaya oldukça hareketli başlayabilirsin. Cuma günü Venüs'ün Akrep burcuna geçmesiyle bütçeni ve finansal hedeflerini yeniden düzenlemek isteyebilirsin. Cuma günü akşam saatlerindeki Mars-Uranüs karesi beklenmedik harcamalara işaret edebileceğinden planlarını esnek tutman faydalı olabilir.",
+          "saglik": "Günün yoğun temposunda zihinsel dinginliğini korumak için kendine kısa mola aralıkları yaratabilirsin. Çevrendeki gürültüden uzaklaşıp sakin kalmaya vakit ayırmak enerjini dengede tutmana destek verebilir."
+        },
+        "scorpio": {
+          "ad": "Akrep",
+          "ozet": "Kendi kaynaklarını düzenlerken ilişkilerinde daha tutkulu ve dengeli bir döneme geçebilirsin.",
+          "genel": "Maddi konular ve kendi öz değerin bu haftanın ana temasını oluşturuyor. Pazartesi günü Güneş'in kurduğu sağlam açı, bütçeni kontrol altına almanı kolaylaştırabilir. Salı günü Başak burcundaki Son Dördün'ün tamamlanmasıyla sosyal çevrendeki hedeflerini gözden geçirip sadeleştirebilirsin. Cuma günü Venüs'ün senin burcuna geçişiyle çekiciliğin ve ikili ilişkilerdeki etkin artıyor. Aynı gün yöneticin Mars'ın Uranüs ile yapacağı dik açı, ikili diyaloglarda anilikten kaçınman gerektiğini gösteriyor. Pazar gününden itibaren parasal meselelere çok daha geniş bir açıdan bakmaya başlayabilirsin.",
+          "askIliskide": "Cuma günü Venüs'ün senin burcuna yerleşmesiyle ilişkinde daha tutkulu bir akış başlayabilir. Ancak aynı gün iletişimde aceleci tepkiler vermeden sakinliğini koruman yararlı olur. Birbirinize zaman ayırıp ortak noktada buluşmak birlikteliğinize huzur katacaktır.",
+          "askYalniz": "Etrafındaki insanların ilgisini rahatça üzerine toplayabileceğin bir süreçtesin. Cuma gününden itibaren yaşamına dahil olabilecek kişiler sende belirgin izler bırakabilir. Karar verirken acele etmeyip karşı tarafı tanımaya zaman ayırmak doğru bir yaklaşım olur.",
+          "kariyer": "Gelir ve gider dengeni düzenlemek adına haftanın ilk günlerini değerlendirebilirsin. Cuma günü ortaklı işlerde ya da anlaşmalarda aniden gelişen durumlara karşı hazırlıklı ve esnek olmaya özen gösterebilirsin. Pazar gününden sonra finansal görüşmeler hareketlenebilir.",
+          "saglik": "Duygusal ve bedensel dengeni korumak için kendine özel sakin anlar ayırabilirsin. Gergin ortamlardan uzak durarak dinlenmeye öncelik vermek enerjini yüksek tutar."
+        },
+        "sagittarius": {
+          "ad": "Yay",
+          "ozet": "Güneş senin burcundayken hedeflerine odaklanıp abartılı vaatlerden kaçınarak ilerleyebilirsin.",
+          "genel": "Güneş'in senin burcundaki yolculuğu sürerken enerjin ve motivasyonun oldukça yüksek bir seviyede bulunuyor. Pazartesi günü Güneş ile Satürn arasındaki üçgen açı, kişisel projelerini sağlam bir temele oturtmana destek veriyor. Salı günü Başak burcundaki Son Dördün fazı, iş yaşamında yük olmaya başlayan ayrıntıları bırakman gerektiğini söylüyor. Cuma günü yöneticin Jüpiter ile Merkür arasındaki zorlu açı, büyük vaatler vermekten kaçınman uyarısını taşıyor. Cuma akşamı günlük rutindeki ani değişimlere uyum sağlaman gerekebilir. Pazar günü Merkür'ün Yay burcuna geçişiyle fikirlerini çok daha cesurca ifade edebilirsin.",
+          "askIliskide": "Kendi isteklerinle partnerinin beklentileri arasında denge kurmak bu dönemde önem kazanıyor. Cuma günü yapacağın konuşmalarda abartılı cümlelerden kaçınarak net kalabilirsin. Dürüst bir yaklaşım sergilemek ilişkinize olan güveni pekiştirecektir.",
+          "askYalniz": "Etrafa yaydığın yüksek canlılık sayesinde yeni insanları kolayca etkileyebilirsin. Cuma civarında tanışacağın kişilere dair hemen yüksek beklentiler oluşturmamak faydalı olur. Hafta sonu kendini ifade gücün arttıkça çekiciliğin de daha belirgin hale gelecektir.",
+          "kariyer": "Kişisel projelerini hayata geçirmek adına haftanın ilk günlerini verimli kullanabilirsin. İş hayatında verimsiz süreçleri elemek için Salı günkü Son Dördün aşamasını değerlendirebilirsin. Cuma günü üstlendiğin görevlerde gerçekçi planlar yaparak emin adımlarla ilerleyebilirsin.",
+          "saglik": "Zihinsel enerjini doğru odaklara yönlendirerek yorgunluğun önüne geçebilirsin. Gün içinde vereceğin kısa molalar haftayı daha dinç ve dengeli geçirmeni sağlar."
+        },
+        "capricorn": {
+          "ad": "Oğlak",
+          "ozet": "İç dünyanda dinlenmeye çekilirken uzun vadeli hedeflerini sağlamlaştırabilirsin.",
+          "genel": "Haftaya biraz daha iç dünyana yönelerek ve dinlenmeye ihtiyaç duyarak başlayabilirsin. Pazartesi günü Güneş'in yönetici gezegenin Satürn ile kurduğu olumlu temas, geçmişten getirdiğin tecrübeleri sağlam kararlara dönüştürmeni kolaylaştırır. Salı günü Başak burcundaki Son Dördün, uzak planların veya eğitim süreçlerinle ilgili fazlalıkları ayıklama şansı verir. Cuma günü Venüs'ün Akrep burcuna geçmesiyle birlikte arkadaş çevrenle olan ilişkilerin derinleşebilir. Aynı gün yaşanabilecek ani olaylar karşısında soğukkanlı kalman faydalı olacaktır. Pazar günü Merkür'ün burç değiştirmesiyle zihinsel olarak kabuğuna çekilip strateji yapabilirsin.",
+          "askIliskide": "İlişkinde daha sakin ve baş başa kalabileceğiniz ortamları tercih etmek iyi gelecektir. Cuma gününden itibaren arkadaş çevrenizle ortak etkinliklere katılabilir, bağınızı güçlendirebilirsiniz. Duygularını net bir dille paylaşmak aranızdaki mesafeleri tamamen kaldırır.",
+          "askYalniz": "Kendi kabuğunda kalmak istediğin bu günlerde aceleci adımlar atmaktan kaçınabilirsin. Cuma gününden itibaren arkadaş ortamlarında ya da sosyal gruplarda ilgini çekecek biriyle karşılaşabilirsin. Zaman tanıyarak ilerlemek daha sağlıklı sonuçlar verir.",
+          "kariyer": "Arka planda yürüttüğün projeleri yapılandırmak ve planlama yapmak için uygun bir dönemdesin. Salı günü işinle ilgili lüzumsuz ayrıntıları ayıklayarak zihnini rahatlatabilirsin. Cuma günü beklenmedik harcamalara veya değişen planlara karşı hazırlıklı olmak önem taşıyor.",
+          "saglik": "Zihnindeki yoğun düşünce trafiğini yavaşlatmak için uyku düzenine ekstra özen gösterebilirsin. Sakin aktivitelerle günün yorgunluğunu atmak içsel dengeni korumana yardımcı olur."
+        },
+        "aquarius": {
+          "ad": "Kova",
+          "ozet": "Gelecek hedeflerini gözden geçirirken yakın çevrenle diyaloglarında dengede kalabilirsin.",
+          "genel": "Sosyal çevrenin ve geleceğe dönük planlarının ön planda yer aldığı bir haftaya adım atıyorsun. Pazartesi günü Güneş ile yöneticin Satürn arasındaki yapıcı açı, organizasyonlarda sorumluluk üstlenmeni kolaylaştırabilir. Salı günü Başak burcundaki Son Dördün, ortaklaşa bütçe konularında gerekli düzenlemeleri yapman için imkan sunuyor. Cuma günü Venüs'ün Akrep burcuna geçmesiyle kariyer alanında daha görünür ve etkileyici bir duruş sergileyebilirsin. Aynı gün yaşanabilecek ani ev veya aile gelişmeleri karşısında soğukkanlılığını koruyabilirsin. Pazar günü sosyal iletişim trafiğinde belirgin bir hareketlenme yaşanabilir.",
+          "askIliskide": "Partnerinle arkadaş grubunuz içinde vakit geçirmek aranızdaki paylaşımı artırabilir. Cuma günü iş ve ev dengesini ayarlarken tepkilerini ölçülü tutmaya gayret edebilirsin. Karşılıklı hedefleri desteklemek ilişkinizdeki güven duygusunu tazeleyecektir.",
+          "askYalniz": "Arkadaş ortamlarında yeni iletişim hatları açmak için uygun bir haftadasın. Cuma gününden itibaren işinle bağlantılı sosyal mecralarda duruşunla öne çıkabilirsin. Karşına çıkan diyalogları değerlendirirken duygusal uyuma da dikkat edebilirsin.",
+          "kariyer": "Gelecek projelerini netleştirmek ve ekip çalışmalarını organize etmek için haftanın başı uygun bir zemin sunuyor. Cuma günü Venüs'ün kariyer alanına geçmesiyle üstlerinle diyalogların güçlenebilir. Ani gelişen durumlar karşısında kararlı tutumunu korumalısın.",
+          "saglik": "Zihinsel yoğunluğunu azaltmak için sakin uğraşlara zaman ayırmak sana iyi gelebilir. Gün içindeki hareket ritmini dengede tutarak akşam saatlerinde dinlenmeye zaman ayırabilirsin."
+        },
+        "pisces": {
+          "ad": "Balık",
+          "ozet": "Kariyer hedeflerini netleştirirken ikili ilişkilerde gerçekçi ve dengeli kalabilirsin.",
+          "genel": "Kariyerin, hedeflerin ve toplum içindeki duruşun haftanın temel odağını oluşturuyor. Pazartesi günü gerçekleşen Güneş-Satürn üçgeni, sorumluluklarını cesaretle üstlenip kalıcı kararlar almana destek veriyor. Salı günü Başak burcundaki Son Dördün, ilişkilerde işlevini yitirmiş pürüzleri geride bırakma imkanı tanıyor. Cuma günü yöneticin Jüpiter'in Merkür ile yaptığı zorlayıcı görünüm, iş yaşamında altı boş vaatler vermemen gerektiğini hatırlatıyor. Aynı gün Venüs'ün Akrep burcuna geçişiyle hayata bakışın derinlik kazanabilir. Pazar günü Merkür'ün Yay burcuna geçmesiyle kariyer odaklı görüşmeler ivme kazanabilir.",
+          "askIliskide": "İlişkinde Salı günkü Son Dördün etkisiyle birikmiş pürüzleri geride bırakabilirsin. Cuma günü diyaloglarında abartıdan uzak durarak duru bir iletişim seçebilirsin. Birlikte vizyonunuzu paylaşmak ve yeni fikirler konuşmak bağınızı sağlamlaştırır.",
+          "askYalniz": "Yeni insanlarla temas kurarken beklentilerini dengede tutmak bu haftanın anahtarı olabilir. Cuma gününden itibaren farklı şehirlerden veya kültürlerden kişilerle iletişim kurabilirsin. Hafta sonu diyaloglarında kendin gibi açık ve samimi kalmayı seçebilirsin.",
+          "kariyer": "Mesleki hedeflerinde sağlam adımlar atmak için haftanın başı oldukça elverişli. Cuma günü gerçekleşen Merkür-Jüpiter açısı nedeniyle üstlerine yapabileceğinden fazla söz vermemek yararlı olur. Pazar gününden itibaren sözleşmeler ve iş konuşmaları hız kazanabilir.",
+          "saglik": "Zihninde biriken sorumluluk kaygılarını dinlenme saatlerine taşımamaya özen gösterebilirsin. Uyku ritmini koruyarak gün içinde kısa nefes araları vermek zihinsel berraklığı destekler."
+        }
+      }
+    },
     {
       "baslangic": "2026-11-23",
       "bitis": "2026-11-29",
@@ -212,213 +425,6 @@
           "askYalniz": "Geçmişten gelen veya ailevi süreçleri netleştirdikten sonra yeni adımlar atmak isteyebilirsin. Hafta sonu sıcak bir ortamda ilgini çekecek biriyle tanışma ve samimi sohbet etme ihtimalin bulunuyor.",
           "kariyer": "Ev ve iş hayatın arasındaki dengeyi oturtmak adına 24 Kasım Dolunayı önemli bir ışık tutuyor. Perşembe sonrasında ortaklaşa işlerde, sözleşmelerde ve diyaloglarda detaylara daha fazla özen göstermek gerekebilir.",
           "saglik": "Evinde geçireceğin sakin saatler zihinsel olarak tazelenmene imkan verir. Karmaşadan uzak kalarak dingin bir ritim tutturmak enerjini verimli şekilde korumanı sağlayacaktır."
-        }
-      }
-    },
-    {
-      "baslangic": "2026-11-16",
-      "bitis": "2026-11-22",
-      "uretildi": "2026-11-15T15:39:57Z",
-      "model": "gemini-3.6-flash",
-      "gokyuzu": {
-        "konumlar": {
-          "Güneş": {
-            "burc": "Akrep",
-            "retro": false
-          },
-          "Merkür": {
-            "burc": "Akrep",
-            "retro": false
-          },
-          "Venüs": {
-            "burc": "Terazi",
-            "retro": false
-          },
-          "Mars": {
-            "burc": "Aslan",
-            "retro": false
-          },
-          "Jüpiter": {
-            "burc": "Aslan",
-            "retro": false
-          },
-          "Satürn": {
-            "burc": "Koç",
-            "retro": true
-          },
-          "Uranüs": {
-            "burc": "İkizler",
-            "retro": true
-          },
-          "Neptün": {
-            "burc": "Koç",
-            "retro": true
-          },
-          "Plüton": {
-            "burc": "Kova",
-            "retro": false
-          }
-        },
-        "olaylar": [
-          {
-            "tarih": "2026-11-16",
-            "saat": "09:24",
-            "tur": "aci",
-            "metin": "Mars–Jüpiter kavuşum"
-          },
-          {
-            "tarih": "2026-11-17",
-            "saat": "14:48",
-            "tur": "evre",
-            "metin": "İlk Dördün, Kova 25°",
-            "evre": "İlk Dördün"
-          },
-          {
-            "tarih": "2026-11-18",
-            "saat": "00:20",
-            "tur": "gecis",
-            "metin": "Ay Balık burcuna geçiyor"
-          },
-          {
-            "tarih": "2026-11-18",
-            "saat": "12:39",
-            "tur": "aci",
-            "metin": "Güneş–Jüpiter kare"
-          },
-          {
-            "tarih": "2026-11-19",
-            "saat": "20:49",
-            "tur": "aci",
-            "metin": "Güneş–Mars kare"
-          },
-          {
-            "tarih": "2026-11-20",
-            "saat": "08:52",
-            "tur": "gecis",
-            "metin": "Ay Koç burcuna geçiyor"
-          },
-          {
-            "tarih": "2026-11-22",
-            "saat": "10:23",
-            "tur": "gecis",
-            "metin": "Güneş Yay burcuna geçiyor"
-          },
-          {
-            "tarih": "2026-11-22",
-            "saat": "13:10",
-            "tur": "gecis",
-            "metin": "Ay Boğa burcuna geçiyor"
-          }
-        ]
-      },
-      "burclar": {
-        "aries": {
-          "ad": "Koç",
-          "ozet": "İçsel coşkunu yaratıcı projelere ve derin bağlara dönüştürebileceğin hareketli bir haftadasın.",
-          "genel": "Pazartesi günü yönetici gezegenin Mars'ın Jüpiter ile kurduğu yakınlık, yaratıcı alanlarda ve sevinç duyduğun konularda cesaretini artırıyor. Hafta ortasında Salı günkü Kova İlk Dördün'ü sosyal çevrenle ilgili net adımlar atmanı isteyebilir. Perşembe günü Güneş ile Mars arasındaki gerilimli açı, başkalarıyla paylaştığın kaynaklar veya duygusal yakınlık konularında sabırlı kalmanı gerektiriyor. Cuma günü Ay'ın senin burcuna geçişiyle kişisel ivmen belirginleşirken kendi isteklerine odaklanabilirsin. 22 Kasım Pazar günü Güneş'in Yay burcuna geçmesiyle birlikte ufkunu genişletme arzun öne çıkıyor.",
-          "askIliskide": "Sevgilinle birlikte heyecan duyacağınız ortak planlar yapmak aranızdaki bağı güçlendirebilir. Hafta ortasındaki gerilimlerde tepkilerini sakinlikle dengelemeyi seçebilirsin. Pazar gününe doğru daha özgür ve ferah bir paylaşım zemini bulabilirsin.",
-          "askYalniz": "Yaratıcılığının ve canlılığının yüksek olduğu hafta başında dikkatleri üzerine çekmen oldukça kolay. Sosyal ortamlarda ya da hobilerin etrafında tanışacağın kişilerle hızlı bir çekim oluşabilir. Hafta sonuna doğru yaklaşırken daha coşkulu ve açık bir iletişim kurabilirsin.",
-          "kariyer": "Pazartesi günü cesur fikirlerini görünür kılmak isteyebilirsin. Perşembe günü bütçe veya ortaklaşa yürütülen işlerde ani kararlar vermekten kaçınmak fayda sağlar. Pazar gününden itibaren yeni eğitimler, vizyoner projeler ve uzun vadeli hedefler için daha elverişli bir zemin bulabilirsin.",
-          "saglik": "Haftanın ilk günlerinde yüksek enerji temposunu dengeli bir hareket rutiniyle yönetebilirsin. Hafta ortasındaki yoğunluğu akşam saatlerinde zihnini sakinleştirerek tamamlamak uykuna katkı sağlar."
-        },
-        "taurus": {
-          "ad": "Boğa",
-          "ozet": "İlişkilerde dengeyi gözetirken günlük hayatının akışını ve ortaklaşa konuları düzenleme zamanı.",
-          "genel": "Haftaya yuva ve aile konularındaki hareketlilikle başlıyorsun. Salı günü gerçekleşen Kova İlk Dördün'ü, geleceğe dair hedeflerinle günlük sorumlulukların arasında bir karar noktası getirebilir. Çarşamba günü Ay Balık burcuna ilerlerken dostlarınla paylaşımda bulunmak zihnini rahatlatabilir. Perşembe günü Güneş ile Mars arasındaki kare açı, ikili ilişkilerde veya ev içi ortak kararlarda bir anlık sertlik yaratabilir. 22 Kasım Pazar günü Güneş'in Yay burcuna geçişiyle odağın daha derin paylaşımlara ve finansal dengelere kayıyor.",
-          "askIliskide": "Birlikte yaşadığınız alanlarda ya da ortak kararlarda esnek kalabilmek ilişkinize huzur getirecektir. Hafta ortasında partnerinin ihtiyaçlarına kulak verirken kendi sınırlarını korumayı unutmamalısın. Pazar gününden itibaren aranızdaki duygusal bağ daha samimi bir nitelik kazanabilir.",
-          "askYalniz": "Yakın çevrendeki insanlarla iletişim kurarken kendi değerlerinden ödün vermeden ilerleyebilirsin. İş ya da günlük koşturmaca arasında tanışacağın birisiyle sakin ama kalıcı bir diyalog başlayabilir. Hafta sonuna doğru yüzeysel sohbetler yerine samimi paylaşımları tercih edebilirsin.",
-          "kariyer": "Salı günü kariyerinde belirginleşen bir netlik, üstlendiğin sorumlulukları yeniden sıralamanı sağlayabilir. Günlük çalışma düzeninde yönetici gezegenin Venüs'ün getirdiği uyum sayesinde işlerini daha rahat tamamlayabilirsin. Pazar günü başlayan süreç, bütçeni ve ortaklaşa kaynakları incelemek için zemin hazırlar.",
-          "saglik": "Günlük koşturmacanın getirdiği yorgunluğu dinlenme sürelerini uzatarak dengeleyebilirsin. Akşam saatlerinde zihnini gündelik kaygılardan arındırmak genel iyilik haline katkı sunar."
-        },
-        "gemini": {
-          "ad": "İkizler",
-          "ozet": "Günlük ritmini düzenleyip detayları toparlarken haftanın sonuna doğru ilişkilerde odağın netleşebilir.",
-          "genel": "Pazartesi günü yakın çevrenle sürdürdüğün diyaloglar ve düşünce paylaşımları oldukça canlı başlayabilir. Salı günü Kova burcundaki İlk Dördün açısı, geleceğe dönük planlarında ve öğrenme süreçlerinde net adımlar atmanı kolaylaştırıyor. Hafta ortasında çalışma ortamındaki detaylar ve üstlendiğin görevler zamanının büyük kısmını alırken tempon yükselebilir. Perşembe günü Güneş ile Mars arasında şekillenen kare açı, aceleci kararlar almaktan kaçınmanı ve zihinsel sakinliğini korumanı hatırlatıyor. Cuma günü çevrenle temas kurmak düşüncelerini tazeleyebilir. Pazar günü Güneş'in Yay burcuna geçişiyle odağın tamamen ikili ilişkilere ve ortak yürüttüğün işlere kayıyor.",
-          "askIliskide": "Birlikte zaman geçirirken günlük koşturmacanın gerilimini ilişkinize yansıtmamaya özen gösterebilirsin. Haftanın son günlerinde Güneş'in karşıt burcuna ilerlemesiyle partnerinle birbirinize zaman ayırmak aranızdaki bağı belirgin şekilde kuvvetlendirecektir. İletişimde yapıcı bir dil kullanmak anlayışı artırır.",
-          "askYalniz": "Günlük hayatın akışı içinde sürpriz tanışmalar gündeme gelebilir. Hafta başında zihinsel uyum yakaladığın kişilerle sohbetler başlatabilir, ortak zevkleri keşfedebilirsin. Haftanın son günü itibarıyla ikili ilişkiler alanın hareketlendiği için karşına yeni seçenekler çıkabilir.",
-          "kariyer": "Çalışma masanda biriken işleri hafta boyunca planlı bir şekilde tamamlayabilirsin. Perşembe günü iş arkadaşlarınla iletişimde ani tepkiler vermek yerine sakin kalmayı seçebilirsin. Haftanın kapanışında yeni ortaklıklar veya sözleşmeler üzerine düşünmek için uygun koşullar oluşabilir.",
-          "saglik": "Zihinsel hareketliliğin yüksek olduğu bu günlerde bedenini dinlendirecek kısa molalar vermek sana oldukça iyi gelecektir. Akşam saatlerinde dinlenme ritmini korumak ve uyku öncesinde ekranlardan uzak kalmak zihnini yatıştırmanı kolaylaştırır."
-        },
-        "cancer": {
-          "ad": "Yengeç",
-          "ozet": "Duygusal derinliğini yaratıcı alanlara yansıtırken haftanın kapanışıyla birlikte günlük düzenine odaklanabilirsin.",
-          "genel": "Pazartesi günü bütçen veya öz değer alanınla ilgili konularda cesur adımlar atarak haftaya başlayabilirsin. Salı günü Kova burcundaki İlk Dördün, ortaklaşa paylaşımlar ve birikimler konusunda net bir karar almanı kolaylaştırabilir. Çarşamba günü yönetici planetin Ay'ın Balık burcuna geçmesi duygusal hassasiyetini ve sezgilerini yükseltiyor. Perşembe günü Güneş ve Mars arasındaki sert açı, keyif aldığın işler ile bütçen arasındaki hassas dengeyi korumanı gerektiriyor. Cuma günü temposu artan günler zihnine hareket getiriyor. Pazar günü Güneş'in Yay burcuna geçişiyle birlikte günlük sorumluluklarına ve çalışma rutinine tamamen yöneliyorsun.",
-          "askIliskide": "Sevdiğin kişiye karşı duygularını açıkça ifade etmek aranızdaki samimiyeti artırabilir. Hafta ortasında beklentilerini dile getirirken kırıcı olmamaya dikkat etmen huzuru korur. Pazar gününden itibaren birlikte günlük rutinlerinizi planlamak ilişkinize keyif katabilir.",
-          "askYalniz": "Kendini rahatça ifade edebildiğin bu dönemde hobilerin vasıtasıyla yeni insanlarla karşılaşabilirsin. Çarşamba günü duygusal olarak daha açık ve sezgisel bir yaklaşım benimseyebilirsin. Haftanın sonuna doğru yaklaşırken beklentilerinde daha gerçekçi adımlar atabilirsin.",
-          "kariyer": "Bütçeni yönetirken Pazartesi günkü cesur etkileri temkinle harmanlaman faydalı olur. Hafta ortasında yaratıcı projelerini öne çıkarabilir ve işlerinde fark yaratabilirsin. Haftanın son gününden itibaren çalışma ortamındaki düzeni yenilemek ve verimliliğini artırmak için adımlar atabilirsin.",
-          "saglik": "Gün içindeki duygusal dalgalanmaları açık havada yavaş yürüyüşler yaparak dengeleyebilirsin. Hafta sonuna doğru dinlenme ritmine özen göstermek haftalık enerjini yenilemene yardımcı olur."
-        },
-        "leo": {
-          "ad": "Aslan",
-          "ozet": "Kendini gösterme arzunla ev yaşamın arasında denge kurup haftanın kapanışında yaratıcılığını öne çıkarabilirsin.",
-          "genel": "Pazartesi günü burcundaki Mars ve Jüpiter kavuşumu sana yüksek bir hareketlilik ve özgüven kazandırıyor. Salı günü karşıt burcun Kova'daki İlk Dördün, ikili ilişkilerde netleşme ihtiyacını belirgin bir şekilde getirebilir. Çarşamba ve Perşembe günleri yönetici gezegenin Güneş'in Jüpiter ve Mars ile oluşturduğu kare açılar, ailevi konular ile kişisel isteklerin arasında gerilim yaratabilir; sakin kalmak önem kazanıyor. Cuma günü Ay Koç burcuna geçtiğinde içsel enerjin tekrar yükseliyor. Pazar günü Güneş'in Yay burcuna ilerlemesiyle aşka, yaratıcılığa ve hayattan keyif almaya odaklandığın bir evre başlıyor.",
-          "askIliskide": "İkili ilişkilerde kendi isteklerini vurgularken partnerinin ihtiyaçlarını da göz önünde bulundurabilirsin. Hafta ortasındaki gerginliklerde aşırı tepkiler vermekten kaçınmak aradaki bağı korur. Pazar gününden itibaren ilişkinize eğlence ve neşe katacak adımlar atabilirsiniz.",
-          "askYalniz": "Haftanın ilk günlerinde güçlü bir çekim gücüne sahipsin ve çevrendekilerin dikkatini rahatça çekebilirsin. Hafta ortasında benmerkezci duruşlardan uzak durarak daha sağlıklı diyaloglar geliştirebilirsin. Pazar gününden sonra romantik tanışmalar için canlı bir dönem başlıyor.",
-          "kariyer": "İnisiyatif alma ve liderlik etme arzun Pazartesi günü üst seviyeye çıkabilir. Ancak Perşembe günkü açılar altında üstlerinle veya ailevi sorumluluklarınla çatışmamaya gayret edebilirsin. Pazar gününden sonra yaratıcı projelerde ve yeteneklerinin sergileneceği alanlarda öne çıkabilirsin.",
-          "saglik": "Temponun çok yüksek olduğu bu haftada aşırı yüklenmelerden kaçınarak bedenini özenle koruyabilirsin. Gün içinde kısa dinlenme aralıkları vermek zihinsel berraklığını sürdürmene destek olur."
-        },
-        "virgo": {
-          "ad": "Başak",
-          "ozet": "Yakın çevrenle iletişimi güçlendirirken haftanın kapanışıyla birlikte yuva ve aile konularına zaman ayırabilirsin.",
-          "genel": "Pazartesi günü iç dünyanda biriken fikirleri ve zihinsel projeleri olgunlaştırmak isteyebilirsin. Salı günü Kova burcundaki İlk Dördün açısı, günlük alışkanlıklarını veya çalışma ortamındaki bir konuyu netleştirmeni sağlayabilir. Çarşamba ve Perşembe günleri Güneş'in sert açıları, yakın çevrenle veya kardeşlerinle yürüttüğün diyaloglarda yanlış anlaşılmalara zemin hazırlayabilir. Yönetici gezegenin Merkür Akrep burcundayken araştırmacı ve detaycı yapın iyice belirginleşiyor. Cuma günü günlük tempon hareket kazanabilir. Pazar günü Güneş'in Yay burcuna geçişiyle odağın tamamen evine, ailene ve içsel huzuruna kayıyor.",
-          "askIliskide": "İletişimde detaylara fazla takılmak yerine büyük resmi görmeyi deneyebilirsin. Hafta ortasında partnerinle yapacağın konuşmalarda yapıcı bir tutum sergilemek aradaki güveni artırır. Pazar gününden itibaren evinizde huzurlu bir ortam yaratmaya odaklanabilirsiniz.",
-          "askYalniz": "İletişim trafiğinin yoğun olduğu bu dönemde düşüncelerini paylaşabileceğin kişilerle tanışabilirsin. Yakın çevrenden birinin aracılığıyla başlayan bir diyalog derinleşebilir. Haftanın sonuna doğru yalnız kalıp duygularını tartmak sana daha iyi gelebilir.",
-          "kariyer": "Zihinsel verimliliğinin yüksek olduğu bir haftadasın ancak Perşembe günü yazışmalarda ve konuşmalarda daha özenli hareket edebilirsin. Fikirlerini net ve sakin ifade etmek işlerini kolaylaştırır. Pazar gününden sonra çalışma temponu evden veya daha sakin ortamlardan sürdürmeyi tercih edebilirsin.",
-          "saglik": "Yoğun düşünce trafiği zihnini yorabileceği için akşam saatlerinde zihnini boşaltacak huzurlu aktiviteler yapabilirsin. Uyku kalitene özen göstermek haftalık enerjini korumana büyük yardımcı olur."
-        },
-        "libra": {
-          "ad": "Terazi",
-          "ozet": "Öz değerini ve kaynaklarını güçlendirirken haftanın kapanışında yakın çevrenle olan iletişimin hız kazanabilir.",
-          "genel": "Pazartesi günü sosyal çevrende ve gelecek planlarında oldukça enerjik bir akışla haftaya başlıyorsun. Salı günü Kova burcunda şekillenen İlk Dördün, yaratıcı bir projede veya romantik bir konuda netleşme getirebilir. Burcunda ilerleyen yönetici gezegenin Venüs, çevrene zarafet ve uyum yaymanı sağlıyor. Perşembe günü Güneş ile Mars arasındaki kare açı, finansal konularda veya arkadaş çevrenle yapacağın harcamalarda temkinli adımlar atmanı gerektirebilir. Cuma günü günlük hareketliliğin artıyor. Pazar günü Güneş'in Yay burcuna geçmesiyle birlikte öğrenme, yazışma ve yakın çevre ilişkilerin ön plana çıkıyor.",
-          "askIliskide": "Kişisel çekiminin yüksek olduğu bu süreçte partnerinle uyumlu bir akış yakalayabilirsin. Hafta ortasında arkadaş grubu içindeki harcamalar veya planlar nedeniyle yaşanabilecek gerilimleri sakinlikle çözebilirsin. Pazar gününden sonra daha çok konuşup paylaşacağınız bir dönem başlıyor.",
-          "askYalniz": "Venüs'ün burcundaki duruşu çevrendekilerin ilgisini üzerine çekiyor. Sosyal etkinliklerde ya da arkadaş ortamlarında yeni biriyle tanışma ihtimalin yüksek. Haftanın sonuna doğru zihinsel olarak seni besleyen insanlara yönelmek isteyebilirsin.",
-          "kariyer": "Gelecek hedeflerin doğrultusunda adımlar atarken bütçe dengeni korumaya özen göstermelisin. Perşembe günü gruplarla yapılan işlerde fikir ayrılıklarına karşı esnek kalabilirsin. Pazar günü Güneş'in Yay burcuna geçişiyle birlikte yeni anlaşmalar ve iletişim odaklı projeler ivme kazanabilir.",
-          "saglik": "Kendine zaman ayırmak ve bedeninin ritmine saygı duymak enerjini yükseltir. Gün içindeki tempo değişimlerinde dengede kalabilmek için sakin nefes alıp verme rutinlerine odaklanabilirsin."
-        },
-        "scorpio": {
-          "ad": "Akrep",
-          "ozet": "Kendi duruşunu ve hedeflerini ön plana çıkarırken dönemin sonuna doğru bütçeni düzenlemeye geçebilirsin.",
-          "genel": "Haftaya başlarken yönetici gezegenin Mars'ın Jüpiter ile kurduğu ortaklık, iş hayatında ve toplumsal rolünde güçlü bir cesaret hissettirebilir. Salı günü Kova burcundaki İlk Dördün hamlesi, aile içi beklentiler ile iş yaşamın arasında bir denge arayışı doğuruyor. Güneş kendi burcunda ilerlerken Perşembe günkü Güneş ve Mars gerilimi, kişisel isteklerin ile üstlendiğin sorumluluklar arasında bocalama yaratabilir; bu baskıyı sabırla yönetmeyi deneyebilirsin. Cuma günü Ay'ın Koç seyrine geçişiyle günlük işlerin hız kazanıyor. Pazar günü Güneş'in Yay burcuna yerleşmesi ise odağını kazançlarına ve kişisel kaynaklarına kaydırıyor. Bu süreçte yapıcı davranmak uzun vadeli adımlarını destekler.",
-          "askIliskide": "Yoğun tempon nedeniyle partnerinle arandaki iletişime ekstra özen göstermen gerekebilir. Perşembe günkü hassasiyetlerde kırıcı olmaktan kaçınıp empatiyi seçtiğinde aranızdaki bağı koruyabilirsin. Hafta sonu daha huzurlu ve güvende hissettiren paylaşımlar yaşanabilir.",
-          "askYalniz": "Güçlü karizman ve kararlı tutumunla çevrenin dikkatini çektiğin günlerden geçiyorsun. İş ortamından ya da sosyal duruşundan etkilendiğin biriyle diyalog başlayabilir. Hafta sonuna doğru ne istediğini bilerek acele etmeden adım atmayı seçebilirsin.",
-          "kariyer": "Pazartesi günü mesleki alanındaki iddialı adımlarınla dikkat çekebilirsin. Perşembe günü otorite figürleriyle yaşanabilecek çekişmelerde sakin kalmak ve profesyonel çizgiyi korumak sana kazandırır. Pazar gününden itibaren emeklerinin karşılığını almak üzere bütçene odaklanabilirsin.",
-          "saglik": "Yoğun duygusal ve zihinsel temponun ardından gün sonunda zihnini boşaltacak sakin aktivitelere alan açabilirsin. Uyku kaliteni artırmak haftalık direncini gözle görülür şekilde destekler."
-        },
-        "sagittarius": {
-          "ad": "Yay",
-          "ozet": "İç dünyanda demlenen fikirlerle hazırlanıp haftanın kapanışında kendi burç dönemine coşkuyla adım atabilirsin.",
-          "genel": "Pazartesi günü yönetici gezegenin Jüpiter'in Mars ile kavuşumu ufkunu genişletme ve yeni şeyler öğrenme arzunu oldukça coşturuyor. Salı günü Kova burcundaki İlk Dördün açısı, zihninde olgunlaşan bir düşünceyi uygulamaya geçirmeni isteyebilir. Hafta ortasında Güneş'in Jüpiter ile yapacağı kare açı, büyük beklentilerin yarattığı zihinsel yorgunluğa işaret ediyor; adımlarını ölçülü atabilirsin. Cuma günü Ay Koç burcuna ilerlediğinde yaratıcılığın ve yaşama sevincin belirgin şekilde artıyor. Pazar günü Güneş'in senin burcuna geçmesiyle kişisel yıl döngün başlıyor ve hayatında taze bir dönem açılıyor.",
-          "askIliskide": "Hafta boyunca içsel alanında yaşadığın dönüşümleri partnerinle paylaşmak anlayışı artırır. Hafta ortasında beklentilerini abartmamaya özen göstererek ilişkinin doğal akışını koruyabilirsin. Pazar gününden itibaren ilişkiye yön veren taraf sen olacaksın.",
-          "askYalniz": "İçe dönük geçirdiğin günlerin ardından haftanın sonuna doğru enerjin tamamen dışa dönüyor. İnançlarını ve hayat görüşünü paylaştığın kişilerle ilgi çekici temaslar kurabilirsin. Pazar gününden sonra kendi burç döneminin başlamasıyla çekim gücün yükseliyor.",
-          "kariyer": "Uzun vadeli projeler ve vizyoner fikirler üzerinde çalışmak için hafta başı dinamik bir zemin sunuyor. Perşembe gününe kadar olan süreçte aşırı iyimser kararlar vermek yerine detayları kontrol etmek faydalı olur. Pazar günü Güneş burcuna geçtiğinde projelerini cesaretle sergileyebilirsin.",
-          "saglik": "Zihinsel olarak aşırı uyarılma yaşadığın günlerde doğada sakince zaman geçirmek sana iyi gelebilir. Haftayı tamamlamadan önce bedeni dinlendirmek yeni döneme taze bir başlangıç yapmanı sağlar."
-        },
-        "capricorn": {
-          "ad": "Oğlak",
-          "ozet": "Geleceğe dair hedeflerini gözden geçirirken dönemin son günlerinde kendi alanına çekilip dinlenebilirsin.",
-          "genel": "Pazartesi günü ortak kazançlar veya paylaşımlar konusunda hareketli bir başlangıç söz konusu. Salı günü Kova burcundaki İlk Dördün, bütçen ve kişisel harcamaların hususunda somut kararlar almanı gerektirebilir. Hafta ortasında arkadaş gruplarınla diyalogların artarken, Perşembe günkü Güneş ve Mars gerilimi sosyal ortamlar ile harcama dengen arasında ince bir çizgi çekebilir. Yönetici gezegenin Satürn Koç burcunda geri hareketindeyken ev ve aileye dair işlerde temkinli ilerlemek fayda sağlar. Cuma günü temposu değişen gökyüzünün ardından Pazar günü Güneş Yay burcuna geçiyor. Böylece iç dünyana dönme ve enerjini toplama dönemi başlıyor. Bu dinginlik zihnini tazelemene katkı sunabilir.",
-          "askIliskide": "Sevgilinle birlikte sosyal çevreniz içinde keyifli zaman geçirebilirsiniz. Hafta ortasında arkadaş ortamlarında çıkabilecek fikir ayrılıklarını hoşgörüyle karşılaman gerekebilir. Hafta sonundan itibaren ise baş başa kalacağınız sakin anların tadını çıkarabilirsiniz.",
-          "askYalniz": "Kalabalık gruplar veya yeni girdiğin topluluklar içinde sana hitap eden biriyle karşılaşma şansın var. Ancak Perşembe günü hissettiğin acelecilikle hareket etmek yerine akışı izlemek yararlı olabilir. Dönem biterken kendinle kalmak ve ne istediğini tartmak iyi gelecektir.",
-          "kariyer": "Ekip çalışmaları ve uzun vadeli planlar açısından verimli adımlar atabilirsin. Hafta ortasında bütçe ve ortaklaşa harcamalarla ilgili gerilimlerden sakınarak netliğini koruman önem taşıyor. Pazar gününden itibaren projelerini arka planda olgunlaştırma evresine girebilirsin.",
-          "saglik": "Temponun yükseldiği anlarda zihinsel olarak kendini frenlemeyi öğrenmek yorgunluğunu azaltır. Günün sonunda teknolojiyle arana mesafe koyup sessizlikle kalmak uykunu kaliteli kılar."
-        },
-        "aquarius": {
-          "ad": "Kova",
-          "ozet": "Kararlı duruşunla hedeflerine yönelirken dönemin sonuna doğru sosyal çevrenle daha çok kaynaşabilirsin.",
-          "genel": "Pazartesi günü ikili ilişkilerde ve ortak yürütülen işlerde canlı bir hareketlilik gözleniyor. Salı günü burcunda gerçekleşen İlk Dördün, hayatının gidişatı ve kişisel duruşunla ilgili net adımlar atmanı teşvik ediyor. Hafta ortasında Güneş'in Jüpiter ve Mars ile yaptığı sert etkileşimler, mesleki sorumlulukların ile partnerinin ya da muhataplarının beklentileri arasında denge kurmayı zorlaştırabilir. Sınırlarını korurken esnek kalmayı tercih edebilirsin. Cuma günü Ay'ın Koç geçişiyle birlikte zihinsel trafiğin ve iletişimin ivme kazanıyor. Pazar günü Güneş Yay burcuna adım attığında sosyal gruplar, dostlar ve gelecek planları odağının merkezine yerleşiyor. Yeni fikirlere açık olmak seni rahatlatacaktır.",
-          "askIliskide": "Salı günkü İlk Dördün ile ilişkine dair kendi isteklerini belirgin bir şekilde ifade edebilirsin. Perşembe günü yaşanabilecek fikir çatışmalarında haklı çıkmaya çalışmak yerine sakinliği korumak ilişkiyi yıpratmaktan korur. Pazar gününden sonra ortak arkadaşlarla geçireceğiniz zamanlar ilişkiye canlılık getirebilir.",
-          "askYalniz": "Bireysel duruşun ve özgün tavırlarınla çevrenin ilgisini çekebileceğin bir haftadasın. İkili ilişkiler alanındaki Mars etkisi yeni karşılaşmalar getirebilir ancak hemen bağ kurmak yerine zaman tanımak iyi olabilir. Hafta sonu ortak ilgi alanına sahip olduğun ortamlarda yeni diyaloglar gelişebilir.",
-          "kariyer": "Kariyer hedeflerin doğrultusunda karar almak için Salı günkü gökyüzü konumunu değerlendirebilirsin. Perşembe günü üstlerinle ya da iş ortaklarınla olan konuşmalarda güç mücadelesine girmekten kaçınmak fayda sağlar. Pazar gününden itibaren ekip çalışmaları ve ağ kurma süreçleri hızlanabilir.",
-          "saglik": "Yoğun fikir trafiği ve zihinsel tempon gün içinde seni biraz yorabilir. Açık havada kısa yürüyüşler yapmak ve zihnini boşaltmak akşam uykusuna geçişini kolaylaştırır."
-        },
-        "pisces": {
-          "ad": "Balık",
-          "ozet": "Hayat vizyonunu genişletip çalışma temposunu yönetirken haftanın kapanışında kariyerinde parlayabilirsin.",
-          "genel": "Pazartesi günü günlük işlerinde ve çalışma ortamında oldukça yüksek bir enerji temposuyla haftaya giriş yapıyorsun. Salı günü Kova burcundaki İlk Dördün açısı, iç dünyanda biriktirdiğin bir konuyu serbest bırakmanı kolaylaştırabilir. Çarşamba günü Ay'ın senin burcuna geçmesiyle duygusal duyarlılığın ve sezgilerin yükseliyor. Ancak aynı günlerde Güneş'in Jüpiter ve Mars ile oluşturduğu kare açılar, günlük koşturmaca ile büyük hedeflerin arasında denge kurmanı zorlaştırabilir. Cuma günü içsel enerjin yenileniyor. Pazar günü Güneş Yay burcuna geçerek kariyer ve toplum önündeki duruşunu aydınlatmaya başlıyor.",
-          "askIliskide": "Çarşamba gününden itibaren duygularını daha derinden hissedip ifade etmek isteyebilirsin. Hafta ortasındaki yoğunluk içinde partnerine zaman ayırmaya özen gösterebilir, günlük stresleri ilişkiye taşımaktan kaçınabilirsin. Pazar gününden itibaren ilişkinizi daha görünür kılacak adımlar atabilirsiniz.",
-          "askYalniz": "Hafta ortasında Ay burcundan geçerken sezgisel çekim gücün ve empatin artıyor. Yakınlaşacağın kişilerle derin ve anlamlı bağlar kurma eğilimindesin. Haftanın sonuna doğru yaklaşırken toplumsal ortamlarda veya iş çevresinde dikkat çekici tanışmalar yaşanabilir.",
-          "kariyer": "Günlük yapılacaklar listesinin kabarık olduğu bu haftada işlerini öncelik sırasına koyabilirsin. Perşembe günü aşırı detaylarda kaybolmak veya kapasitenin üzerinde iş üstlenmek seni yorabilir. Pazar gününden sonra kariyerinde hedeflerine ulaşmak ve üst yöneticilerinle uyum yakalamak kolaylaşacaktır.",
-          "saglik": "Günlük yoğunluğun getirdiği stresi hafifletmek için Çarşamba günü kendini suyun ve dinginliğin akışına bırakabilirsin. Uyku düzenini özenle koruyarak zihinsel yıpranmanın önüne geçmelisin."
         }
       }
     }
