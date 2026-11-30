@@ -1,7 +1,338 @@
 {
   "surum": 1,
-  "guncellendi": "2026-10-31T23:26:15Z",
+  "guncellendi": "2026-11-30T21:27:16Z",
   "donemler": [
+    {
+      "baslangic": "2026-12-01",
+      "bitis": "2026-12-31",
+      "uretildi": "2026-11-30T21:27:16Z",
+      "model": "gemini-3.6-flash",
+      "gokyuzu": {
+        "konumlar": {
+          "Güneş": {
+            "burc": "Yay",
+            "retro": false
+          },
+          "Merkür": {
+            "burc": "Akrep",
+            "retro": false
+          },
+          "Venüs": {
+            "burc": "Terazi",
+            "retro": false
+          },
+          "Mars": {
+            "burc": "Başak",
+            "retro": false
+          },
+          "Jüpiter": {
+            "burc": "Aslan",
+            "retro": false
+          },
+          "Satürn": {
+            "burc": "Koç",
+            "retro": true
+          },
+          "Uranüs": {
+            "burc": "İkizler",
+            "retro": true
+          },
+          "Neptün": {
+            "burc": "Koç",
+            "retro": true
+          },
+          "Plüton": {
+            "burc": "Kova",
+            "retro": false
+          }
+        },
+        "olaylar": [
+          {
+            "tarih": "2026-12-01",
+            "saat": "09:09",
+            "tur": "evre",
+            "metin": "Son Dördün, Başak 9°",
+            "evre": "Son Dördün"
+          },
+          {
+            "tarih": "2026-12-04",
+            "saat": "10:03",
+            "tur": "aci",
+            "metin": "Merkür–Jüpiter kare"
+          },
+          {
+            "tarih": "2026-12-04",
+            "saat": "11:12",
+            "tur": "gecis",
+            "metin": "Venüs Akrep burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-04",
+            "saat": "22:26",
+            "tur": "aci",
+            "metin": "Mars–Uranüs kare"
+          },
+          {
+            "tarih": "2026-12-06",
+            "saat": "11:33",
+            "tur": "gecis",
+            "metin": "Merkür Yay burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-07",
+            "saat": "13:16",
+            "tur": "aci",
+            "metin": "Merkür–Neptün üçgen"
+          },
+          {
+            "tarih": "2026-12-08",
+            "saat": "13:29",
+            "tur": "aci",
+            "metin": "Merkür–Uranüs karşıt"
+          },
+          {
+            "tarih": "2026-12-08",
+            "saat": "22:30",
+            "tur": "aci",
+            "metin": "Merkür–Plüton altmışlık"
+          },
+          {
+            "tarih": "2026-12-09",
+            "saat": "03:52",
+            "tur": "evre",
+            "metin": "Yeni Ay, Yay 16°",
+            "evre": "Yeni Ay"
+          },
+          {
+            "tarih": "2026-12-09",
+            "saat": "16:41",
+            "tur": "aci",
+            "metin": "Merkür–Mars kare"
+          },
+          {
+            "tarih": "2026-12-09",
+            "saat": "21:33",
+            "tur": "aci",
+            "metin": "Venüs–Plüton kare"
+          },
+          {
+            "tarih": "2026-12-11",
+            "saat": "02:29",
+            "tur": "retro",
+            "metin": "Satürn Koç burcunda düz harekete dönüyor (retro bitiyor)"
+          },
+          {
+            "tarih": "2026-12-11",
+            "saat": "16:25",
+            "tur": "aci",
+            "metin": "Merkür–Satürn üçgen"
+          },
+          {
+            "tarih": "2026-12-12",
+            "saat": "12:15",
+            "tur": "aci",
+            "metin": "Venüs–Mars altmışlık"
+          },
+          {
+            "tarih": "2026-12-13",
+            "saat": "01:11",
+            "tur": "retro",
+            "metin": "Neptün Koç burcunda düz harekete dönüyor (retro bitiyor)"
+          },
+          {
+            "tarih": "2026-12-13",
+            "saat": "03:55",
+            "tur": "retro",
+            "metin": "Jüpiter Aslan burcunda geri harekete başlıyor (retro başlıyor)"
+          },
+          {
+            "tarih": "2026-12-17",
+            "saat": "08:43",
+            "tur": "evre",
+            "metin": "İlk Dördün, Balık 25°",
+            "evre": "İlk Dördün"
+          },
+          {
+            "tarih": "2026-12-19",
+            "saat": "00:21",
+            "tur": "aci",
+            "metin": "Güneş–Jüpiter üçgen"
+          },
+          {
+            "tarih": "2026-12-21",
+            "saat": "23:50",
+            "tur": "gecis",
+            "metin": "Güneş Oğlak burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-23",
+            "saat": "14:38",
+            "tur": "aci",
+            "metin": "Güneş–Neptün kare"
+          },
+          {
+            "tarih": "2026-12-23",
+            "saat": "21:03",
+            "tur": "aci",
+            "metin": "Merkür–Jüpiter üçgen"
+          },
+          {
+            "tarih": "2026-12-24",
+            "saat": "04:28",
+            "tur": "evre",
+            "metin": "Dolunay, Yengeç 2°",
+            "evre": "Dolunay"
+          },
+          {
+            "tarih": "2026-12-25",
+            "saat": "21:23",
+            "tur": "gecis",
+            "metin": "Merkür Oğlak burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-26",
+            "saat": "22:47",
+            "tur": "aci",
+            "metin": "Merkür–Neptün kare"
+          },
+          {
+            "tarih": "2026-12-30",
+            "saat": "02:28",
+            "tur": "aci",
+            "metin": "Güneş–Satürn kare"
+          },
+          {
+            "tarih": "2026-12-30",
+            "saat": "21:59",
+            "tur": "evre",
+            "metin": "Son Dördün, Terazi 9°",
+            "evre": "Son Dördün"
+          },
+          {
+            "tarih": "2026-12-31",
+            "saat": "02:55",
+            "tur": "aci",
+            "metin": "Merkür–Satürn kare"
+          },
+          {
+            "tarih": "2026-12-31",
+            "saat": "15:03",
+            "tur": "aci",
+            "metin": "Güneş–Mars üçgen"
+          }
+        ]
+      },
+      "burclar": {
+        "aries": {
+          "ad": "Koç",
+          "ozet": "Ufkunuzu genişleten fikirlerle başlayıp ay sonunda yuvanıza ve hedeflerinize odaklandığınız dengeli bir dönem.",
+          "genel": "Zihinsel ufkunu genişletme arzusu ve hayata daha esnek bir noktadan bakma isteği Aralık ayının ilk günlerinde belirginleşiyor. 9 Aralık tarihinde gerçekleşen Yay burcundaki Yeni Ay etrafında yeni bir eğitim, araştırma veya yolculuk fikri sende heyecan uyandırabilir. Hafta ortasında yöneticin Mars'ın Uranüs ve Merkür ile temasları günlük temposunda aceleci kararlar almana sebep olabilir. 11 Aralık'ta Satürn'ün ve 13 Aralık'ta Neptün'ün ileri harekete başlamasıyla zihnindeki belirsizlikler dağılmaya başlıyor. Ayın ikinci yarısında 21 Aralık'ta Güneş'in Oğlak burcuna geçişiyle odağın tamamen sorumluluklarına ve kariyer planlarına kayabilir. 24 Aralık tarihindeki Yengeç Dolunay'ı ise ev ve aile hayatındaki dengeleri fark etmeni sağlıyor. Dönemin son günlerinde Güneş ile Mars arasındaki uyumlu açı içsel gücünü toplamana yardım ediyor. Bu süreçte hem kişisel gelişimin hem de uzun vadeli projelerin için sağlam zeminler hazırlayabilirsin.",
+          "askIliskide": "Sevgilinle birlikte yeni planlar yapmak ve ortak bir vizyon geliştirmek dönemin ilk günlerinde bağınızı güçlendirebilir. Ayın ortasında günlük rutinlerin getirdiği yorgunluk kısa süreli gerginlikler yaratabilir. 24 Aralık Dolunay dönemi ise evinizde sıcak ve paylaşımcı bir ortam kurmak için uygun bir zaman sunuyor.",
+          "askYalniz": "Yeni insanlarla tanışma isteğin ayın ilk haftalarında farklı çevrelerde karşına ilgi çekici adaylar çıkarabilir. Ortak değerleri paylaştığın biriyle yakınlaşma ihtimalin 12 Aralık civarında güçlenebilir. Ay sonuna doğru ise kendi alanında kalmayı ve hislerini aceleye getirmeden tartmayı tercih edebilirsin.",
+          "kariyer": "İş hayatında yoğun bir tempo ile başlayan Aralık ayı, günlük sorumlulukları düzene sokma fırsatı veriyor. 9 Aralık civarında yeni projeler veya eğitim adımları gündeme gelebilir. Ayın ikinci yarısında hedeflerine odaklanıp somut adımlar atmak kolaylaşırken, 24 Aralık sonrasında ev ile iş arasındaki zaman yönetimini iyi kurgulamak önem kazanıyor.",
+          "saglik": "Temponun yükseldiği ilk günlerde kendi ritmini korumaya özen gösterebilirsin. Ay ortasından itibaren yavaşlayan zihinsel akış daha huzurlu hissettirecektir. Yılın son günlerinde akşam saatlerini dinlenmeye ayırmak sana iyi gelebilir."
+        },
+        "taurus": {
+          "ad": "Boğa",
+          "ozet": "Derin bağlar ve finansal paylaşımlarla şekillenen bu ay, ilerleyen günlerde zihinsel bir ferahlık ve iletişim kolaylığı getiriyor.",
+          "genel": "Ortak bütçe, finansal kaynaklar ve yakın ilişkilerdeki paylaşım konuları Aralık ayının başında zihnini meşgul edebilir. Yöneticin Venüs'ün 4 Aralık'ta Akrep burcuna geçişi ikili ilişkilerine yoğun bir derinlik katıyor. 9 Aralık Yay Yeni Ay'ı bütçeni düzenleme ve ortaklıkları yeniden ele alma kararlılığı getirebilir. Aynı gün gerçekleşen Venüs-Plüton karesi ilişkilerde kontrol arzusunu tetiklese de 12 Aralık'taki Venüs-Mars altmışlığı uyumlu ve yapıcı çözümler üretmeni kolaylaştırıyor. Ayın ikinci yarısında 21 Aralık'ta Güneş'in Oğlak burcuna geçişi bakış açına genişlik ve huzur kazandırıyor. 24 Aralık tarihindeki Yengeç Dolunay'ı yakın çevrenle olan iletişimi ve yarım kalmış sohbetleri aydınlatıyor. Dönemin son günlerinde geleceğe yönelik adımlarını daha sağlam temellere oturtma imkanı bulabilirsin.",
+          "askIliskide": "Partnerinle arandaki duygusal bağı ve güveni derinleştirmek istediğin bir aya giriyorsun. 4 Aralık sonrasında aranızdaki paylaşımlar daha tutkulu ancak zaman zaman hassas hale gelebilir. 12 Aralık civarında birbirinize ayıracağınız nitelikli zaman ilişkinize güven ve sıcaklık katabilir.",
+          "askYalniz": "Ayın ilk yarısında güçlü ve karizmatik kişilerin ilgisini çekmen olası görünüyor. Karşındaki insanı tanımaya çalışırken gizemli tavırlar ilgini artırabilir. 24 Aralık civarında yakın çevren veya arkadaş vesilesiyle zihinsel olarak tam uyum sağladığın biriyle karşılaşabilirsin.",
+          "kariyer": "Maddi konular ve ortaklı projeler dönemin başında öncelik kazanıyor. 9 Aralık Yeni Ay dönemi mali tabloları netleştirmek için imkan sunarken, ay ortasında iş arkadaşlarıyla iş birliği kurmak kolaylaşıyor. 21 Aralık sonrasında ise vizyonunu genişletecek yeni kararlar alabilir ve ertelenmiş projeleri harekete geçirebilirsin.",
+          "saglik": "Ayın ilk haftalarında zihinsel gerginlikten uzak durmak önem taşıyor. Ayın ikinci yarısında doğada vakit geçirmek veya sakin yürüyüşler yapmak enerjini dengeleyecektir. Yıl kapanırken kendi tempona sadık kalmak rahatlatabilir."
+        },
+        "gemini": {
+          "ad": "İkizler",
+          "ozet": "Karşılıklı konuşmaların öne çıktığı bir dönemden geçerken bütçe ve güven arayışı netlik kazanıyor.",
+          "genel": "Ortaklıklar ve ikili diyalogların ağırlık kazandığı bir atmosferle Aralık kapılarını açıyor. Yöneticin Merkür'ün 6 Aralık'ta Yay burcuna geçişi ve 9 Aralık Yeni Ay'ı yakın bağlarında taze fikirler uyandırabilir. Ayın ilk haftalarında Merkür'ün Uranüs ve Mars ile sert temas kurduğu günlerde iletişimde aceleci tepkiler vermekten kaçınmak faydalı olur. 11 Aralık'ta Merkür-Satürn üçgeni ve 23 Aralık'ta Merkür-Jüpiter üçgeni sayesinde zihnindeki fikirleri sağlam bir zemine oturtma şansı bulabilirsin. Günler 21 Aralık'a yaklaştıkça ve Merkür 25 Aralık'ta Oğlak burcuna geçtiğinde dikkatin ortak bütçelere ve derin sorumluluklara kayıyor. 24 Aralık Yengeç Dolunay'ı kendi öz değerini ve maddi dengeni görünür kılıyor. Dönem kapanırken gerçekçi planlar zihnini rahatlatabilir.",
+          "askIliskide": "Partnerinle arandaki iletişimin hızlandığı bu günlerde samimi diyaloglar öne çıkıyor. Ay ortasındaki gezegen açıları zaman zaman fikir ayrılığı yaratsa da 11 Aralık sonrasında ortak dilde buluşmak kolaylaşıyor. Dönem biterken baş başa geçireceğiniz dingin anlar bağınızı güçlendirebilir.",
+          "askYalniz": "9 Aralık Yay Yeni Ay'ı çevrende sohbeti derin ve zihni açık insanları öne çıkarabilir. Ay ortasında tanışacağın kişilerle aceleci kararlar almak yerine akışa zaman tanımak iyi gelecektir. 23 Aralık civarındaki uyumlu açılar samimi bir yakınlaşmaya zemin hazırlayabilir.",
+          "kariyer": "İş ortaklıkları ve imzalanacak belgeler dönemin ilk haftalarında temel gündemini oluşturuyor. 8 ve 9 Aralık tarihlerinde iletişim trafiğini sakince yürütmek ve detayları incelemek önem taşıyor. 21 Aralık sonrasında ise bütçe yönetimi ile kaynak dağılımına odaklanarak yıla sağlam bir noktada veda edebilirsin.",
+          "saglik": "Zihinsel temponun yüksek seyrettiği günlerde kısa mola aralıkları vermek iyi gelecektir. Dönem sonuna doğru günlük ritmini yavaşlatmak ve uyku saatlerine özen göstermek bedenine ihtiyacı olan dinlenmeyi sunar."
+        },
+        "cancer": {
+          "ad": "Yengeç",
+          "ozet": "Günlük düzenini yapılandırarak başladığın dönemi, ilişkilerinde tazelenme ve kişisel farkındalıkla tamamlıyorsun.",
+          "genel": "Günlük hayatının ritmini ve çalışma alanını düzenleme arzusuyla döneme adım atıyorsun. 9 Aralık Yay Yeni Ay'ı alışkanlıklarını tazelenmiş bir bakışla ele alma imkanı veriyor. Temponun arttığı ilk günlerde zaman yönetimine özen göstermek enerjini korumanı sağlar. Satürn ve Neptün'ün 11 ve 13 Aralık'ta Koç burcunda ileri harekete geçmesi zihnindeki soru işaretlerini azaltıp geleceğe daha net bakmana destek oluyor. Kış gündönümüyle birlikte 21 Aralık'ta Güneş'in Oğlak burcuna geçmesi odağını doğrudan ikili ilişkilere kaydırıyor. 24 Aralık'ta burcundaki Yengeç Dolunay'ı duygusal ihtiyaçlarını belirgin bir şekilde gün yüzüne çıkarıyor. Kapanış günlerinde hem kendi arzularına hem de sevdiklerinin beklentilerine dengeli bir alan açabilirsin.",
+          "askIliskide": "Tempolu başlayan günlerde partnerinle vakit geçirmekte zorlansan da anlayış ön planda kalıyor. 21 Aralık sonrasında Güneş'in karşıt alanına geçmesiyle ilişkinizdeki paylaşım ve romantizm artıyor. 24 Aralık Dolunay'ı hissettiklerini içtenlikle ifade etmen için güzel bir atmosfer yaratıyor.",
+          "askYalniz": "Günlük koşturmaca arasında tanışacağın kişiler ayın ilk günlerinde ilgini çekebilir. 21 Aralık itibarıyla ikili ilişkiler vurgun güçlenirken karşına ciddiyetle yaklaşan adaylar çıkabilir. 24 Yengeç Dolunay'ı kalbinin ne istediğini anlaman ve sezgilerine güvenmen açısından özel bir eşik oluşturuyor.",
+          "kariyer": "Çalışma alanındaki düzen ve görev dağılımı ayın ilk günlerinde yoğun bir dikkat gerektiriyor. 9 Aralık Yeni Ay'ı iş süreçlerinde yeni bir sistem kurmanı kolaylaştırıyor. 21 Aralık sonrasında ise ortaklı projeler ve görüşmeler öne çıkarken dönemi yeni iş birliği imkanlarıyla kapatabilirsin.",
+          "saglik": "Hızlı akan günlerde kendine sakin dinlenme anları yaratmak büyük fark yaratır. 24 Aralık Dolunay civarında yalnız kalarak iç sesini dinlemek sana güç katacaktır. Dengeli bir yaşam ritmi zihinsel dinginliğini korur."
+        },
+        "leo": {
+          "ad": "Aslan",
+          "ozet": "Neşe ve yaratıcılıkla açılan Aralık, ay sonunda günlük sorumlulukları yapılandırma fırsatı sunuyor.",
+          "genel": "Hayattan aldığın neşeyi ve yaratıcı yönünü besleyen sıcak bir atmosferle Aralık günleri başlıyor. 9 Aralık Yay Yeni Ay'ı hobilerine vakit ayırma ve kendini açıkça ifade etme isteğini artırıyor. Burcundaki Jüpiter'in 13 Aralık'ta gerilemeye başlaması kişisel hedeflerini içten bir süzgeçten geçirmeni gerektirebilir. 19 Aralık'taki Güneş-Jüpiter üçgeni moral ve özgüven aşılarken yaratıcı gücünü tazeliyor. Günler ilerleyip Güneş 21 Aralık'ta Oğlak burcuna geçtiğinde odağın günlük sorumluluklarına ve iş disiplinine yöneliyor. 24 Aralık Yengeç Dolunay'ı zihnini dinlendirmen ve iç dünyana zaman ayırman için uygun bir ortam sağlıyor. 31 Aralık Güneş-Mars üçgeni ise enerjini yeniden yükselterek dönemi kararlı bir adımla tamamlamana yardım ediyor.",
+          "askIliskide": "İlk haftalarda partnerinle birlikte neşeli planlar yapmak aranızdaki bağı güçlendiriyor. 19 Aralık civarındaki gökyüzü desteği ilişkinizdeki cömertliği ve sevgiyi belirgin kılıyor. Dönem sonuna doğru günlük telaşlar artsa da birbirinize göstereceğiniz özen ilişkinin sıcaklığını koruyacaktır.",
+          "askYalniz": "Aşk hayatında hareketli ve renkli bir döneme adım atıyorsun. 9 Aralık Yay Yeni Ay'ı çevrende yeni bir heyecan yaratabilecek flört ihtimallerini öne çıkarabilir. İlerleyen günlerde ise daha sakin hareket ederek karşı tarafı tanımak için kendine zaman ayırmayı seçebilirsin.",
+          "kariyer": "Yaratıcı fikirlerin ve yeteneklerin ay başında iş hayatına canlılık getiriyor. 13 Aralık'ta burcundaki Jüpiter retrosu başlayınca hedeflerini aceleye getirmeden gözden geçirmek faydalı olabilir. 21 Aralık sonrasında detaylara odaklanıp 31 Aralık Güneş-Mars üçgeniyle projelerini kararlılıkla bitirebilirsin.",
+          "saglik": "Ay başında yüksek olan enerjini yaratıcı işlere aktarmak zihnini rahatlatacaktır. 24 Yengeç Dolunay'ı civarında yalnız kalarak dinginlik aramak çok iyi gelebilir. Dönem bitiminde uyku ritmine dikkat etmek canlılığını korur."
+        },
+        "virgo": {
+          "ad": "Başak",
+          "ozet": "Yuva ve yaşam alanı odaklı başlayan ay, ilerleyen günlerde yaratıcı bağları ve sosyal uyumu güçlendiriyor.",
+          "genel": "Ev, aile ve yaşam alanına dair kararların ön plana çıktığı bir süreçle döneme giriş yapıyorsun. Yöneticin Merkür'ün 6 Aralık'ta Yay burcuna geçmesi ve 9 Aralık Yeni Ay'ı evinde yenilikler yapma arzusunu tetikleyebilir. Burcunda ilerleyen Mars'ın Uranüs ve Merkür ile zorlu açıları ay ortasında yakın çevrenle diyaloglarda sabırlı olmanı gerektirebilir. Buna karşın 11 Aralık'ta Merkür-Satürn üçgeni ve 12 Aralık'ta Venüs-Mars altmışlığı zihinsel dengeni toparlamanı kolaylaştırıyor. 21 Aralık'ta Güneş'in ve 25 Aralık'ta Merkür'ün Oğlak burcuna geçişiyle neşen ve yaratıcı yönün belirginleşiyor. 24 Yengeç Dolunay'ı sosyal çevren ve geleceğe dair dileklerin üzerine farkındalık getiriyor. Dönem kapanışında sevdiklerinle vakit geçirmek zihnine huzur katacaktır.",
+          "askIliskide": "İlk günlerde eviniz ve yaşam alanınızla ilgili kararlar öne çıkabilir. 9 Aralık civarında küçük görüş ayrılıkları belirse de 12 Aralık Venüs-Mars uyumu aranızda yapıcı bir denge kurmanızı sağlıyor. Dönemin son haftasında neşeli ve ortak aktivitelere zaman ayırmak bağınızı tazeleyecektir.",
+          "askYalniz": "Evde vakit geçirme isteğiyle başladığın dönemin ilerleyen günlerinde sosyal çevren hareketleniyor. 21 Aralık sonrasında yaratıcı hobiler vasıtasıyla zevklerinin uyuştuğu birine rastlayabilirsin. 24 Aralık Dolunay'ı arkadaşlıktan sıcak bir yakınlaşmaya evrilebilecek diyaloglara zemin hazırlıyor.",
+          "kariyer": "Burcundaki Mars yüksek bir çalışma temposu getirse de ay ortasında acele kararlar almamak önem taşıyor. 11 Aralık sonrasında sorumlulukları disiplinle ele alıp uzun vadeli planlar kurabilirsin. 21 Aralık itibarıyla yaratıcı projelerde öne çıkıp emeklerinin somut karşılığını görebilirsin.",
+          "saglik": "Burcundaki Mars etkisiyle hareketliliğin yüksek olsa da zihinsel yoğunluk seni yorabilir. Zihnini dinlendirmek için kendinle baş başa kalacağın hobilere vakit ayırabilirsin. Dönem kapanırken temposunu yavaşlatmak iyi gelir."
+        },
+        "libra": {
+          "ad": "Terazi",
+          "ozet": "Yakın çevre iletişimiyle açılan dönem, ay sonunda evdeki huzura ve mesleki netliğe yöneliyor.",
+          "genel": "İletişim, eğitim ve düşünce trafiğinin yoğunlaştığı bir tempoyla Aralık ayını karşılıyorsun. Yöneticin Venüs'ün 4 Aralık'ta Akrep burcuna geçmesi finansal konuları ve kendi değerini değerlendirme süreçlerini öne çıkarıyor. 9 Aralık Yay Yeni Ay'ı yakın çevrenle yeni adımlar atman için fırsat verebilir. Aynı dönemde Venüs-Plüton karesi bütçe dengene dikkat çekse de 12 Aralık'taki Venüs-Mars altmışlığı somut adımlar atmanı destekliyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle odağın evine, ailene ve içsel alanına kayıyor. 24 Aralık Yengeç Dolunay'ı kariyerindeki duruşunu ve hedeflerini görünür kılıyor. Dönem sonlanırken Son Dördün burcunda gerçekleşirken kendi ihtiyaçlarınla hedeflerin arasında dengeli bir çizgi çekebilirsin.",
+          "askIliskide": "Partnerinle iletişimin yoğun olduğu ve ortak kararlar aldığınız bir dönem geçireceksiniz. İlk günlerde bütçe başlıklarında hassasiyet belirse de 12 Aralık civarında yapıcı konuşmalarla uzlaşabilirsiniz. 21 Aralık sonrasında evinizde baş başa kalmak ilişkinize huzurlu bir derinlik katacaktır.",
+          "askYalniz": "Diyalogların arttığı ayın ilk günlerinde zihnini uyaran yeni tanışmalar yaşanabilir. 4 Aralık sonrasında sana değer verdiğini hissettiren kişilere çekilebilirsin. Dönem bitimine doğru kalabalık gruplardan ziyade samimi ortamlarda kurulacak bağlar kalbini ısıtabilir.",
+          "kariyer": "Fikir alışverişleri ve iletişim odaklı işler ilk haftalarda önceliğin haline geliyor. 9 Aralık civarında bütçe planlamalarını dikkatle yürütmek faydalı görünmektedir. 24 Yengeç Dolunay'ı kariyerinde ulaştığın noktayı gözler önüne sererken uzun vadeli kararlar almanı destekliyor.",
+          "saglik": "İletişim trafiğinin yoğunluğu ay başında zihinsel yorgunluk hissettirebilir. 21 Aralık sonrasında evinde geçireceğin dingin saatler bedensel ve ruhsal dengeni tazeler. Gün sonunda kendine sakin alanlar ayırmak ferahlık verir."
+        },
+        "scorpio": {
+          "ad": "Akrep",
+          "ozet": "Maddi kaynak odaklı başlayan ay, ilerleyen günlerde tutkulu ilişkiler ve zihinsel açılımlar getiriyor.",
+          "genel": "Maddi kaynakların, bütçe yönetimin ve öz değerinin ön planda olduğu bir döneme adım atıyorsun. 4 Aralık'ta Venüs'ün burcuna geçmesi çekiciliğini ve ikili ilişkilerdeki etki gücünü belirginleştiriyor. 9 Aralık Yay Yeni Ay'ı finansal kulvarda yeni kararlar vermene zemin hazırlıyor. Yöneticin Mars'ın Uranüs ve Merkür ile gerilimli açıları ay ortasında arkadaş grubunla diyaloglarında sabır gerektirebilir. 12 Aralık Venüs-Mars altmışlığı ise ilişkilerinde yapıcı bir uyum yakalamanı kolaylaştırıyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesi yakın çevrenle temaslarını hızlandırıyor. 24 Yengeç Dolunay'ı yaşam felsefeni ve uzaklarla ilgili hedeflerini netleştiriyor. 31 Aralık Güneş-Mars üçgeni ise geleceğe dönük adımlarını kararlılıkla atmanı destekliyor.",
+          "askIliskide": "4 Aralık'ta Venüs'ün burcuna geçişiyle partnerinin sana gösterdiği ilgi ve aranızdaki tutku yükseliyor. Ay ortasında arkadaş çevreniz sebebiyle ufak görüş ayrılıkları çıksa da 12 Aralık civarında duygusal uyumu yakalamak kolaylaşıyor. Dönem biterken birlikte yeni keşifler yapmak bağınızı besleyecektir.",
+          "askYalniz": "Venüs'ün burcundaki seyri dönem boyunca etrafındaki insanların dikkatini çekmeni sağlıyor. 12 Aralık tarihindeki olumlu temaslar arkadaş çevren vasıtasıyla özel biriyle tanışmana zemin hazırlayabilir. Dönemin sonuna doğru zihinsel olarak seni besleyen insanlara yönelebilirsin.",
+          "kariyer": "Maddi konular ve üretkenlik ayın başında temel odağın haline geliyor. 9 Aralık Yeni Ay'ı finansal alanda adımlar atma imkanı sunarken ekip çalışmalarında sakin kalmak kazandırır. 21 Aralık sonrasında iletişim projeleri hız kazanırken 31 Aralık Güneş-Mars üçgeni işlerinde ilerleme getiriyor.",
+          "saglik": "İlk haftalardaki koşturmaca zaman zaman gerginlik hissettirebilir. Kendinle baş başa kalacağın anlara ve sakin hobilere zaman ayırmak faydalı olur. Dönem sonundaki zihinsel dinginlik sana tazelik verir."
+        },
+        "sagittarius": {
+          "ad": "Yay",
+          "ozet": "Doğum günü döneminizde tazelenirken ay sonunda bütçe dengesine ve somut değerlere odaklanacaksınız.",
+          "genel": "Güneş'in burcundaki varlığıyla kendinizi yenilenmiş ve hevesli hissettiğin bir yaş günü sürecindesin. 6 Aralık'ta Merkür'ün de burcuna geçmesi zihinsel canlılığını ve kendini ifade etme gücünü artırıyor. 9 Aralık Yay Yeni Ay'ı kişisel hedeflerinde taze bir sayfa açma fırsatı sunuyor. Yöneticin Jüpiter'in 13 Aralık'ta geri harekete başlaması büyük planlarını içsel bir değerlendirmeden geçirmeni gerektirebilir. 19 ve 23 Aralık tarihlerindeki Güneş ve Merkür'ün Jüpiter ile uyumu özgüvenini tazeleyerek ufkunu genişleten konuşmalar getiriyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle odağın kazançlarına ve bütçene kayıyor. 24 Yengeç Dolunay'ı ortak kaynaklar alanında net bir duruş yakalamanı destekliyor.",
+          "askIliskide": "Kendi heyecanını ve arzularını partnerine rahatlıkla yansıtabildiğin bir aydasın. 9 Aralık Yeni Ay'ı ilişkinizde ortak kararlar almak ve yeni adımlar atmak için destek sağlıyor. Dönem sonuna doğru duygusal paylaşımlarda güven veren bir yakınlık inşa edebilirsiniz.",
+          "askYalniz": "Çekiciliğinin yüksek olduğu bu günlerde çevrenin ilgisini rahatlıkla topluyorsun. 6 Aralık sonrasında Merkür burcundayken sohbetlerinle etkileyici bir iz bırakman kolaylaşıyor. 19 ve 23 Aralık tarihlerindeki uyumlu açılar hayatına vizyoner ve neşeli birini çekebilir.",
+          "kariyer": "Kişisel projelerini ve fikirlerini öne çıkarmak adına dönemin ilk yarısı elverişli bir zemin sunuyor. 9 Aralık Yeni Ay süreci yeni girişimler başlatmak için güç veriyor. 21 Aralık sonrasında ise dikkatin bütçene ve kazanç yönetimine dönerek yıl kapanırken durumunu sağlamlaştırıyorsun.",
+          "saglik": "Canlılığını yapıcı işlere yönlendirmek ay boyunca sana tazelik kazandırır. İlerleyen günlerde temponu biraz dengelemek ve dinlenmeye zaman ayırmak zihnini dinlendirir. Kendi ritmine özen göstermek iyi hissettirir."
+        },
+        "capricorn": {
+          "ad": "Oğlak",
+          "ozet": "İçsel bir arınmayla başlayan ay, doğum gününüz ve ikili ilişkilerinizde net kararlarla tamamlanıyor.",
+          "genel": "Aralık ayının ilk haftalarında iç dünyana çekilme ve zihnini toparlama ihtiyacı öne çıkıyor. 9 Aralık Yay Yeni Ay'ı seni yoran düşünsel yüklerden arınmak adına imkan tanıyor. Yöneticin Satürn'ün 11 Aralık'ta Koç burcunda ileri harekete geçmesi ev ve aile konularındaki durağanlığı sona erdiriyor. Aynı gün gerçekleşen Merkür-Satürn üçgeni planlarını zihninde somutlaştırmana yardım ediyor. 21 Aralık'ta Güneş'in senin burcuna geçmesiyle kendi doğum günü dönemin başlıyor ve enerjin belirgin şekilde yükseliyor. 24 Yengeç Dolunay'ı ortaklıklarında ve ikili ilişkilerinde beklediğin netliği ortaya koyuyor. Dönem sonundaki Satürn temasları sorumlulukları ciddiyetle ele almanı hatırlatsa da kendinden emin duruşunu koruyacaksın.",
+          "askIliskide": "İlk günlerde kendinle kalmak ve ilişkinizi sakince değerlendirmek isteyebilirsin. 21 Aralık'ta Güneş'in burcuna geçmesiyle partnerinle arandaki bağ yeniden canlanıyor. 24 Yengeç Dolunay'ı aranızdaki duygusal güveni tazelemek ve geleceğe dair konuşmak için uygun bir ortam sunuyor.",
+          "askYalniz": "Başlarda kendi kabuğunda kalmayı tercih etsen de 21 Aralık sonrasında ışıltın öne çıkıyor. 24 Aralık Dolunay dönemi seni anlayan ve empati yeteneği güçlü birinin belirmesine vesile olabilir. Kendine olan güvenin yeni yakınlaşmalar kurmanı kolaylaştıracaktır.",
+          "kariyer": "Strateji kurma ve işleri arka planda olgunlaştırma süreci 21 Aralık'a kadar devam ediyor. Satürn'ün 11 Aralık'ta ileri harekete geçişiyle kararlarında daha net olacaksın. Dönemin son haftasında Güneş'in burcundaki varlığı liderlik vasıflarını görünür kılarken uzun vadeli adımlarını başlatabilir.",
+          "saglik": "İlk günlerde zihnine ve bedenine zaman ayırıp dinlenmeye öncelik vermelisin. 21 Aralık sonrasında tazelenen enerjinle kendin çok daha zinde hissedeceksin. Düzenli bir yaşam ritmi kurmak sana güç verir."
+        },
+        "aquarius": {
+          "ad": "Kova",
+          "ozet": "Gelecek planlarıyla hareketlenen günler, ay sonuna doğru içsel bir durgunluğa ve günlük ritmi düzenleme arayışına bırakıyor.",
+          "genel": "Sosyal çevrenin, dostlukların ve ortak projelerin öne çıktığı hareketli bir atmosferle Aralık ayına adım atıyorsun. 9 Aralık Yay Yeni Ay'ı arkadaşlarınla bir araya gelip geleceğe dönük fikirleri hayata geçirmen için imkan tanıyor. Yöneticin Satürn'ün 11 Aralık'ta Koç burcundaki durağanlığı bitirip düz seyre geçmesi, zihinsel projelerinde yaşanan tıkanıklıkları geride bırakmanı sağlıyor. Aynı gün gerçekleşen Merkür-Satürn üçgeni, aldığın kararları sağlam bir temel üzerine oturtmana ve düşüncelerini netleştirip ifade etmene destek veriyor. Güneş'in 21 Aralık'ta Oğlak burcuna geçmesiyle dış dünyadaki koşturmaca yerini daha dingin ve kendi kabuğuna çekileceğin bir iç muhasebeye bırakıyor. 24 Aralık Yengeç Dolunay'ı günlük iş yükünü, çalışma ritmini ve alışkanlıklarını yeniden düzenleme fırsatı sunuyor. Dönem tamamlanırken zihnini yoran konuları geride bırakmak ve biraz yalnız kalmak zihinsel dengeni korumanı kolaylaştıracaktır.",
+          "askIliskide": "Ayın ilk haftalarında arkadaş grupları içinde partnerinle birlikte keyifli zamanlar geçirebilir, kalabalık ortamlarda sosyalleşebilirsiniz. 21 Aralık sonrasında ise gürültüden uzaklaşıp baş başa kalmak ve ilişkinizi sakince deneyimlemek isteyebilirsiniz. Dönem biterken birbirinize vereceğiniz içten duygusal destek aranızdaki güveni ve samimiyeti pekiştirecektir.",
+          "askYalniz": "Sosyal temponun yükseldiği ilk günlerde arkadaş ortamlarında yeni temaslar kurulabilir ve zihinsel uyum yakaladığın kişiler ilgini çekebilir. İlerleyen haftalarda ortak idealleri paylaştığın insanlarla yakınlaşmak ve düşüncelerini paylaşmak kolaylaşır. Dönem sonuna doğru yeni bir adımdan önce hislerini sakince tartmayı tercih edebilirsin.",
+          "kariyer": "Ekip çalışmaları ve geleceğe dönük tasarılar ayın ilk yarısında iş gündeminde önemli bir yer tutuyor. Satürn'ün 11 Aralık'ta düz seyre dönmesiyle iletişimdeki pürüzler aşılıyor ve planlar netlik kazanıyor. 24 Aralık Yengeç Dolunay'ı çalışma ortamındaki görev dağılımlarını belirginleştirirken dönemin son günlerinde yarım kalan işleri tamamlamak adına uygun bir akış oluşuyor.",
+          "saglik": "Sosyal temponun yüksek olduğu ilk haftalarda zihnini aşırı yormamaya ve temponu dengede tutmaya özen gösterebilirsin. İlerleyen günlerde sakin ortamlarda bulunmak ve uykuna zaman ayırmak enerjini yenilemene yardımcı olur."
+        },
+        "pisces": {
+          "ad": "Balık",
+          "ozet": "Kariyer hedefleriyle açılan dönem, ayın ikinci yarısında sosyal paylaşımlar ve duygusal yenilenmeyle dengeleniyor.",
+          "genel": "Kariyerindeki hedeflerin ve toplum önündeki duruşunun ön plana çıktığı oldukça tempolu bir başlangıç yapıyorsun. 9 Aralık Yay Yeni Ay'ı mesleki alanda adımlar atman ve sorumluluk üstlenmen için uygun koşullar yaratıyor. Burcunda gerileyen Neptün'ün 13 Aralık'ta düz seyre dönmesi, kendi yolunu, isteklerini ve sezgilerini çok daha berrak biçimde algılamana yardım ediyor. Yöneticin Jüpiter'in aynı gün başlayan retro hareketi ise günlük koşturmacalarını ve çalışma ritmini yeniden gözden geçirmen gerektiğine işaret ediyor. 19 ve 23 Aralık tarihlerindeki Güneş ile Merkür'ün Jüpiter açıları gelecek hedeflerin hususunda çevrenden destek bulmanı kolaylaştırıyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçişi sosyal hayatını canlandırırken 24 Aralık Yengeç Dolunay'ı yaratıcı alanlarda neşeyle parlamanı sağlıyor. Dönem biterken sevdiklerinle vakit geçirmek ve kendine zaman ayırmak ruhsal dengeni korumana katkı sağlayacaktır.",
+          "askIliskide": "İlk günlerde iş odaklı tempon sebebiyle birlikteliğine yeterince zaman ayıramadığını düşünebilirsin. Ancak 19 ve 23 Aralık tarihlerindeki uyumlu temaslar aranızdaki neşeli ve sıcak paylaşımları artırıyor. 24 Aralık Dolunay dönemi ise romantik anlar yaratmak ve hislerinizi paylaşmak için yumuşak bir ortam hazırlıyor.",
+          "askYalniz": "Toplumsal ortamlarda dikkat çekebileceğin ve kendini gösterdiğin bir dönemin başındasın. 21 Aralık sonrasında katıldığın gruplarda ortak değerleri paylaştığın kişilerle daha kolay yakınlaşabilirsin. 24 Aralık Yengeç Dolunay süreci ise kalbini ısıtacak samimi ve içten bir tanışmaya zemin hazırlayabilir.",
+          "kariyer": "Kariyer alanında görünürlüğünün arttığı ve geleceğe yönelik kararlı adımlar attığın bir süreçten geçiyorsun. 9 Aralık Yay Yeni Ay'ı mesleki konularda yeni sorumluluklar üstlenmen için zemin hazırlıyor. 21 Aralık sonrasında dahil olduğun grup çalışmalarından destek görebilir, 23 Aralık civarında geniş vizyonlu düşüncelerini iş hayatına başarıyla aktarabilirsin.",
+          "saglik": "İş temposunun yoğun olduğu ilk haftalarda kendine dinlenme aralıkları yaratmak zihnini rahatlatacaktır. 13 Aralık'ta Neptün'ün düz seyre geçmesiyle içsel dinginliği daha rahat yakalayabilirsin. Dönem kapanırken sevdiğin uğraşlarla zaman geçirmek enerjini tazeleyecektir."
+        }
+      }
+    },
     {
       "baslangic": "2026-11-01",
       "bitis": "2026-11-30",
@@ -275,306 +606,6 @@
           "askYalniz": "Zihinsel olarak uyuştuğun ve sana yeni bakış açıları katan insanlara çekilebilirsin. Ayın ikinci yarısında kariyer ortamında veya katıldığın etkinliklerde dikkat çeken diyaloglar başlayabilir. Kendini olduğun gibi samimiyetle ortaya koyman çevrende oldukça güven verici bir etki yaratır.",
           "kariyer": "Vizyonunu büyütmek ve yeni çalışma alanları keşfetmek adına ayın başları oldukça uygun görünüyor. 22 Kasım sonrasında kariyerinde daha görünür hale gelebilir, üstlerinle yapıcı diyaloglar kurabilirsin. Dolunay dönemi ise iş ve hane arasındaki dengeyi kurmanı kolaylaştıracak kararlar getirebilir.",
           "saglik": "Zihinsel olarak oldukça açıldığın bu dönemde meditasyon veya sakin yürüyüşler yapmak sana çok iyi gelebilir. Düzenli uyku ritmine özen göstermek gün içindeki odaklanmanı ve genel enerjini dengede tutacaktır."
-        }
-      }
-    },
-    {
-      "baslangic": "2026-10-01",
-      "bitis": "2026-10-31",
-      "uretildi": "2026-09-30T23:50:04Z",
-      "model": "gemini-3.5-flash",
-      "gokyuzu": {
-        "konumlar": {
-          "Güneş": {
-            "burc": "Terazi",
-            "retro": false
-          },
-          "Merkür": {
-            "burc": "Akrep",
-            "retro": false
-          },
-          "Venüs": {
-            "burc": "Akrep",
-            "retro": false
-          },
-          "Mars": {
-            "burc": "Aslan",
-            "retro": false
-          },
-          "Jüpiter": {
-            "burc": "Aslan",
-            "retro": false
-          },
-          "Satürn": {
-            "burc": "Koç",
-            "retro": true
-          },
-          "Uranüs": {
-            "burc": "İkizler",
-            "retro": true
-          },
-          "Neptün": {
-            "burc": "Koç",
-            "retro": true
-          },
-          "Plüton": {
-            "burc": "Kova",
-            "retro": true
-          }
-        },
-        "olaylar": [
-          {
-            "tarih": "2026-10-02",
-            "saat": "12:15",
-            "tur": "aci",
-            "metin": "Merkür–Mars kare"
-          },
-          {
-            "tarih": "2026-10-02",
-            "saat": "23:40",
-            "tur": "aci",
-            "metin": "Merkür–Plüton kare"
-          },
-          {
-            "tarih": "2026-10-03",
-            "saat": "01:19",
-            "tur": "aci",
-            "metin": "Mars–Neptün üçgen"
-          },
-          {
-            "tarih": "2026-10-03",
-            "saat": "10:15",
-            "tur": "retro",
-            "metin": "Venüs Akrep burcunda geri harekete başlıyor (retro başlıyor)"
-          },
-          {
-            "tarih": "2026-10-03",
-            "saat": "13:33",
-            "tur": "aci",
-            "metin": "Mars–Plüton karşıt"
-          },
-          {
-            "tarih": "2026-10-03",
-            "saat": "16:25",
-            "tur": "evre",
-            "metin": "Son Dördün, Yengeç 10°",
-            "evre": "Son Dördün"
-          },
-          {
-            "tarih": "2026-10-04",
-            "saat": "15:30",
-            "tur": "aci",
-            "metin": "Güneş–Satürn karşıt"
-          },
-          {
-            "tarih": "2026-10-07",
-            "saat": "03:10",
-            "tur": "aci",
-            "metin": "Merkür–Venüs kavuşum"
-          },
-          {
-            "tarih": "2026-10-07",
-            "saat": "13:41",
-            "tur": "aci",
-            "metin": "Mars–Uranüs altmışlık"
-          },
-          {
-            "tarih": "2026-10-10",
-            "saat": "18:50",
-            "tur": "evre",
-            "metin": "Yeni Ay, Terazi 17°",
-            "evre": "Yeni Ay"
-          },
-          {
-            "tarih": "2026-10-11",
-            "saat": "00:31",
-            "tur": "aci",
-            "metin": "Venüs–Mars kare"
-          },
-          {
-            "tarih": "2026-10-15",
-            "saat": "11:22",
-            "tur": "aci",
-            "metin": "Güneş–Jüpiter altmışlık"
-          },
-          {
-            "tarih": "2026-10-16",
-            "saat": "05:37",
-            "tur": "retro",
-            "metin": "Plüton Kova burcunda düz harekete dönüyor (retro bitiyor)"
-          },
-          {
-            "tarih": "2026-10-16",
-            "saat": "11:33",
-            "tur": "aci",
-            "metin": "Mars–Satürn üçgen"
-          },
-          {
-            "tarih": "2026-10-18",
-            "saat": "19:13",
-            "tur": "evre",
-            "metin": "İlk Dördün, Oğlak 25°",
-            "evre": "İlk Dördün"
-          },
-          {
-            "tarih": "2026-10-20",
-            "saat": "10:02",
-            "tur": "aci",
-            "metin": "Venüs–Plüton kare"
-          },
-          {
-            "tarih": "2026-10-23",
-            "saat": "12:38",
-            "tur": "gecis",
-            "metin": "Güneş Akrep burcuna geçiyor"
-          },
-          {
-            "tarih": "2026-10-24",
-            "saat": "06:44",
-            "tur": "aci",
-            "metin": "Güneş–Venüs kavuşum"
-          },
-          {
-            "tarih": "2026-10-24",
-            "saat": "10:09",
-            "tur": "retro",
-            "metin": "Merkür Akrep burcunda geri harekete başlıyor (retro başlıyor)"
-          },
-          {
-            "tarih": "2026-10-25",
-            "saat": "12:10",
-            "tur": "gecis",
-            "metin": "Venüs Terazi burcuna geçiyor (geri hareketle)"
-          },
-          {
-            "tarih": "2026-10-26",
-            "saat": "07:12",
-            "tur": "evre",
-            "metin": "Dolunay, Boğa 2°",
-            "evre": "Dolunay"
-          },
-          {
-            "tarih": "2026-10-26",
-            "saat": "15:08",
-            "tur": "aci",
-            "metin": "Güneş–Plüton kare"
-          },
-          {
-            "tarih": "2026-10-30",
-            "saat": "20:20",
-            "tur": "aci",
-            "metin": "Merkür–Mars kare"
-          }
-        ]
-      },
-      "burclar": {
-        "aries": {
-          "ad": "Koç",
-          "ozet": "İlişkilerinde dengeyi bulurken, maddi kaynaklarını ve kendi değerini yeniden yapılandıracağın bir döneme giriyorsun.",
-          "genel": "Karşındaki insanlarla olan bağların bu ay adeta bir ayna gibi önüne seriliyor. Ekim ayının ilk yarısında, özellikle 10 Ekim'deki Terazi Yeni Ayı civarında, ortaklıklarında ve birlikteliklerinde yeni ve dengeli adımlar atmak isteyebilirsin. Ancak 3 Ekim civarında Mars ile Plüton arasındaki karşıtlık, içindeki yaratıcı gücü ortaya koyarken bazı güç mücadelelerine yol açabilir. Ayın ikinci yarısında ise odak noktan değişiyor; 23 Ekim'de Güneş'in Akrep burcuna geçmesiyle derinleşen mevzular, 26 Ekim'deki Boğa Dolunayı ile birlikte kendi kazançlarına ve bütçene yönelmene neden olabilir. 16 Ekim'deki Mars-Satürn desteği, adımlarını daha sağlam atmana yardım edebilir. Ay sonuna doğru Merkür'ün geri hareketi ve Mars açısı, eski konuşmaları tekrar gündeme getirebilir.",
-          "askIliskide": "Partnerinle olan iletişiminde 11 Ekim'deki Venüs-Mars gerilimi geçici anlaşmazlıklar yaratabilir. Birbirinizi kontrol etmeye çalışmak yerine ortak zemin aramayı seçmek aranızdaki bağı kuvvetlendirecektir. Ayın sonlarına doğru yaşanacak Güneş-Venüs buluşması, aranızdaki sevgiyi daha derin ve samimi bir boyuta taşıyabilir.",
-          "askYalniz": "Flört dünyanda Ekim başında oldukça heyecanlı ve tutkulu bir hava esebilir. Ancak 3 Ekim'de Venüs'ün geri hareketine başlaması, eski aşkların veya çözülmemiş konuların tekrar önüne gelmesine neden olabilir. Acele kararlar vermeden önce karşına çıkan kişilerin niyetini anlamak için kendine biraz zaman tanımalısın.",
-          "kariyer": "Mesleki alanda ortaklaşa yürütülen projeler ayın ilk yarısında hız kazanabilir. 26 Ekim'deki Dolunay ise kendi bütçeni, alacaklarını ve harcamalarını netleştirmek adına önemli bir dönüm noktası olabilir. Ay sonuna doğru başlayacak Merkür retrosu sebebiyle yeni imzalardan ziyade eski projeleri düzenlemek daha güvenli bir yol olabilir.",
-          "saglik": "Ay boyunca koşturmacanın ortasında kendi enerjini dengede tutmak önem kazanıyor. 3 Ekim'deki Mars-Neptün uyumu, ruhsal olarak dinlenmeye ve zihnini sakinleştirmeye ihtiyaç duyduğunu fısıldayabilir. Hareketli günlerin ardından kendine sessiz anlar yaratmak zindeliğini korumana yardım edecektir."
-        },
-        "taurus": {
-          "ad": "Boğa",
-          "ozet": "Günlük rutinlerini sadeleştirirken, ilişkilerinde geçmişten gelen düğümleri çözmeye odaklanacağın bir ay seni bekliyor.",
-          "genel": "Günlük yaşamının ritmini yeniden ayarlamak bu ayın ana temalarından biri haline geliyor. 10 Ekim'deki Terazi Yeni Ayı, iş yükünü ve günlük alışkanlıklarını daha dengeli bir hale getirmen için sana kapı aralayabilir. Ancak yöneticin Venüs'ün 3 Ekim'de geri hareketine başlaması, ay boyunca ikili ilişkilerinde ve ortaklıklarında geçmişe yönelik derin sorgulamalar yapmana yol açabilir. 7 Ekim civarında gerçekleşen Merkür-Venüs buluşması, yarım kalmış konuşmaları tamamlamak adına değerlendirilebilir. Ayın ikinci yarısında, 23 Ekim'den sonra ilişkiler alanı daha da hareketlenirken, 26 Ekim'de kendi burcunda gerçekleşen Dolunay kişisel duruşunu ve isteklerini netleştirmeni sağlayacak bir etki barındırıyor. Bu süreçte karşına çıkabilecek bazı gerilimlere karşı sakin kalmak ve kendi merkezinde durmak işini kolaylaştırabilir.",
-          "askIliskide": "İlişkinizde 3 Ekim'de başlayan Venüs retrosu, eski kırgınlıkların veya konuşulmamış konuların tekrar masaya yatırılmasına neden olabilir. 11 Ekim'deki Venüs-Mars karesi partnerinle aranda ufak güç savaşları yaratabileceğinden, uzlaşmacı bir tavır takınmak fayda sağlayacaktır. Ay sonunda eşinle veya sevgilinle arandaki bağları daha gerçekçi temellere oturtabilirsin.",
-          "askYalniz": "Geçmişte kalan birinin aniden seninle iletişim kurması Ekim ayında şaşırtıcı anlar yaratabilir. Venüs'ün geri hareketi, yeni bir aşka yelken açmak yerine önce eski duygusal bagajları temizlemenin daha sağlıklı olduğunu gösteriyor. Ay ortasındaki karşılaşmalarda aceleci kararlar almamalı, karşı tarafı tanımaya zaman vermelsin.",
-          "kariyer": "Günlük çalışma ortamında üstlendiğin sorumluluklar Yeni Ay ile birlikte yeniden şekillenebilir. İş arkadaşlarınla kurduğun iletişimde 20 Ekim civarında oluşabilecek gerilimleri profesyonel bir yaklaşımla yönetmek en iyisidir. Ayın sonlarında yaşanacak Dolunay, kendi sınırlarını belirlemen ve hedeflerine odaklanman konusunda seni destekleyebilir.",
-          "saglik": "Yoğun iş temposunun getirdiği stresi yönetmek bu ay en önemli önceliğin olabilir. Günlük rutinlerini çok fazla zorlamadan, bedeninin sesini dinleyerek hareket etmek sana iyi gelecektir. Ayın ikinci yarısında uyku düzenine ve dinlenme saatlerine özen göstermek enerjini dengeler."
-        },
-        "gemini": {
-          "ad": "İkizler",
-          "ozet": "Aşkta ve yaratıcı projelerinde yeni dengeler kurarken, iç dünyana dönüp dinlenmeye ihtiyaç duyacağın bir aydasın.",
-          "genel": "Hayatın keyifli yönlerine odaklanmak ve yaratıcılığını sergilemek için ekim ayının ilk yarısı oldukça hareketli geçebilir. 10 Ekim'de gerçekleşecek Terazi Yeni Ayı, hobilerin veya sanatsal çalışmaların konusunda sana taze başlangıçlar getirebilir. Ancak yöneticin Merkür'ün ayın hemen başında Mars ve Plüton ile yapacağı kare açılar, günlük düzeninde bazı fikir ayrılıklarına ve iletişim krizlerine yol açabilir. Bu gerilimleri yapıcı konuşmalarla çözmek mümkündür. Ayın ikinci yarısında, özellikle 23 Ekim'den sonra sorumlulukların ve iş yükün artabilir. 24 Ekim'de Merkür'ün Akrep burcunda geri hareketine başlamasıyla beraber işlerini planlarken daha dikkatli olman gerekebilir. 26 Ekim'deki Boğa Dolunayı ise seni biraz yavaşlamaya, sezgilerine kulak vermeye ve gürültüden uzaklaşarak dinlenmeye davet edebilir.",
-          "askIliskide": "İlişkinizde romantizmin canlanacağı, birlikte keyifli aktiviteler planlayabileceğiniz bir ay başlangıcı yaşanabilir. Ancak partnerinizle günlük sorumluluklar yüzünden yaşanabilecek fikir ayrılıklarını büyütecek fevri konuşmalardan kaçınmalısınız. Ayın sonuna doğru geçmişteki konuların açılması halinde sabırlı ve dinleyici bir tutum sergilemek aranızdaki bağı koruyacaktır.",
-          "askYalniz": "Sosyal çevrenizden veya arkadaş gruplarınızdan biriyle aranızda tatlı bir çekim oluşabilir. Yeni Ay döneminde flörtöz tavırlar öne çıksa da Ekim sonuna doğru başlayacak Merkür retrosu, yeni bir ilişkiye adım atmadan önce adımlarınızı sakinlikle atmanızı öneriyor. Eski sevgililerden gelebilecek mesajlar kafanızı karıştırabilir.",
-          "kariyer": "İş ortamında detaylar ve planlama gerektiren konular Ekim başında sizi biraz zorlayabilir. 24 Ekim'de başlayacak Merkür retrosu öncesinde önemli anlaşmaları tamamlamak ve belgeleri kontrol etmek iyi bir fikir olabilir. Dolunay ise perde arkasında kalmış bazı durumları fark etmenizi sağlayarak projelerinizde netlik sağlayabilir.",
-          "saglik": "Ayın ilk yarısında yüksek olan enerjiniz, ay sonuna doğru yerini daha sakin bir ritme bırakabilir. Zihinsel yorgunluğu azaltmak adına teknolojik aletlerden uzaklaşarak kendinize dinlenme zamanları yaratmak bu dönemde oldukça faydalı olacaktır."
-        },
-        "cancer": {
-          "ad": "Yengeç",
-          "ozet": "Ailen ve evinle ilgili dengeleri kurarken, sosyal çevrenden ve dostlarından destek göreceğin bir aya adım atıyorsun.",
-          "genel": "İç dünyana, evine ve köklerine odaklanarak başlayacağın bu ay, yaşam alanında yapacağın düzenlemeleri ön plana çıkarabilir. 3 Ekim'deki Yengeç Son Dördün'ü, duygusal olarak seni yoran bazı eski kalıpları geride bırakmana yardım edebilir. 10 Ekim'deki Terazi Yeni Ayı ile birlikte aile içinde yeni kararlar alınabilir veya evinde huzurlu bir atmosfer yaratmak için adımlar atabilirsin. Ancak aile içi ilişkilerde dengeyi korumak için bazen sessiz kalmayı seçmek faydalı olabilir. Ayın ikinci yarısında ise odak noktan tamamen değişmeye başlıyor. 23 Ekim'den itibaren yaratıcı enerjin yükselirken, 26 Ekim'de Boğa burcunda gerçekleşecek Dolunay, arkadaş çevren ve gelecek planlarınla ilgili bazı süreçleri görünür kılabilir. Bu dönemde sosyal çevrenden alacağın destekler, hedeflerini gerçekleştirmende sana rehberlik edebilir.",
-          "askIliskide": "Partnerinizle ev hayatınızdaki sorumlulukları paylaşırken daha dengeli ve anlayışlı olmanız gereken bir süreçtesiniz. Ay ortasında çıkabilecek küçük gerilimleri büyütecek tepkiler vermekten kaçınmalısınız. 23 Ekim sonrası ilişkinize daha eğlenceli, romantik ve yaratıcı bir hava hakim olmaya başlayacaktır.",
-          "askYalniz": "Yeni Ay ile birlikte evinizde vakit geçirmek size daha cazip gelebilir ancak ay sonuna doğru sosyalleşme isteğiniz artacaktır. 26 Ekim'deki Dolunay civarında arkadaş ortamlarınızda veya topluluk aktivitelerinde çekim hissedeceğiniz yeni insanlarla tanışabilirsiniz. Eski tanıdıkların da bu dönemde tekrar karşınıza çıkması olasıdır.",
-          "kariyer": "Geleceğe dair hedefleriniz ve projeleriniz konusunda 26 Ekim Dolunayı önemli bir netleşme getirebilir. İşbirlikleri ve ekip çalışmaları bu ayın ikinci yarısında daha verimli hale gelecektir. Maddi konularda ise ay boyunca planlı hareket etmek, bütçenizi kontrol altında tutarak ani harcamalardan uzak durmak size büyük kolaylık sağlayacaktır.",
-          "saglik": "Duygusal dalgalanmaların fiziksel enerjinizi etkilememesi için bu ay kendinize şefkat göstermek önem kazanıyor. Günlük rutininize dahil edeceğiniz hafif yürüyüşler ve meditasyon gibi sakinleştirici pratikler, zihinsel dengenizi korumanıza yardımcı olacaktır."
-        },
-        "leo": {
-          "ad": "Aslan",
-          "ozet": "Yakın çevrenle olan ilişkilerini düzenlerken, kariyerinde ve hedeflerinde netleşeceğin güçlü bir aya adım atıyorsun.",
-          "genel": "İletişim trafiğinin ve fikir alışverişlerinin oldukça yoğun olduğu bir ekim ayına giriş yapıyorsun. 10 Ekim'deki Terazi Yeni Ayı, yakın çevrenle olan ilişkilerini tazelemek ve yeni projeler üzerine konuşmak adına güzel olanaklar sunabilir. Ancak 4 Ekim'de Güneş-Satürn karşıtlığı yaşanırken, bazı sorumluluklar karşısında kendini kısıtlanmış hissetmen mümkündür. Sabırlı olmak bu sürecin anahtarıdır. Ayın ikinci yarısında, 15 Ekim'deki Güneş-Jüpiter altmışlığı sana destekleyici ve umut dolu bakış açıları kazandırabilir. 23 Ekim'de Güneş'in Akrep burcuna geçmesiyle odağın evine ve ailene kayarken, 26 Ekim'deki Boğa Dolunayı kariyerinde ve geleceğe yönelik hedeflerinde bazı durumları netleştirecektir. Üstlerinle kuracağın diyaloglarda sakin ve kararlı kalmak başarıyı getirebilir.",
-          "askIliskide": "İlişkinizde partnerinizle yapacağınız günlük konuşmalar ve kısa seyahatler aranızdaki havayı yumuşatabilir. Ancak 11 Ekim'deki Venüs-Mars karesi, ego savaşlarına girmemeniz konusunda sizi uyarıyor. Sevginizi ifade ederken daha yapıcı bir tutum benimsemeli ve birlikte ortak zeminler yaratmaya özen göstermelisiniz.",
-          "askYalniz": "Yakın çevrenizden veya seyahatler sırasında tanışacağınız biriyle heyecan verici bir diyalog başlayabilir. Ancak Ekim ayındaki Venüs retrosu, yeni ilişkiler konusunda acele etmemeniz gerektiğini hatırlatıyor. Karşınızdaki kişinin gerçek niyetini anlamak için zamana yayarak gözlem yapmak en doğrusudur.",
-          "kariyer": "İş hayatınızda üstlendiğiniz görevler ve sorumluluklar ayın başında sizi biraz yorabilir. Ancak 26 Ekim'deki Boğa Dolunayı, emeklerinizin karşılığını göreceğiniz ve kariyerinizde nerede durduğunuzu anlayacağınız önemli gelişmeleri beraberinde getirebilir. Üstlerinizle olan ilişkilerinizde dengeli ve profesyonel kalmak avantaj sağlayacaktır.",
-          "saglik": "Ay boyunca yüksek bir tempoda hareket etmek zihinsel olarak yorulmanıza neden olabilir. Gün içinde kısa nefes molaları vermek ve zihninizi gereksiz düşüncelerden arındırmak enerjinizi korumanıza yardımcı olacaktır."
-        },
-        "virgo": {
-          "ad": "Başak",
-          "ozet": "Maddi kaynaklarını dengeye oturturken, hayata bakış açını ve inançlarını tazeleyeceğin bir döneme giriyorsun.",
-          "genel": "Parasal konuları ve kendi değerini sorgulayarak başlayacağın bu ay, bütçeni düzenlemek adına önemli gelişmeler getirebilir. 10 Ekim'deki Terazi Yeni Ayı, yeni kazanç kapıları veya bütçe planlamaları konusunda sana destek sunacaktır. Ancak yöneticin Merkür'ün ay başındaki sert kare açıları, yakın çevrenle olan iletişiminde bazı anlaşmazlıklara yol açabilir. Ayın ikinci yarısında ise zihinsel olarak daha derin konulara yönelebilirsin. 23 Ekim'de Güneş'in Akrep burcuna geçmesiyle birlikte kardeşlerinle veya komşularınla olan bağların güçlenebilir. 24 Ekim'de Merkür'ün geri hareketine başlaması, eski fikirleri veya yarım kalmış eğitimleri tekrar masaya yatırmana neden olabilir. 26 Ekim'deki Boğa Dolunayı ise sana hayata daha geniş bir bakış alanı açacaktır.",
-          "askIliskide": "İlişkinizde ortak değerleriniz ve bütçe planlamalarınız üzerine konuşmak ayın ilk yarısında öne çıkabilir. Partnerinizle aranızdaki güven duygusunu tazelemek için samimi ve açık konuşmalar yapmanız gerekebilir. Ay sonuna doğru yaşanacak fikir ayrılıklarını ise anlayışlı bir tavırla aşabilirsiniz.",
-          "askYalniz": "Değer verdiğiniz insanlarla bir arada olmak ve kendinizi güvende hissetmek bu ay her şeyden önemli olabilir. Ekim ayındaki Venüs retrosu sebebiyle eski flörtlerinizin tekrar kapınızı çalması mümkündür. Karar vermeden önce geçmişte yaşanan sorunlerin gerçekten çözülüp çözülmediğini iyi analiz etmelisiniz.",
-          "kariyer": "Maddi durumunuzu iyileştirmek adına yapacağınız planlar Yeni Ay ile birlikte netleşebilir. Ancak 24 Ekim'de başlayacak Merkür retrosu sebebiyle imza atacağınız belgelere ve yapacağınız yazışmalara ekstra dikkat etmeniz gerekebilir. 26 Ekim Dolunayı ise yarım kalmış bir projeyi tamamlamak için uygun bir zamandır.",
-          "saglik": "Yoğun zihinsel aktivitelerin ardından dinlenmeye zaman ayırmak bu ay çok önemlidir. Gününün koşturmacası içinde sakinleştirici hobiler edinmek ve kendinize sessiz bir alan yaratmak zihinsel dengenizi korumanızı kolaylaştıracaktır."
-        },
-        "libra": {
-          "ad": "Terazi",
-          "ozet": "Kendi kimliğini ve isteklerini parlatırken, ortaklaşa kaynaklarında ve bütçende dengeler kuracağın bir aya başlıyorsun.",
-          "genel": "Senin dönemin başladı ve gökyüzü tüm ışığıyla senin üzerinde parlıyor. 10 Ekim'de burcunda gerçekleşecek Yeni Ay, hayatının her alanında yepyeni sayfalar açman için sana güçlü bir başlangıç imkanı verebilir. Ancak yöneticin Venüs'ün 3 Ekim'de Akrep burcunda geri hareketine başlaması, kendi değerini ve maddi kaynaklarını sorguladığın bir süreci de beraberinde getirecektir. Bu süreçte harcamalarını gözden geçirmek faydalı olabilir. Ayın ikinci yarısında, özellikle 23 Ekim'de Güneş'in Akrep burcuna geçmesiyle odak noktan tamamen finansal konulara kayıyor. 25 Ekim'de Venüs'ün geri hareketle burcuna dönmesi, geçmiş ilişkileri tekrar gündeme getirebilir. 26 Ekim'deki Boğa Dolunayı ise ortaklaşa kazançlar, borçlar veya alacaklar konusunda netleşmeler yaşamanı sağlayacaktır.",
-          "askIliskide": "Burcunuzdaki Yeni Ay, ilişkinizde taze bir nefes gibi hissettirebilir. Ancak 11 Ekim'deki Venüs-Mars karesi partnerinizle aranızda değer algısı yüzünden küçük gerilimler yaratabilir. Karşılıklı saygıyı koruyarak hareket etmeli ve geçmişte kalmış kırgınlıkları tekrar açmak yerine şimdiki zamana odaklanmalısınız.",
-          "askYalniz": "Kendinizi her zamankinden daha çekici hissedeceğiniz bu ayda, yeni tanışmalar yaşanabilir. Ancak Venüs'ün geri hareketi sebebiyle eski sevgililerinizin aniden hayatınıza dönmek istemesi kafanızı karıştırabilir. Acele kararlar vermeden önce kalbinizin sesini dinlemek ve sürece zaman tanımak en iyisidir.",
-          "kariyer": "Finansal konularda dengeli adımlar atmanız gereken bir aydasınız. 26 Ekim'deki Dolunay ortaklaşa kazançlar, banka işleri veya beklediğiniz bir ödeme konusunda sonuçlar getirebilir. Ay sonuna doğru başlayacak Merkür retrosu döneminde büyük alım satımlar yapmaktansa mevcut bütçenizi korumaya odaklanmak daha güvenlidir.",
-          "saglik": "Kendi burç döneminizde enerjiniz oldukça yüksek olacaktır ancak kendinizi aşırı yormaktan kaçınmak iyi gelecektir. Günlük ritminizi dengede tutmak adına bedeninize ihtiyaç duyduğu dinlenme sürelerini tanımak, zihinsel ve fiziksel dengenizi korumanızı sağlayacaktır."
-        },
-        "scorpio": {
-          "ad": "Akrep",
-          "ozet": "İç dünyanda derin arınmalar yaşarken, ay sonunda ilişkilerinde güçlü farkındalıklar kazanacağın bir döneme giriyorsun.",
-          "genel": "Ekim ayının ilk yarısında enerjini dış dünyadan çok kendi iç dünyana yönlendirmek isteyebilirsin. 10 Ekim'deki Terazi Yeni Ayı, zihnini meşgul eden bazı yüklerden kurtulman ve ruhsal olarak hafiflemen için sana yardımcı olabilir. Ancak yöneticin Mars'ın ay başında Plüton ile yapacağı karşıtlık, kariyer hedeflerinde veya toplum önündeki duruşunda bazı güç savaşlarını tetikleyebilir. Sakinliğini koruyarak bu dönemi büyük bir dönüşüm imkanına çevirebilirsin. Ayın ikinci yarısında ise sahneye sen çıkıyorsun. 23 Ekim'de Güneş'in kendi burcuna geçmesiyle enerjin ve motivasyonun yükselecektir. 24 Ekim'de Merkür'ün burcunda retroya başlaması ise eski kararları gözden geçirtir. 26 Ekim'de karşıt burcunda gerçekleşecek Boğa Dolunayı ise ikili ilişkilerinde önemli kararlar vermene yol açabilir.",
-          "askIliskide": "26 Ekim'deki Boğa Dolunayı partnerinizle olan ilişkinizde önemli bir dönüm noktası olabilir. Bu süreçte karşı tarafın ihtiyaçlarını anlamaya çalışmak ve güç mücadelelerinden uzak durmak aranızdaki uyumu artıracaktır. Ayın sonlarında yaşanacak Güneş-Venüs buluşması ise sevginizi daha derin ve tutkulu bir şekilde hissetmenizi sağlayabilir.",
-          "askYalniz": "Ay başında geçmişe yönelik duygusal sorgulamalar yapmanız olasıdır. 3 Ekim'de burcunuzda retro hareketine başlayan Venüs, eski sevgililerle ilgili konuları tekrar önünüze getirebilir. Yeni bir ilişkiye başlamadan önce eski yaraların tamamen kapandığından emin olmak için kendinize zaman tanımalısınız.",
-          "kariyer": "Kariyer evinizdeki Mars hareketliliği iş hayatınızda büyük adımlar atma isteği uyandırabilir ancak fevri kararlardan kaçınmak faydalıdır. 24 Ekim'de burcunuzda başlayacak Merkür retrosu, yeni projelere başlamaktansa eski işleri tamamlamanız gerektiğini gösteriyor. Dolunay ise iş ortaklıklarınızı veya anlaşmalarınızı netleştirebilir.",
-          "saglik": "Ruhsal ve zihinsel olarak kendinizi yenileyeceğiniz bir aydasınız. Ayın ilk yarısında kendinize bolca zaman ayırmak, uyku düzeninizi korumak ve zihninizi gereksiz kaygılardan arındırmak genel enerjinizi tazeleyerek sizi ay sonuna hazırlayacaktır."
-        },
-        "sagittarius": {
-          "ad": "Yay",
-          "ozet": "Sosyal çevrende yeni planlar yaparken, ay sonunda günlük yaşamını ve alışkanlıklarını düzene sokacağın bir süreçtesin.",
-          "genel": "Geleceğe dair hedeflerini, projelerini ve arkadaşlık ilişkilerini yapılandıracağın hareketli bir ekim ayına adım atıyorsun. 10 Ekim'deki Terazi Yeni Ayı, sosyal çevrene taze bir soluk getirirken, yeni gruplara dahil olmanı da kolaylaştırabilir. 15 Ekim'de yöneticin Jüpiter'in Güneş ile yapacağı olumlu açı, inançlarını ve hayallerini gerçekleştirmek adına sana büyük bir iyimserlik ve genişleme imkanı sunacaktır. Bu süreçte karşına çıkan yeni fikirleri iyi değerlendirmelisin. Ayın ikinci yarısında ise gökyüzünün enerjisi biraz daha içe dönük bir hal alıyor. 23 Ekim'de Güneş'in Akrep burcuna geçişiyle birlikte dinlenme ve zihinsel olarak arınma ihtiyacın artabilir. 26 Ekim'deki Boğa Dolunayı ise günlük iş yükünü, rutinlerini ve çalışma ortamındaki dengeleri netleştirmen için güçlü bir etki sunacaktır.",
-          "askIliskide": "Partnerinizle birlikte geleceğe yönelik ortak planlar yapmak ve sosyal ortamlarda vakit geçirmek ayın ilk yarısında ilişkinize iyi gelebilir. Ancak ay sonunda günlük hayatın getirdiği koşturmaca aranızda ufak gerilimlere yol açabileceğinden, birbirinize karşı daha anlayışlı olmanızda fayda vardır.",
-          "askYalniz": "Arkadaş ortamlarınızda veya katıldığınız sosyal organizasyonlarda yeni insanlarla tanışmanız mümkündür. Ekim ortasındaki olumlu açılar, aşk hayatınızda şanslı karşılaşmalara zemin hazırlayabilir. Ancak aceleci davranmadan, karşınızdaki kişileri zamana yayarak tanımayı seçmek daha sağlıklı birliktelikler kurmanızı sağlayacaktır.",
-          "kariyer": "Gelecek planlarınız ve işbileriniz Yeni Ay ile birlikte hız kazanabilir. 26 Ekim'deki Dolunay ise günlük çalışma düzeninizde, projelerinizde veya iş yerindeki sorumluluklarınızda beklediğiniz sonuçları almanıza yardımcı olacaktır. Bu dönemde detay gerektiren işleri tamamlamak ve düzen kurmak size avantaj sağlar.",
-          "saglik": "Ay sonunda yaşanacak Dolunay, günlük alışkanlıklarınızı ve yaşam ritminizi düzenlemeniz konusunda sizi teşvik edebilir. Çok fazla koşturmaktan kaynaklanan yorgunluğu azaltmak adına dinlenme saatlerinizi artırmak ve zihninizi sakinleştirecek aktivitelere yönelmek bu süreçte size iyi gelecektir."
-        },
-        "capricorn": {
-          "ad": "Oğlak",
-          "ozet": "Kariyerinde güçlü hedefler belirlerken, aşk hayatında ve yaratıcı projelerinde keyifli netleşmeler yaşayacağın bir aydasın.",
-          "genel": "İş hayatında ve toplum önündeki duruşunda yeni sorumluluklar üstleneceğin önemli bir aya adım atıyorsun. 10 Ekim'deki Terazi Yeni Ayı, kariyerinde yeni adımlar atmak ve hedeflerini netleştirmek adına sana büyük bir destek verebilir. Ancak 4 Ekim'de yöneticin Satürn'ün Güneş ile yapacağı karşıtlık, ev ve iş arasındaki dengeyi kurarken seni biraz zorlayabilir. Bu süreçte sabırlı olmak ve sorumluluklarını planlı bir şekilde yürütmek işini kolaylaştıracaktır. 16 Ekim'deki Mars-Satürn desteği ise adımlarını daha sağlam atmanı sağlayabilir. Ayın ikinci yarısında, 23 Ekim'den sonra sosyal çevren ve arkadaşlıkların ön plana çıkarken, 26 Ekim'deki Boğa Dolunayı aşk hayatında, hobilerinde ve yaratıcı işlerinde beklediğin keyifli sonuçları beraberinde getirecektir.",
-          "askIliskide": "İlişkinizde kariyerinizin getirdiği yoğunluk sebebiyle partnerinizi ihmal etmemeye özen göstermelisiniz. Ayın ikinci yarısında yaşanacak Dolunay, aranızdaki romantizmi canlandırmak ve birlikte keyifli vakit geçirmek için güzel ortamlar sunabilir. Karşılıklı beklentilerinizi netleştirerek bağınızı daha da güçlendirebilirsiniz.",
-          "askYalniz": "Ayın ilk yarısında iş odaklı olsanız da ay sonuna doğru aşk hayatınız hareketlenmeye başlayacaktır. 26 Ekim'deki Dolunay, hobileriniz aracılığıyla veya sosyal ortamlarda çekici biriyle tanışmanıza vesile olabilir. Eski flörtlerinizden gelebilecek bazı haberler ise geçmişteki duygularınızı gözden geçirmenize yol açabilir.",
-          "kariyer": "Kariyerinizde yeni projeler ve anlaşmalar Yeni Ay ile birlikte gündeme gelebilir. Ancak üstlerinizle olan ilişkilerinizde ay başında yaşanabilecek sorumluluk gerilimlerini soğukkanlılıkla yönetmeniz gerekebilir. 16 Ekim sonrasında ise işlerinizin daha akıcı, planlı ve sağlam bir şekilde ilerlediğini fark edebilirsiniz.",
-          "saglik": "Yoğun iş temposu ve ailevi sorumluluklar enerjinizi tüketebilir. Bedeninizin sesini dinlemek, kendinize dinlenme araları vermek ve zihninizi boşaltacak yürüyüşler yapmak bu yoğun dönemde enerjinizi yüksek tutmanıza yardımcı olacaktır."
-        },
-        "aquarius": {
-          "ad": "Kova",
-          "ozet": "Hayata bakış açını genişletirken, kariyerinde hedeflerine odaklanacağın ve evinde dengeler kuracağın bir aya giriyorsun.",
-          "genel": "Yeni fikirler edinmek ve ufkunu genişletmek için ekim ayının ilk yarısı oldukça destekleyici bir atmosfer sunuyor. 10 Ekim'deki Terazi Yeni Ayı, yeni bir eğitim, seyahat veya hayat felsefesi konusunda taze başlangıçlar yapmanı sağlayabilir. Ancak 4 Ekim'deki Güneş-Satürn karşıtlığı, yakın çevrenle olan iletişiminde veya fikirlerini aktarırken bazı engellerle karşılaşabileceğini gösteriyor. Sabırlı ve yapıcı olmak bu engelleri aşmana yardımcı olacaktır. 16 Ekim'de burcundaki Plüton'un geri hareketini sonlandırması ise kendi kişisel gücünü yeniden kazanmanı ve dönüşümünü hızlandırmanı sağlayabilir. Ayın ikinci yarısında, 23 Ekim'de Güneş'in Akrep burcuna geçmesiyle kariyerine daha fazla odaklanırken, 26 Ekim'deki Boğa Dolunayı ev ve aile hayatındaki bazı konuları netleştirecektir.",
-          "askIliskide": "Partnerinizle birlikte yeni yerler keşfetmek ve farklı konular üzerine sohbet etmek ayın başında ilişkinizi canlandırabilir. Ancak ayın sonuna doğru yaşanacak Dolunay, ev ve aile içindeki sorumluluklar yüzünden aranızda gerilim yaratabilir. Birbirinizin özel alanlarına saygı göstererek bu dönemi sakinlikle geçirmelisiniz.",
-          "askYalniz": "Hayata bakış açınızı paylaşabileceğiniz, entelektüel olarak sizi besleyen insanlarla tanışmak bu ay mümkündür. Seyahatler veya eğitim ortamları yeni flört ihtimallerini aralayabilir. Ancak Ekim sonundaki Merkür retrosu öncesinde, yeni bir ilişkiye hemen başlamak yerine karşınızdaki kişiyi iyice tanımayı seçmek daha faydalı olacaktır.",
-          "kariyer": "Eğitim, yayıncılık veya uzaklarla ilgili projeleriniz Yeni Ay ile birlikte hız kazanabilir. 23 Ekim'den sonra ise tüm dikkatinizi iş hayatınıza ve hedeflerinize yönlendirmeniz gerekebilir. Dolunay dönemi, ev ve iş arasındaki dengeyi kurarken geçmişten gelen bazı ailevi durumları da çözmenizi sağlayabilir.",
-          "saglik": "Zihinsel olarak çok yoğun olduğunuz bu ayda, kendinize sessiz dinlenme anları yaratmak büyük önem taşıyor. Enerjinizi dengede tutmak adına hafif egzersizler yapmak ve uykunuza özen göstermek kendinizi daha dinç ve motive hissetmenize yardımcı olacaktır."
-        },
-        "pisces": {
-          "ad": "Balık",
-          "ozet": "Finansal ortaklıklarını ve paylaşımlarını düzenlerken, yakın çevrenle olan iletişiminde netleşeceğin bir aydasın.",
-          "genel": "Ortaklaşa kazançlar, borçlar veya paylaşılan kaynaklar üzerine odaklanarak ekim ayına başlıyorsun. 10 Ekim'de gerçekleşecek Terazi Yeni Ayı, finansal ortaklıklar kurmak veya bütçeni dengeye oturtmak adına sana yeni imkanlar sunabilir. Ancak 4 Ekim civarındaki Güneş-Satürn karşıtlığı, maddi konularda bazı kısıtlanmalar ve sorumluluklar hissedebileceğini gösteriyor. Sabırlı adımlar atmak bu süreçte fayda sağlayacaktır. 15 Ekim'de yöneticin Jüpiter'in Güneş ile yapacağı destekleyici açı, iş yaşamında ve günlük rutinlerinde sana şanslı gelişmeler getirebilir. Ayın ikinci yarısında ise seyahat ve eğitim planların önem kazanıyor. 26 Ekim'deki Boğa Dolunayı yakın çevrenle olan ilişkilerini, kardeşlerinle olan diyaloglarını ve yarım kalmış anlaşmalarını net bir sonuca ulaştıracaktır.",
-          "askIliskide": "İlişkinizde paylaşımlarınız ve maddi konular ayın ilk yarısında ön plana çıkabilir. Güven duygusunu pekiştirmek için partnerinizle derin ve samimi konuşmalar yapmanız gerekebilir. Ay sonundaki Dolunay ise yakın çevrenizle birlikte yapacağınız kısa seyahatlerin aranızdaki iletişimi kuvvetlendireceğini gösteriyor.",
-          "askYalniz": "Bu ay kendinizi duygusal olarak daha derin ve gizemli hissedebilirsiniz. Geçmişten gelen bazı yarım kalmış konuları şifalandırmak adına 3 Ekim'de başlayan Venüs retrosunu kullanabilirsiniz. Aceleyle yeni bir ilişkiye atılmaktansa, kendi içinizdeki sevgi dengesini bulmaya ve geçmişin yüklerini bırakmaya odaklanmalısınız.",
-          "kariyer": "Finansal konularda yeni düzenlemeler ve bütçe planlamaları Yeni Ay civarında gündeme gelebilir. 15 Ekim'deki Jüpiter desteği iş projelerinizde veya günlük görevlerinizde işlerinizi kolaylaştıracaktır. Ay sonuna doğru başlayacak Merkür retrosu sebebiyle yeni sözleşmeler imzalamadan önce her ayrıntıyı dikkatle incelemek önem taşır.",
-          "saglik": "Ay boyunca ruhsal dengenizi korumak adına kendinize sakin zamanlar yaratmak faydalı olacaktır. Günün stresini azaltmak için doğada vakit geçirmek veya meditasyon yapmak içsel huzurunuzu korumanıza ve enerjinizi yüksek tutmanıza yardımcı olur."
         }
       }
     }

@@ -1,0 +1,331 @@
+{
+  "baslangic": "2026-12-01",
+  "bitis": "2026-12-31",
+  "uretildi": "2026-11-30T21:27:16Z",
+  "model": "gemini-3.6-flash",
+  "gokyuzu": {
+    "konumlar": {
+      "Güneş": {
+        "burc": "Yay",
+        "retro": false
+      },
+      "Merkür": {
+        "burc": "Akrep",
+        "retro": false
+      },
+      "Venüs": {
+        "burc": "Terazi",
+        "retro": false
+      },
+      "Mars": {
+        "burc": "Başak",
+        "retro": false
+      },
+      "Jüpiter": {
+        "burc": "Aslan",
+        "retro": false
+      },
+      "Satürn": {
+        "burc": "Koç",
+        "retro": true
+      },
+      "Uranüs": {
+        "burc": "İkizler",
+        "retro": true
+      },
+      "Neptün": {
+        "burc": "Koç",
+        "retro": true
+      },
+      "Plüton": {
+        "burc": "Kova",
+        "retro": false
+      }
+    },
+    "olaylar": [
+      {
+        "tarih": "2026-12-01",
+        "saat": "09:09",
+        "tur": "evre",
+        "metin": "Son Dördün, Başak 9°",
+        "evre": "Son Dördün"
+      },
+      {
+        "tarih": "2026-12-04",
+        "saat": "10:03",
+        "tur": "aci",
+        "metin": "Merkür–Jüpiter kare"
+      },
+      {
+        "tarih": "2026-12-04",
+        "saat": "11:12",
+        "tur": "gecis",
+        "metin": "Venüs Akrep burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-04",
+        "saat": "22:26",
+        "tur": "aci",
+        "metin": "Mars–Uranüs kare"
+      },
+      {
+        "tarih": "2026-12-06",
+        "saat": "11:33",
+        "tur": "gecis",
+        "metin": "Merkür Yay burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-07",
+        "saat": "13:16",
+        "tur": "aci",
+        "metin": "Merkür–Neptün üçgen"
+      },
+      {
+        "tarih": "2026-12-08",
+        "saat": "13:29",
+        "tur": "aci",
+        "metin": "Merkür–Uranüs karşıt"
+      },
+      {
+        "tarih": "2026-12-08",
+        "saat": "22:30",
+        "tur": "aci",
+        "metin": "Merkür–Plüton altmışlık"
+      },
+      {
+        "tarih": "2026-12-09",
+        "saat": "03:52",
+        "tur": "evre",
+        "metin": "Yeni Ay, Yay 16°",
+        "evre": "Yeni Ay"
+      },
+      {
+        "tarih": "2026-12-09",
+        "saat": "16:41",
+        "tur": "aci",
+        "metin": "Merkür–Mars kare"
+      },
+      {
+        "tarih": "2026-12-09",
+        "saat": "21:33",
+        "tur": "aci",
+        "metin": "Venüs–Plüton kare"
+      },
+      {
+        "tarih": "2026-12-11",
+        "saat": "02:29",
+        "tur": "retro",
+        "metin": "Satürn Koç burcunda düz harekete dönüyor (retro bitiyor)"
+      },
+      {
+        "tarih": "2026-12-11",
+        "saat": "16:25",
+        "tur": "aci",
+        "metin": "Merkür–Satürn üçgen"
+      },
+      {
+        "tarih": "2026-12-12",
+        "saat": "12:15",
+        "tur": "aci",
+        "metin": "Venüs–Mars altmışlık"
+      },
+      {
+        "tarih": "2026-12-13",
+        "saat": "01:11",
+        "tur": "retro",
+        "metin": "Neptün Koç burcunda düz harekete dönüyor (retro bitiyor)"
+      },
+      {
+        "tarih": "2026-12-13",
+        "saat": "03:55",
+        "tur": "retro",
+        "metin": "Jüpiter Aslan burcunda geri harekete başlıyor (retro başlıyor)"
+      },
+      {
+        "tarih": "2026-12-17",
+        "saat": "08:43",
+        "tur": "evre",
+        "metin": "İlk Dördün, Balık 25°",
+        "evre": "İlk Dördün"
+      },
+      {
+        "tarih": "2026-12-19",
+        "saat": "00:21",
+        "tur": "aci",
+        "metin": "Güneş–Jüpiter üçgen"
+      },
+      {
+        "tarih": "2026-12-21",
+        "saat": "23:50",
+        "tur": "gecis",
+        "metin": "Güneş Oğlak burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-23",
+        "saat": "14:38",
+        "tur": "aci",
+        "metin": "Güneş–Neptün kare"
+      },
+      {
+        "tarih": "2026-12-23",
+        "saat": "21:03",
+        "tur": "aci",
+        "metin": "Merkür–Jüpiter üçgen"
+      },
+      {
+        "tarih": "2026-12-24",
+        "saat": "04:28",
+        "tur": "evre",
+        "metin": "Dolunay, Yengeç 2°",
+        "evre": "Dolunay"
+      },
+      {
+        "tarih": "2026-12-25",
+        "saat": "21:23",
+        "tur": "gecis",
+        "metin": "Merkür Oğlak burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-26",
+        "saat": "22:47",
+        "tur": "aci",
+        "metin": "Merkür–Neptün kare"
+      },
+      {
+        "tarih": "2026-12-30",
+        "saat": "02:28",
+        "tur": "aci",
+        "metin": "Güneş–Satürn kare"
+      },
+      {
+        "tarih": "2026-12-30",
+        "saat": "21:59",
+        "tur": "evre",
+        "metin": "Son Dördün, Terazi 9°",
+        "evre": "Son Dördün"
+      },
+      {
+        "tarih": "2026-12-31",
+        "saat": "02:55",
+        "tur": "aci",
+        "metin": "Merkür–Satürn kare"
+      },
+      {
+        "tarih": "2026-12-31",
+        "saat": "15:03",
+        "tur": "aci",
+        "metin": "Güneş–Mars üçgen"
+      }
+    ]
+  },
+  "burclar": {
+    "aries": {
+      "ad": "Koç",
+      "ozet": "Ufkunuzu genişleten fikirlerle başlayıp ay sonunda yuvanıza ve hedeflerinize odaklandığınız dengeli bir dönem.",
+      "genel": "Zihinsel ufkunu genişletme arzusu ve hayata daha esnek bir noktadan bakma isteği Aralık ayının ilk günlerinde belirginleşiyor. 9 Aralık tarihinde gerçekleşen Yay burcundaki Yeni Ay etrafında yeni bir eğitim, araştırma veya yolculuk fikri sende heyecan uyandırabilir. Hafta ortasında yöneticin Mars'ın Uranüs ve Merkür ile temasları günlük temposunda aceleci kararlar almana sebep olabilir. 11 Aralık'ta Satürn'ün ve 13 Aralık'ta Neptün'ün ileri harekete başlamasıyla zihnindeki belirsizlikler dağılmaya başlıyor. Ayın ikinci yarısında 21 Aralık'ta Güneş'in Oğlak burcuna geçişiyle odağın tamamen sorumluluklarına ve kariyer planlarına kayabilir. 24 Aralık tarihindeki Yengeç Dolunay'ı ise ev ve aile hayatındaki dengeleri fark etmeni sağlıyor. Dönemin son günlerinde Güneş ile Mars arasındaki uyumlu açı içsel gücünü toplamana yardım ediyor. Bu süreçte hem kişisel gelişimin hem de uzun vadeli projelerin için sağlam zeminler hazırlayabilirsin.",
+      "askIliskide": "Sevgilinle birlikte yeni planlar yapmak ve ortak bir vizyon geliştirmek dönemin ilk günlerinde bağınızı güçlendirebilir. Ayın ortasında günlük rutinlerin getirdiği yorgunluk kısa süreli gerginlikler yaratabilir. 24 Aralık Dolunay dönemi ise evinizde sıcak ve paylaşımcı bir ortam kurmak için uygun bir zaman sunuyor.",
+      "askYalniz": "Yeni insanlarla tanışma isteğin ayın ilk haftalarında farklı çevrelerde karşına ilgi çekici adaylar çıkarabilir. Ortak değerleri paylaştığın biriyle yakınlaşma ihtimalin 12 Aralık civarında güçlenebilir. Ay sonuna doğru ise kendi alanında kalmayı ve hislerini aceleye getirmeden tartmayı tercih edebilirsin.",
+      "kariyer": "İş hayatında yoğun bir tempo ile başlayan Aralık ayı, günlük sorumlulukları düzene sokma fırsatı veriyor. 9 Aralık civarında yeni projeler veya eğitim adımları gündeme gelebilir. Ayın ikinci yarısında hedeflerine odaklanıp somut adımlar atmak kolaylaşırken, 24 Aralık sonrasında ev ile iş arasındaki zaman yönetimini iyi kurgulamak önem kazanıyor.",
+      "saglik": "Temponun yükseldiği ilk günlerde kendi ritmini korumaya özen gösterebilirsin. Ay ortasından itibaren yavaşlayan zihinsel akış daha huzurlu hissettirecektir. Yılın son günlerinde akşam saatlerini dinlenmeye ayırmak sana iyi gelebilir."
+    },
+    "taurus": {
+      "ad": "Boğa",
+      "ozet": "Derin bağlar ve finansal paylaşımlarla şekillenen bu ay, ilerleyen günlerde zihinsel bir ferahlık ve iletişim kolaylığı getiriyor.",
+      "genel": "Ortak bütçe, finansal kaynaklar ve yakın ilişkilerdeki paylaşım konuları Aralık ayının başında zihnini meşgul edebilir. Yöneticin Venüs'ün 4 Aralık'ta Akrep burcuna geçişi ikili ilişkilerine yoğun bir derinlik katıyor. 9 Aralık Yay Yeni Ay'ı bütçeni düzenleme ve ortaklıkları yeniden ele alma kararlılığı getirebilir. Aynı gün gerçekleşen Venüs-Plüton karesi ilişkilerde kontrol arzusunu tetiklese de 12 Aralık'taki Venüs-Mars altmışlığı uyumlu ve yapıcı çözümler üretmeni kolaylaştırıyor. Ayın ikinci yarısında 21 Aralık'ta Güneş'in Oğlak burcuna geçişi bakış açına genişlik ve huzur kazandırıyor. 24 Aralık tarihindeki Yengeç Dolunay'ı yakın çevrenle olan iletişimi ve yarım kalmış sohbetleri aydınlatıyor. Dönemin son günlerinde geleceğe yönelik adımlarını daha sağlam temellere oturtma imkanı bulabilirsin.",
+      "askIliskide": "Partnerinle arandaki duygusal bağı ve güveni derinleştirmek istediğin bir aya giriyorsun. 4 Aralık sonrasında aranızdaki paylaşımlar daha tutkulu ancak zaman zaman hassas hale gelebilir. 12 Aralık civarında birbirinize ayıracağınız nitelikli zaman ilişkinize güven ve sıcaklık katabilir.",
+      "askYalniz": "Ayın ilk yarısında güçlü ve karizmatik kişilerin ilgisini çekmen olası görünüyor. Karşındaki insanı tanımaya çalışırken gizemli tavırlar ilgini artırabilir. 24 Aralık civarında yakın çevren veya arkadaş vesilesiyle zihinsel olarak tam uyum sağladığın biriyle karşılaşabilirsin.",
+      "kariyer": "Maddi konular ve ortaklı projeler dönemin başında öncelik kazanıyor. 9 Aralık Yeni Ay dönemi mali tabloları netleştirmek için imkan sunarken, ay ortasında iş arkadaşlarıyla iş birliği kurmak kolaylaşıyor. 21 Aralık sonrasında ise vizyonunu genişletecek yeni kararlar alabilir ve ertelenmiş projeleri harekete geçirebilirsin.",
+      "saglik": "Ayın ilk haftalarında zihinsel gerginlikten uzak durmak önem taşıyor. Ayın ikinci yarısında doğada vakit geçirmek veya sakin yürüyüşler yapmak enerjini dengeleyecektir. Yıl kapanırken kendi tempona sadık kalmak rahatlatabilir."
+    },
+    "gemini": {
+      "ad": "İkizler",
+      "ozet": "Karşılıklı konuşmaların öne çıktığı bir dönemden geçerken bütçe ve güven arayışı netlik kazanıyor.",
+      "genel": "Ortaklıklar ve ikili diyalogların ağırlık kazandığı bir atmosferle Aralık kapılarını açıyor. Yöneticin Merkür'ün 6 Aralık'ta Yay burcuna geçişi ve 9 Aralık Yeni Ay'ı yakın bağlarında taze fikirler uyandırabilir. Ayın ilk haftalarında Merkür'ün Uranüs ve Mars ile sert temas kurduğu günlerde iletişimde aceleci tepkiler vermekten kaçınmak faydalı olur. 11 Aralık'ta Merkür-Satürn üçgeni ve 23 Aralık'ta Merkür-Jüpiter üçgeni sayesinde zihnindeki fikirleri sağlam bir zemine oturtma şansı bulabilirsin. Günler 21 Aralık'a yaklaştıkça ve Merkür 25 Aralık'ta Oğlak burcuna geçtiğinde dikkatin ortak bütçelere ve derin sorumluluklara kayıyor. 24 Aralık Yengeç Dolunay'ı kendi öz değerini ve maddi dengeni görünür kılıyor. Dönem kapanırken gerçekçi planlar zihnini rahatlatabilir.",
+      "askIliskide": "Partnerinle arandaki iletişimin hızlandığı bu günlerde samimi diyaloglar öne çıkıyor. Ay ortasındaki gezegen açıları zaman zaman fikir ayrılığı yaratsa da 11 Aralık sonrasında ortak dilde buluşmak kolaylaşıyor. Dönem biterken baş başa geçireceğiniz dingin anlar bağınızı güçlendirebilir.",
+      "askYalniz": "9 Aralık Yay Yeni Ay'ı çevrende sohbeti derin ve zihni açık insanları öne çıkarabilir. Ay ortasında tanışacağın kişilerle aceleci kararlar almak yerine akışa zaman tanımak iyi gelecektir. 23 Aralık civarındaki uyumlu açılar samimi bir yakınlaşmaya zemin hazırlayabilir.",
+      "kariyer": "İş ortaklıkları ve imzalanacak belgeler dönemin ilk haftalarında temel gündemini oluşturuyor. 8 ve 9 Aralık tarihlerinde iletişim trafiğini sakince yürütmek ve detayları incelemek önem taşıyor. 21 Aralık sonrasında ise bütçe yönetimi ile kaynak dağılımına odaklanarak yıla sağlam bir noktada veda edebilirsin.",
+      "saglik": "Zihinsel temponun yüksek seyrettiği günlerde kısa mola aralıkları vermek iyi gelecektir. Dönem sonuna doğru günlük ritmini yavaşlatmak ve uyku saatlerine özen göstermek bedenine ihtiyacı olan dinlenmeyi sunar."
+    },
+    "cancer": {
+      "ad": "Yengeç",
+      "ozet": "Günlük düzenini yapılandırarak başladığın dönemi, ilişkilerinde tazelenme ve kişisel farkındalıkla tamamlıyorsun.",
+      "genel": "Günlük hayatının ritmini ve çalışma alanını düzenleme arzusuyla döneme adım atıyorsun. 9 Aralık Yay Yeni Ay'ı alışkanlıklarını tazelenmiş bir bakışla ele alma imkanı veriyor. Temponun arttığı ilk günlerde zaman yönetimine özen göstermek enerjini korumanı sağlar. Satürn ve Neptün'ün 11 ve 13 Aralık'ta Koç burcunda ileri harekete geçmesi zihnindeki soru işaretlerini azaltıp geleceğe daha net bakmana destek oluyor. Kış gündönümüyle birlikte 21 Aralık'ta Güneş'in Oğlak burcuna geçmesi odağını doğrudan ikili ilişkilere kaydırıyor. 24 Aralık'ta burcundaki Yengeç Dolunay'ı duygusal ihtiyaçlarını belirgin bir şekilde gün yüzüne çıkarıyor. Kapanış günlerinde hem kendi arzularına hem de sevdiklerinin beklentilerine dengeli bir alan açabilirsin.",
+      "askIliskide": "Tempolu başlayan günlerde partnerinle vakit geçirmekte zorlansan da anlayış ön planda kalıyor. 21 Aralık sonrasında Güneş'in karşıt alanına geçmesiyle ilişkinizdeki paylaşım ve romantizm artıyor. 24 Aralık Dolunay'ı hissettiklerini içtenlikle ifade etmen için güzel bir atmosfer yaratıyor.",
+      "askYalniz": "Günlük koşturmaca arasında tanışacağın kişiler ayın ilk günlerinde ilgini çekebilir. 21 Aralık itibarıyla ikili ilişkiler vurgun güçlenirken karşına ciddiyetle yaklaşan adaylar çıkabilir. 24 Yengeç Dolunay'ı kalbinin ne istediğini anlaman ve sezgilerine güvenmen açısından özel bir eşik oluşturuyor.",
+      "kariyer": "Çalışma alanındaki düzen ve görev dağılımı ayın ilk günlerinde yoğun bir dikkat gerektiriyor. 9 Aralık Yeni Ay'ı iş süreçlerinde yeni bir sistem kurmanı kolaylaştırıyor. 21 Aralık sonrasında ise ortaklı projeler ve görüşmeler öne çıkarken dönemi yeni iş birliği imkanlarıyla kapatabilirsin.",
+      "saglik": "Hızlı akan günlerde kendine sakin dinlenme anları yaratmak büyük fark yaratır. 24 Aralık Dolunay civarında yalnız kalarak iç sesini dinlemek sana güç katacaktır. Dengeli bir yaşam ritmi zihinsel dinginliğini korur."
+    },
+    "leo": {
+      "ad": "Aslan",
+      "ozet": "Neşe ve yaratıcılıkla açılan Aralık, ay sonunda günlük sorumlulukları yapılandırma fırsatı sunuyor.",
+      "genel": "Hayattan aldığın neşeyi ve yaratıcı yönünü besleyen sıcak bir atmosferle Aralık günleri başlıyor. 9 Aralık Yay Yeni Ay'ı hobilerine vakit ayırma ve kendini açıkça ifade etme isteğini artırıyor. Burcundaki Jüpiter'in 13 Aralık'ta gerilemeye başlaması kişisel hedeflerini içten bir süzgeçten geçirmeni gerektirebilir. 19 Aralık'taki Güneş-Jüpiter üçgeni moral ve özgüven aşılarken yaratıcı gücünü tazeliyor. Günler ilerleyip Güneş 21 Aralık'ta Oğlak burcuna geçtiğinde odağın günlük sorumluluklarına ve iş disiplinine yöneliyor. 24 Aralık Yengeç Dolunay'ı zihnini dinlendirmen ve iç dünyana zaman ayırman için uygun bir ortam sağlıyor. 31 Aralık Güneş-Mars üçgeni ise enerjini yeniden yükselterek dönemi kararlı bir adımla tamamlamana yardım ediyor.",
+      "askIliskide": "İlk haftalarda partnerinle birlikte neşeli planlar yapmak aranızdaki bağı güçlendiriyor. 19 Aralık civarındaki gökyüzü desteği ilişkinizdeki cömertliği ve sevgiyi belirgin kılıyor. Dönem sonuna doğru günlük telaşlar artsa da birbirinize göstereceğiniz özen ilişkinin sıcaklığını koruyacaktır.",
+      "askYalniz": "Aşk hayatında hareketli ve renkli bir döneme adım atıyorsun. 9 Aralık Yay Yeni Ay'ı çevrende yeni bir heyecan yaratabilecek flört ihtimallerini öne çıkarabilir. İlerleyen günlerde ise daha sakin hareket ederek karşı tarafı tanımak için kendine zaman ayırmayı seçebilirsin.",
+      "kariyer": "Yaratıcı fikirlerin ve yeteneklerin ay başında iş hayatına canlılık getiriyor. 13 Aralık'ta burcundaki Jüpiter retrosu başlayınca hedeflerini aceleye getirmeden gözden geçirmek faydalı olabilir. 21 Aralık sonrasında detaylara odaklanıp 31 Aralık Güneş-Mars üçgeniyle projelerini kararlılıkla bitirebilirsin.",
+      "saglik": "Ay başında yüksek olan enerjini yaratıcı işlere aktarmak zihnini rahatlatacaktır. 24 Yengeç Dolunay'ı civarında yalnız kalarak dinginlik aramak çok iyi gelebilir. Dönem bitiminde uyku ritmine dikkat etmek canlılığını korur."
+    },
+    "virgo": {
+      "ad": "Başak",
+      "ozet": "Yuva ve yaşam alanı odaklı başlayan ay, ilerleyen günlerde yaratıcı bağları ve sosyal uyumu güçlendiriyor.",
+      "genel": "Ev, aile ve yaşam alanına dair kararların ön plana çıktığı bir süreçle döneme giriş yapıyorsun. Yöneticin Merkür'ün 6 Aralık'ta Yay burcuna geçmesi ve 9 Aralık Yeni Ay'ı evinde yenilikler yapma arzusunu tetikleyebilir. Burcunda ilerleyen Mars'ın Uranüs ve Merkür ile zorlu açıları ay ortasında yakın çevrenle diyaloglarda sabırlı olmanı gerektirebilir. Buna karşın 11 Aralık'ta Merkür-Satürn üçgeni ve 12 Aralık'ta Venüs-Mars altmışlığı zihinsel dengeni toparlamanı kolaylaştırıyor. 21 Aralık'ta Güneş'in ve 25 Aralık'ta Merkür'ün Oğlak burcuna geçişiyle neşen ve yaratıcı yönün belirginleşiyor. 24 Yengeç Dolunay'ı sosyal çevren ve geleceğe dair dileklerin üzerine farkındalık getiriyor. Dönem kapanışında sevdiklerinle vakit geçirmek zihnine huzur katacaktır.",
+      "askIliskide": "İlk günlerde eviniz ve yaşam alanınızla ilgili kararlar öne çıkabilir. 9 Aralık civarında küçük görüş ayrılıkları belirse de 12 Aralık Venüs-Mars uyumu aranızda yapıcı bir denge kurmanızı sağlıyor. Dönemin son haftasında neşeli ve ortak aktivitelere zaman ayırmak bağınızı tazeleyecektir.",
+      "askYalniz": "Evde vakit geçirme isteğiyle başladığın dönemin ilerleyen günlerinde sosyal çevren hareketleniyor. 21 Aralık sonrasında yaratıcı hobiler vasıtasıyla zevklerinin uyuştuğu birine rastlayabilirsin. 24 Aralık Dolunay'ı arkadaşlıktan sıcak bir yakınlaşmaya evrilebilecek diyaloglara zemin hazırlıyor.",
+      "kariyer": "Burcundaki Mars yüksek bir çalışma temposu getirse de ay ortasında acele kararlar almamak önem taşıyor. 11 Aralık sonrasında sorumlulukları disiplinle ele alıp uzun vadeli planlar kurabilirsin. 21 Aralık itibarıyla yaratıcı projelerde öne çıkıp emeklerinin somut karşılığını görebilirsin.",
+      "saglik": "Burcundaki Mars etkisiyle hareketliliğin yüksek olsa da zihinsel yoğunluk seni yorabilir. Zihnini dinlendirmek için kendinle baş başa kalacağın hobilere vakit ayırabilirsin. Dönem kapanırken temposunu yavaşlatmak iyi gelir."
+    },
+    "libra": {
+      "ad": "Terazi",
+      "ozet": "Yakın çevre iletişimiyle açılan dönem, ay sonunda evdeki huzura ve mesleki netliğe yöneliyor.",
+      "genel": "İletişim, eğitim ve düşünce trafiğinin yoğunlaştığı bir tempoyla Aralık ayını karşılıyorsun. Yöneticin Venüs'ün 4 Aralık'ta Akrep burcuna geçmesi finansal konuları ve kendi değerini değerlendirme süreçlerini öne çıkarıyor. 9 Aralık Yay Yeni Ay'ı yakın çevrenle yeni adımlar atman için fırsat verebilir. Aynı dönemde Venüs-Plüton karesi bütçe dengene dikkat çekse de 12 Aralık'taki Venüs-Mars altmışlığı somut adımlar atmanı destekliyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle odağın evine, ailene ve içsel alanına kayıyor. 24 Aralık Yengeç Dolunay'ı kariyerindeki duruşunu ve hedeflerini görünür kılıyor. Dönem sonlanırken Son Dördün burcunda gerçekleşirken kendi ihtiyaçlarınla hedeflerin arasında dengeli bir çizgi çekebilirsin.",
+      "askIliskide": "Partnerinle iletişimin yoğun olduğu ve ortak kararlar aldığınız bir dönem geçireceksiniz. İlk günlerde bütçe başlıklarında hassasiyet belirse de 12 Aralık civarında yapıcı konuşmalarla uzlaşabilirsiniz. 21 Aralık sonrasında evinizde baş başa kalmak ilişkinize huzurlu bir derinlik katacaktır.",
+      "askYalniz": "Diyalogların arttığı ayın ilk günlerinde zihnini uyaran yeni tanışmalar yaşanabilir. 4 Aralık sonrasında sana değer verdiğini hissettiren kişilere çekilebilirsin. Dönem bitimine doğru kalabalık gruplardan ziyade samimi ortamlarda kurulacak bağlar kalbini ısıtabilir.",
+      "kariyer": "Fikir alışverişleri ve iletişim odaklı işler ilk haftalarda önceliğin haline geliyor. 9 Aralık civarında bütçe planlamalarını dikkatle yürütmek faydalı görünmektedir. 24 Yengeç Dolunay'ı kariyerinde ulaştığın noktayı gözler önüne sererken uzun vadeli kararlar almanı destekliyor.",
+      "saglik": "İletişim trafiğinin yoğunluğu ay başında zihinsel yorgunluk hissettirebilir. 21 Aralık sonrasında evinde geçireceğin dingin saatler bedensel ve ruhsal dengeni tazeler. Gün sonunda kendine sakin alanlar ayırmak ferahlık verir."
+    },
+    "scorpio": {
+      "ad": "Akrep",
+      "ozet": "Maddi kaynak odaklı başlayan ay, ilerleyen günlerde tutkulu ilişkiler ve zihinsel açılımlar getiriyor.",
+      "genel": "Maddi kaynakların, bütçe yönetimin ve öz değerinin ön planda olduğu bir döneme adım atıyorsun. 4 Aralık'ta Venüs'ün burcuna geçmesi çekiciliğini ve ikili ilişkilerdeki etki gücünü belirginleştiriyor. 9 Aralık Yay Yeni Ay'ı finansal kulvarda yeni kararlar vermene zemin hazırlıyor. Yöneticin Mars'ın Uranüs ve Merkür ile gerilimli açıları ay ortasında arkadaş grubunla diyaloglarında sabır gerektirebilir. 12 Aralık Venüs-Mars altmışlığı ise ilişkilerinde yapıcı bir uyum yakalamanı kolaylaştırıyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesi yakın çevrenle temaslarını hızlandırıyor. 24 Yengeç Dolunay'ı yaşam felsefeni ve uzaklarla ilgili hedeflerini netleştiriyor. 31 Aralık Güneş-Mars üçgeni ise geleceğe dönük adımlarını kararlılıkla atmanı destekliyor.",
+      "askIliskide": "4 Aralık'ta Venüs'ün burcuna geçişiyle partnerinin sana gösterdiği ilgi ve aranızdaki tutku yükseliyor. Ay ortasında arkadaş çevreniz sebebiyle ufak görüş ayrılıkları çıksa da 12 Aralık civarında duygusal uyumu yakalamak kolaylaşıyor. Dönem biterken birlikte yeni keşifler yapmak bağınızı besleyecektir.",
+      "askYalniz": "Venüs'ün burcundaki seyri dönem boyunca etrafındaki insanların dikkatini çekmeni sağlıyor. 12 Aralık tarihindeki olumlu temaslar arkadaş çevren vasıtasıyla özel biriyle tanışmana zemin hazırlayabilir. Dönemin sonuna doğru zihinsel olarak seni besleyen insanlara yönelebilirsin.",
+      "kariyer": "Maddi konular ve üretkenlik ayın başında temel odağın haline geliyor. 9 Aralık Yeni Ay'ı finansal alanda adımlar atma imkanı sunarken ekip çalışmalarında sakin kalmak kazandırır. 21 Aralık sonrasında iletişim projeleri hız kazanırken 31 Aralık Güneş-Mars üçgeni işlerinde ilerleme getiriyor.",
+      "saglik": "İlk haftalardaki koşturmaca zaman zaman gerginlik hissettirebilir. Kendinle baş başa kalacağın anlara ve sakin hobilere zaman ayırmak faydalı olur. Dönem sonundaki zihinsel dinginlik sana tazelik verir."
+    },
+    "sagittarius": {
+      "ad": "Yay",
+      "ozet": "Doğum günü döneminizde tazelenirken ay sonunda bütçe dengesine ve somut değerlere odaklanacaksınız.",
+      "genel": "Güneş'in burcundaki varlığıyla kendinizi yenilenmiş ve hevesli hissettiğin bir yaş günü sürecindesin. 6 Aralık'ta Merkür'ün de burcuna geçmesi zihinsel canlılığını ve kendini ifade etme gücünü artırıyor. 9 Aralık Yay Yeni Ay'ı kişisel hedeflerinde taze bir sayfa açma fırsatı sunuyor. Yöneticin Jüpiter'in 13 Aralık'ta geri harekete başlaması büyük planlarını içsel bir değerlendirmeden geçirmeni gerektirebilir. 19 ve 23 Aralık tarihlerindeki Güneş ve Merkür'ün Jüpiter ile uyumu özgüvenini tazeleyerek ufkunu genişleten konuşmalar getiriyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle odağın kazançlarına ve bütçene kayıyor. 24 Yengeç Dolunay'ı ortak kaynaklar alanında net bir duruş yakalamanı destekliyor.",
+      "askIliskide": "Kendi heyecanını ve arzularını partnerine rahatlıkla yansıtabildiğin bir aydasın. 9 Aralık Yeni Ay'ı ilişkinizde ortak kararlar almak ve yeni adımlar atmak için destek sağlıyor. Dönem sonuna doğru duygusal paylaşımlarda güven veren bir yakınlık inşa edebilirsiniz.",
+      "askYalniz": "Çekiciliğinin yüksek olduğu bu günlerde çevrenin ilgisini rahatlıkla topluyorsun. 6 Aralık sonrasında Merkür burcundayken sohbetlerinle etkileyici bir iz bırakman kolaylaşıyor. 19 ve 23 Aralık tarihlerindeki uyumlu açılar hayatına vizyoner ve neşeli birini çekebilir.",
+      "kariyer": "Kişisel projelerini ve fikirlerini öne çıkarmak adına dönemin ilk yarısı elverişli bir zemin sunuyor. 9 Aralık Yeni Ay süreci yeni girişimler başlatmak için güç veriyor. 21 Aralık sonrasında ise dikkatin bütçene ve kazanç yönetimine dönerek yıl kapanırken durumunu sağlamlaştırıyorsun.",
+      "saglik": "Canlılığını yapıcı işlere yönlendirmek ay boyunca sana tazelik kazandırır. İlerleyen günlerde temponu biraz dengelemek ve dinlenmeye zaman ayırmak zihnini dinlendirir. Kendi ritmine özen göstermek iyi hissettirir."
+    },
+    "capricorn": {
+      "ad": "Oğlak",
+      "ozet": "İçsel bir arınmayla başlayan ay, doğum gününüz ve ikili ilişkilerinizde net kararlarla tamamlanıyor.",
+      "genel": "Aralık ayının ilk haftalarında iç dünyana çekilme ve zihnini toparlama ihtiyacı öne çıkıyor. 9 Aralık Yay Yeni Ay'ı seni yoran düşünsel yüklerden arınmak adına imkan tanıyor. Yöneticin Satürn'ün 11 Aralık'ta Koç burcunda ileri harekete geçmesi ev ve aile konularındaki durağanlığı sona erdiriyor. Aynı gün gerçekleşen Merkür-Satürn üçgeni planlarını zihninde somutlaştırmana yardım ediyor. 21 Aralık'ta Güneş'in senin burcuna geçmesiyle kendi doğum günü dönemin başlıyor ve enerjin belirgin şekilde yükseliyor. 24 Yengeç Dolunay'ı ortaklıklarında ve ikili ilişkilerinde beklediğin netliği ortaya koyuyor. Dönem sonundaki Satürn temasları sorumlulukları ciddiyetle ele almanı hatırlatsa da kendinden emin duruşunu koruyacaksın.",
+      "askIliskide": "İlk günlerde kendinle kalmak ve ilişkinizi sakince değerlendirmek isteyebilirsin. 21 Aralık'ta Güneş'in burcuna geçmesiyle partnerinle arandaki bağ yeniden canlanıyor. 24 Yengeç Dolunay'ı aranızdaki duygusal güveni tazelemek ve geleceğe dair konuşmak için uygun bir ortam sunuyor.",
+      "askYalniz": "Başlarda kendi kabuğunda kalmayı tercih etsen de 21 Aralık sonrasında ışıltın öne çıkıyor. 24 Aralık Dolunay dönemi seni anlayan ve empati yeteneği güçlü birinin belirmesine vesile olabilir. Kendine olan güvenin yeni yakınlaşmalar kurmanı kolaylaştıracaktır.",
+      "kariyer": "Strateji kurma ve işleri arka planda olgunlaştırma süreci 21 Aralık'a kadar devam ediyor. Satürn'ün 11 Aralık'ta ileri harekete geçişiyle kararlarında daha net olacaksın. Dönemin son haftasında Güneş'in burcundaki varlığı liderlik vasıflarını görünür kılarken uzun vadeli adımlarını başlatabilir.",
+      "saglik": "İlk günlerde zihnine ve bedenine zaman ayırıp dinlenmeye öncelik vermelisin. 21 Aralık sonrasında tazelenen enerjinle kendin çok daha zinde hissedeceksin. Düzenli bir yaşam ritmi kurmak sana güç verir."
+    },
+    "aquarius": {
+      "ad": "Kova",
+      "ozet": "Gelecek planlarıyla hareketlenen günler, ay sonuna doğru içsel bir durgunluğa ve günlük ritmi düzenleme arayışına bırakıyor.",
+      "genel": "Sosyal çevrenin, dostlukların ve ortak projelerin öne çıktığı hareketli bir atmosferle Aralık ayına adım atıyorsun. 9 Aralık Yay Yeni Ay'ı arkadaşlarınla bir araya gelip geleceğe dönük fikirleri hayata geçirmen için imkan tanıyor. Yöneticin Satürn'ün 11 Aralık'ta Koç burcundaki durağanlığı bitirip düz seyre geçmesi, zihinsel projelerinde yaşanan tıkanıklıkları geride bırakmanı sağlıyor. Aynı gün gerçekleşen Merkür-Satürn üçgeni, aldığın kararları sağlam bir temel üzerine oturtmana ve düşüncelerini netleştirip ifade etmene destek veriyor. Güneş'in 21 Aralık'ta Oğlak burcuna geçmesiyle dış dünyadaki koşturmaca yerini daha dingin ve kendi kabuğuna çekileceğin bir iç muhasebeye bırakıyor. 24 Aralık Yengeç Dolunay'ı günlük iş yükünü, çalışma ritmini ve alışkanlıklarını yeniden düzenleme fırsatı sunuyor. Dönem tamamlanırken zihnini yoran konuları geride bırakmak ve biraz yalnız kalmak zihinsel dengeni korumanı kolaylaştıracaktır.",
+      "askIliskide": "Ayın ilk haftalarında arkadaş grupları içinde partnerinle birlikte keyifli zamanlar geçirebilir, kalabalık ortamlarda sosyalleşebilirsiniz. 21 Aralık sonrasında ise gürültüden uzaklaşıp baş başa kalmak ve ilişkinizi sakince deneyimlemek isteyebilirsiniz. Dönem biterken birbirinize vereceğiniz içten duygusal destek aranızdaki güveni ve samimiyeti pekiştirecektir.",
+      "askYalniz": "Sosyal temponun yükseldiği ilk günlerde arkadaş ortamlarında yeni temaslar kurulabilir ve zihinsel uyum yakaladığın kişiler ilgini çekebilir. İlerleyen haftalarda ortak idealleri paylaştığın insanlarla yakınlaşmak ve düşüncelerini paylaşmak kolaylaşır. Dönem sonuna doğru yeni bir adımdan önce hislerini sakince tartmayı tercih edebilirsin.",
+      "kariyer": "Ekip çalışmaları ve geleceğe dönük tasarılar ayın ilk yarısında iş gündeminde önemli bir yer tutuyor. Satürn'ün 11 Aralık'ta düz seyre dönmesiyle iletişimdeki pürüzler aşılıyor ve planlar netlik kazanıyor. 24 Aralık Yengeç Dolunay'ı çalışma ortamındaki görev dağılımlarını belirginleştirirken dönemin son günlerinde yarım kalan işleri tamamlamak adına uygun bir akış oluşuyor.",
+      "saglik": "Sosyal temponun yüksek olduğu ilk haftalarda zihnini aşırı yormamaya ve temponu dengede tutmaya özen gösterebilirsin. İlerleyen günlerde sakin ortamlarda bulunmak ve uykuna zaman ayırmak enerjini yenilemene yardımcı olur."
+    },
+    "pisces": {
+      "ad": "Balık",
+      "ozet": "Kariyer hedefleriyle açılan dönem, ayın ikinci yarısında sosyal paylaşımlar ve duygusal yenilenmeyle dengeleniyor.",
+      "genel": "Kariyerindeki hedeflerin ve toplum önündeki duruşunun ön plana çıktığı oldukça tempolu bir başlangıç yapıyorsun. 9 Aralık Yay Yeni Ay'ı mesleki alanda adımlar atman ve sorumluluk üstlenmen için uygun koşullar yaratıyor. Burcunda gerileyen Neptün'ün 13 Aralık'ta düz seyre dönmesi, kendi yolunu, isteklerini ve sezgilerini çok daha berrak biçimde algılamana yardım ediyor. Yöneticin Jüpiter'in aynı gün başlayan retro hareketi ise günlük koşturmacalarını ve çalışma ritmini yeniden gözden geçirmen gerektiğine işaret ediyor. 19 ve 23 Aralık tarihlerindeki Güneş ile Merkür'ün Jüpiter açıları gelecek hedeflerin hususunda çevrenden destek bulmanı kolaylaştırıyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçişi sosyal hayatını canlandırırken 24 Aralık Yengeç Dolunay'ı yaratıcı alanlarda neşeyle parlamanı sağlıyor. Dönem biterken sevdiklerinle vakit geçirmek ve kendine zaman ayırmak ruhsal dengeni korumana katkı sağlayacaktır.",
+      "askIliskide": "İlk günlerde iş odaklı tempon sebebiyle birlikteliğine yeterince zaman ayıramadığını düşünebilirsin. Ancak 19 ve 23 Aralık tarihlerindeki uyumlu temaslar aranızdaki neşeli ve sıcak paylaşımları artırıyor. 24 Aralık Dolunay dönemi ise romantik anlar yaratmak ve hislerinizi paylaşmak için yumuşak bir ortam hazırlıyor.",
+      "askYalniz": "Toplumsal ortamlarda dikkat çekebileceğin ve kendini gösterdiğin bir dönemin başındasın. 21 Aralık sonrasında katıldığın gruplarda ortak değerleri paylaştığın kişilerle daha kolay yakınlaşabilirsin. 24 Aralık Yengeç Dolunay süreci ise kalbini ısıtacak samimi ve içten bir tanışmaya zemin hazırlayabilir.",
+      "kariyer": "Kariyer alanında görünürlüğünün arttığı ve geleceğe yönelik kararlı adımlar attığın bir süreçten geçiyorsun. 9 Aralık Yay Yeni Ay'ı mesleki konularda yeni sorumluluklar üstlenmen için zemin hazırlıyor. 21 Aralık sonrasında dahil olduğun grup çalışmalarından destek görebilir, 23 Aralık civarında geniş vizyonlu düşüncelerini iş hayatına başarıyla aktarabilirsin.",
+      "saglik": "İş temposunun yoğun olduğu ilk haftalarda kendine dinlenme aralıkları yaratmak zihnini rahatlatacaktır. 13 Aralık'ta Neptün'ün düz seyre geçmesiyle içsel dinginliği daha rahat yakalayabilirsin. Dönem kapanırken sevdiğin uğraşlarla zaman geçirmek enerjini tazeleyecektir."
+    }
+  }
+}
