@@ -1,0 +1,243 @@
+{
+  "baslangic": "2026-12-07",
+  "bitis": "2026-12-13",
+  "uretildi": "2026-12-06T17:04:17Z",
+  "model": "gemini-3.6-flash",
+  "gokyuzu": {
+    "konumlar": {
+      "Güneş": {
+        "burc": "Yay",
+        "retro": false
+      },
+      "Merkür": {
+        "burc": "Yay",
+        "retro": false
+      },
+      "Venüs": {
+        "burc": "Akrep",
+        "retro": false
+      },
+      "Mars": {
+        "burc": "Başak",
+        "retro": false
+      },
+      "Jüpiter": {
+        "burc": "Aslan",
+        "retro": false
+      },
+      "Satürn": {
+        "burc": "Koç",
+        "retro": true
+      },
+      "Uranüs": {
+        "burc": "İkizler",
+        "retro": true
+      },
+      "Neptün": {
+        "burc": "Koç",
+        "retro": true
+      },
+      "Plüton": {
+        "burc": "Kova",
+        "retro": false
+      }
+    },
+    "olaylar": [
+      {
+        "tarih": "2026-12-07",
+        "saat": "13:16",
+        "tur": "aci",
+        "metin": "Merkür–Neptün üçgen"
+      },
+      {
+        "tarih": "2026-12-07",
+        "saat": "18:07",
+        "tur": "gecis",
+        "metin": "Ay Yay burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-08",
+        "saat": "13:29",
+        "tur": "aci",
+        "metin": "Merkür–Uranüs karşıt"
+      },
+      {
+        "tarih": "2026-12-08",
+        "saat": "22:30",
+        "tur": "aci",
+        "metin": "Merkür–Plüton altmışlık"
+      },
+      {
+        "tarih": "2026-12-09",
+        "saat": "03:52",
+        "tur": "evre",
+        "metin": "Yeni Ay, Yay 16°",
+        "evre": "Yeni Ay"
+      },
+      {
+        "tarih": "2026-12-09",
+        "saat": "16:41",
+        "tur": "aci",
+        "metin": "Merkür–Mars kare"
+      },
+      {
+        "tarih": "2026-12-09",
+        "saat": "21:33",
+        "tur": "aci",
+        "metin": "Venüs–Plüton kare"
+      },
+      {
+        "tarih": "2026-12-10",
+        "saat": "06:09",
+        "tur": "gecis",
+        "metin": "Ay Oğlak burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-11",
+        "saat": "02:29",
+        "tur": "retro",
+        "metin": "Satürn Koç burcunda düz harekete dönüyor (retro bitiyor)"
+      },
+      {
+        "tarih": "2026-12-11",
+        "saat": "16:25",
+        "tur": "aci",
+        "metin": "Merkür–Satürn üçgen"
+      },
+      {
+        "tarih": "2026-12-12",
+        "saat": "12:15",
+        "tur": "aci",
+        "metin": "Venüs–Mars altmışlık"
+      },
+      {
+        "tarih": "2026-12-12",
+        "saat": "19:06",
+        "tur": "gecis",
+        "metin": "Ay Kova burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-13",
+        "saat": "01:11",
+        "tur": "retro",
+        "metin": "Neptün Koç burcunda düz harekete dönüyor (retro bitiyor)"
+      },
+      {
+        "tarih": "2026-12-13",
+        "saat": "03:55",
+        "tur": "retro",
+        "metin": "Jüpiter Aslan burcunda geri harekete başlıyor (retro başlıyor)"
+      }
+    ]
+  },
+  "burclar": {
+    "aries": {
+      "ad": "Koç",
+      "ozet": "Ufkunuzu genişleten fikirlerle karşılaşabilir, içsel sınırlarınızı esnetme cesaretini yakalayabilirsiniz.",
+      "genel": "Haftanın ilk günlerinde bakış açınızı zenginleştiren arayışlar öne çıkarken zihniniz uzak hedeflere odaklanabilir. 9 Aralık Çarşamba günü Yay burcunda doğan Yeni Ay, inançlarınız ve hayat amacınız doğrultusunda taze adımlar atmanız için zemin hazırlıyor. Hafta ortasında yönetici gezegeniniz Mars'ın sert açısı nedeniyle günlük işlerinizde aceleci kararlar almaktan kaçınmanız faydalı olabilir. Cuma günü Satürn'ün düz harekete geçmesiyle üzerinizdeki ağır sorumluluk hissi yerini daha net bir yol haritasına bırakıyor. Hafta sonuna doğru ikili ilişkilerde kuracağınız dengeli diyaloglar haftayı huzurla kapatmanıza yardımcı oluyor.",
+      "askIliskide": "Birlikteliğinizde yeni vizyonlar paylaşmak, ortak hayallere odaklanmak ilişkinize canlılık getirebilir. Hafta ortasındaki ufak uyuşmazlıklarda dilinizi yumuşatmak, birbirinizi daha iyi anlamanızı sağlayacaktır. Hafta sonu birlikte yapacağınız planlar bağınızı güçlendirir.",
+      "askYalniz": "Zihninizi meşgul eden eski deneyimlerin ardından, vizyonu geniş insanlarla karşılaşma ihtimaliniz artıyor. Farklı kültürlerden ya da eğitim çevrelerinden biri ilginizi çekebilir. Kendinizi özgürce ifade ettiğinizde dikkatleri üzerinize topluyorsunuz.",
+      "kariyer": "İş veya eğitim hayatınızda uzun vadeli planlar yapmak için harekete geçebilirsiniz. Hafta ortasındaki yoğun tempoda ayrıntılara aşırı takılmak stresi artırabileceğinden adımlarınızı sakin atmalısınız. Cuma gününden itibaren projelerinizde daha sağlam ilerleyebilirsiniz.",
+      "saglik": "Temponun yükseldiği günlerde zihninizi sakinleştirecek dinlenme aralıkları yaratmak iyi gelir. Hafta sonuna doğru bedeninizin ihtiyacı olan hareketi ritmik bir düzene sokabilirsiniz."
+    },
+    "taurus": {
+      "ad": "Boğa",
+      "ozet": "İçsel dönüşümlere açık durarak ortak değerlerinizi ve duygusal sınırlarınızı yeniden yapılandırabilirsiniz.",
+      "genel": "Haftaya paylaşımcı ve derin konulara odaklanarak başlayabilirsiniz. 9 Aralık Çarşamba günü gerçekleşen Yeni Ay, ortaklaşa kaynaklar ve finansal sorumluluklar alanında yenilikçi bir sayfa açmanıza destek oluyor. Aynı gün yönetici gezegeniniz Venüs'ün Plüton ile yapacağı zorlayıcı açı, ilişkilerde kontrol etme isteğinizi tetikleyebilir; bu etkiyi kabule geçerek yönetebilirsiniz. Cuma gününden itibaren iç dünyanızdaki belirsizlikler dağılmaya başlarken zihniniz daha net bir yapıya kavuşuyor. Cumartesi günü Venüs ile Mars arasındaki uyum, ikili temaslarınızda kuracağınız köprüleri kolaylaştıracaktır.",
+      "askIliskide": "Partnerinizle güven konusunu ve derin duygusal beklentilerinizi konuşmak isteyeceğiniz bir dönemdesiniz. Hafta ortasında kıskançlık veya güç mücadelelerinden kaçınarak açık iletişim kurmak ilişkinizi korur. Hafta sonu yakalayacağınız uyum aradaki buzları eritir.",
+      "askYalniz": "Derin ve güçlü bağlar kurma arzunuz yükselirken yeni tanışacağınız kişilere karşı temkinli yaklaşabilirsiniz. Karşınızdaki insanı gizemli bulabilir, hemen gardınızı indirmek istemeyebilirsiniz. Akışa güvendiğinizde samimi diyaloglar kendiliğinden gelişir.",
+      "kariyer": "Ortaklaşa işlerde veya bütçe planlamalarında yeni kararlar alma aşamasına gelebilirsiniz. Baskı hissettiğiniz anlarda acele kararlar vermek yerine durumları sakinlikle tartmak avantaj sağlar. Hafta sonuna doğru çalışma arkadaşlarınızla ortak bir dilde buluşabilirsiniz.",
+      "saglik": "Duygusal yüklerin getirdiği gerginliği gün içinde kısa nefes molalarıyla hafifletebilirsiniz. Zihninizi boşaltacak sakince yürüyüşler yapmak ruhsal dengenizi korumanıza yardımcı olur."
+    },
+    "gemini": {
+      "ad": "İkizler",
+      "ozet": "İlişkilerde açık bir iletişim dili benimseyerek ortak kararlara sağlam bir temel oluşturabilirsin.",
+      "genel": "Yönetici gezegenin Merkür'ün zengin açılarıyla başlayan bu dönemde, ikili temaslar ve diyaloglar günlük akışının merkezine yerleşiyor. Haftanın ilk gününde hayal gücün yüksek seyrederken, Salı günü duyabileceğin beklenmedik bir haber zihninde hızlı dönüşümler yaratabilir. Hafta ortasında 9 Aralık'ta ilişkiler alanında doğan Yeni Ay, bireysel ve ortak bağlarında taze bir sayfa açıyor. Aynı gün gerçekleşen sert açılar sebebiyle diyaloglarda anlık tepkiler vermek yerine dinlemeyi seçmek faydalı olur. Cuma günü Merkür ile Satürn arasındaki uyumlu akış sayesinde düşüncelerini somut zeminlere oturtup geleceğe yönelik adımlar atabilirsin.",
+      "askIliskide": "Birlikteliğinde karşılıklı dinlemeye ve açık konuşmaya zaman ayırmak aranızdaki bağı güçlendirir. Hafta ortasında ortaya çıkabilecek iletişim pürüzlerinde sakin bir üslup korumak uyumu tazeler. Hafta sonuna doğru ortak hayallerinizi daha somut adımlarla planlayabilirsiniz.",
+      "askYalniz": "Yeni insanlarla tanışma arzunun yükseldiği bir dönemdesin. Salı günü zihnini aniden kurcalayan karşılaşmaları zamana bırakmak, karşı tarafı doğru tanımak adına iyi bir yol sunar. Cuma gününden itibaren daha kalıcı ve güven veren diyaloglara adım atabilirsin.",
+      "kariyer": "İş birliği içinde yürütülen projeler ve sözleşmeler ön planda yer alıyor. Hafta ortasında gelişen görüşmelerde fevri kararlar almaktan kaçınarak şartları dikkatle değerlendirmek kazandırır. Cuma günü devreye giren olumlu etkilerle birlikte iş hayatındaki sorumluluklarını daha disiplinli bir şekilde organize edebilirsin.",
+      "saglik": "Zihinsel temponun hızlandığı bu günlerde kendine sessiz anlar yaratmak içsel dengeni korur. Günün sonunda zihnini tamamen serbest bırakacağın dinlenme rutinlerine vakit ayırabilirsin."
+    },
+    "cancer": {
+      "ad": "Yengeç",
+      "ozet": "Günlük yaşam temponu ve çalışma ortamını düzenleyerek içsel huzurunu daha rahat koruyabilirsin.",
+      "genel": "Haftanın başlangıcında günlük sorumlulukların ve yapılacak pratik işlerin getirdiği tempolu akış öne çıkıyor. 9 Aralık'ta gerçekleşen Yeni Ay, yaşam ritmine taze bir yön vermek ve çalışma alanını organize etmek adına uygun bir ortam hazırlıyor. Hafta ortasında iş ortamındaki zaman baskısı sebebiyle zihninde bir miktar gerginlik hissetmen olasıdır, ancak acele etmeden adım adım ilerlemek süreci kolaylaştırır. Cuma günü Satürn'ün Koç burcunda ileri seyre dönmesiyle hedeflerindeki durağanlık dağılmaya başlıyor. Hafta sonu boyunca kendi duygusal gereksinimlerine zaman ayırarak içsel dengeni yeniden sağlayabilirsin.",
+      "askIliskide": "Günlük temponun getirdiği koşturmaca içinde partnerinle nitelikli anlar paylaşmaya özen gösterebilirsin. Hafta ortasında oluşan küçük iletişim aksaklıklarını anlayışla karşılamak bağınızı korur. Hafta sonunu birlikte dingin ortamlarda geçirmek ilişkinizi tazeleyecektir.",
+      "askYalniz": "Günlük koşturmacaların veya çalışma ortamının içinde gelişen sıcak diyaloglar ilgini çekebilir. Zamana yayılan samimi paylaşımlar kendinizi daha emniyette hissetmenize katkı sağlar. Akışta kaldığında sürpriz tanışmalara açık bir alan yaratabilirsin.",
+      "kariyer": "Çalışma alanında yenilikler yapmak ve yarım kalan işleri tamamlamak için hareketli bir süreçtesin. Hafta ortasında üstlerinle veya ekip arkadaşlarınla diyalog kurarken sakin bir dil seçmek yarar getirir. Cuma gününden itibaren kariyer hedeflerinde kararlı adımlar atabilirsin.",
+      "saglik": "Günün yoğun ritmi arasında kendin için ayıracağın küçük dinlenme molaları genel enerjini dengeler. Akşam saatlerinde zihnini boşaltacak sakin aktivitelerle baş başa kalmak iyi gelecektir."
+    },
+    "leo": {
+      "ad": "Aslan",
+      "ozet": "Yaratıcı alanlarına ve neşene odaklanarak hayatın getirdiği yenilikleri heyecanla karşılayabilirsin.",
+      "genel": "İçindeki canlılık ve kendini rahatça ifade etme arzusu haftanın ilk gününden itibaren belirginleşiyor. 9 Aralık'ta aşk ve yaratıcılık alanında beliren Yeni Ay, heyecan duyduğun projelere adım atman için oldukça uygun bir alan açıyor. Hafta ortasında bütçe planlaması veya beklentiler sebebiyle oluşabilecek gerginliklerde sakin bir tutum sergilemek önem kazanıyor. 13 Aralık Pazar günü burcundaki Jüpiter'in geri seyre başlaması, önümüzdeki dönemde bireysel hedeflerini ve gelişim yolculuğunu içsel olarak değerlendirmene imkan tanıyacaktır. Hafta sonunu sevdiğin keyifli uğraşlara ayırmak enerjini tazeleyecektir.",
+      "askIliskide": "Birlikteliğinde eğlenceli ve samimi anların arttığı bir dönemdesin. Partnerinle ortak alanlara vakit ayırmak bağınızı canlandırır. Hafta ortasında anlık alınganlıkları büyütmeden dinlemeyi seçmek aranızdaki sıcaklığı koruyacaktır.",
+      "askYalniz": "Sosyal çevrende dikkatleri üzerine çekebileceğin enerjik bir akış var. Yeni Ay ile birlikte heyecan uyandıran karşılaşmalar gündeme gelebilir. İçten ve doğal tavırlarını sergilediğinde samimi diyalogların kapısı aralanacaktır.",
+      "kariyer": "Yaratıcı fikirlerini işine yansıtmak adına verimli fırsatlar bulabilirsin. Hafta ortasında finansal konularda aceleci davranmak yerine detayları dikkatlice incelemek fayda getirir. Pazar gününden itibaren uzun vadeli planlarını gözden geçirmeye başlayabilirsin.",
+      "saglik": "Temponu yüksek tutarken kendini aşırı yormamaya ve dinlenme saatlerine özen göstermeye dikkat edebilirsin. Günün sonunda zihnini yatıştıracak gevşeme egzersizlerine zaman ayırmak iyi gelir."
+    },
+    "virgo": {
+      "ad": "Başak",
+      "ozet": "Evinde ve yuvanızda huzuru yakalayarak içsel güven duygunu yeniden yapılandırabilirsin.",
+      "genel": "Yönetici gezegenin Merkür'ün hareketli temaslarıyla başlayan bu hafta, tüm odağını ev ve aile hayatına yöneltiyor. 7 Aralık'taki uyumlu etkiler sezgilerini belirgin şekilde güçlendirirken, Salı günü gelişebilecek ani düşünceler zihnini bir miktar kurcalayabilir. 9 Aralık'ta aile ve kökler alanında doğan Yeni Ay, yaşam alanında taze kararlar almana olanak sağlıyor. Çarşamba günü Mars ile Merkür arasındaki gerilimli açı sebebiyle ev içi diyaloglarda aceleci ifadelerden uzak durmak önem taşıyor. Cuma günü Merkür'ün Satürn ile yaptığı sağlam bağlantı sayesinde kararlarını güvenli zeminlere oturtabilir, hafta sonunu huzurla geçirebilirsin.",
+      "askIliskide": "Yaşam alanınız ve ilişkiniz arasındaki dengeyi korumaya gayret edebilirsin. Hafta ortasında partnerinle konuşurken eleştirel bir tondan kaçınmak aranızdaki huzuru pekiştirir. Cuma gününden itibaren daha güvenli ve kararlı diyaloglar kurabilirsiniz.",
+      "askYalniz": "Geçmişin getirdiği zihinsel yükleri geride bırakıp kendi alanına çekilmek isteyebilirsin. Aile ortamı veya yakın dostlar kanalıyla tanışacağın kişilerle samimi bağlar kurma şansı bulabilirsin. Acele etmeden zamanın akışına güvenmek ruhuna iyi gelecektir.",
+      "kariyer": "İş hayatın ile kişisel alanın arasındaki sınırları netleştirmek isteyeceğin bir dönemdesin. Hafta ortasında karar alırken detayları iyice incelemek ve anlık duygularla hareket etmemek avantaj sağlar. Cuma günkü gezegen açısı ile planlarını sağlam adımlarla sürdürebilirsin.",
+      "saglik": "Zihninde biriken yoğun düşünce kalıplarından sıyrılmak adına dinlenme saatlerini artırabilirsin. Günün sonunda sakin ortamlarda bulunmak zihinsel dengeni yeniden kurmana yardımcı olur."
+    },
+    "libra": {
+      "ad": "Terazi",
+      "ozet": "Yakın çevrenle olan diyaloglarını tazeleyerek fikirlerini daha açık ve net şekilde dile getirebilirsin.",
+      "genel": "Düşüncelerini paylaşma arzusu ve tempolu diyaloglar haftanın ilk günlerinden itibaren öne çıkıyor. 9 Aralık'ta iletişim ve yakın çevre alanında beliren Yeni Ay, yeni öğrenme süreçlerine ve fikri adımlara zemin hazırlıyor. Aynı gün yönetici gezegenin Venüs'ün Plüton ile kurduğu sert açı, tutkuları ve denetim arzusunu artırabilir; bu süreçte diyaloglarda esnek kalmaya özen gösterebilirsin. Cuma günü Satürn'ün Koç burcunda ileri seyre dönmesiyle ilişkilerdeki belirsizlikler yerini sağlam adımlara bırakıyor. Cumartesi günü Venüs ile Mars arasındaki olumlu akış, hem ilişkilerine hem de kararlarına yapıcı bir canlılık kazandıracaktır.",
+      "askIliskide": "İlişkinde kurduğun iletişim dili bu haftanın seyrini belirliyor. Hafta ortasında partnerine karşı baskıcı tavırlardan uzak durup duygu paylaşımını dengede tutabilirsin. Cumartesi gününün ılımlı havası aranızdaki uyumu ve sevgiyi yeniden güçlendirir.",
+      "askYalniz": "Yakın çevrenizden veya günlük diyaloglarınızdan sürpriz tanışmalar gündeme gelebilir. İlk anda güçlü duygular uyandıran kişilere karşı acele etmeden zamana yaymak doğru kararlar almanı sağlar. Hafta sonuna doğru iletişim çok daha akıcı hale gelecektir.",
+      "kariyer": "Yeni projeler, yazışmalar ve fikir alışverişleri açısından hareketli bir zamandasın. Hafta ortasında oluşabilecek finansal ya da fikri fikir ayrılıklarında uzlaşmacı tavrını korumak fayda getirir. Cuma gününden itibaren iş birliklerinde belirgin bir kararlılık kazanabilirsin.",
+      "saglik": "Tempolu iletişim trafiği zihnini yorabileceğinden gün içinde kendinle baş başa kalacağın kısa molalar yaratabilirsin. Açık havada zaman geçirmek genel zihinsel dengene olumlu katkı sağlar."
+    },
+    "scorpio": {
+      "ad": "Akrep",
+      "ozet": "Kendi değerlerine ve öz kaynaklarına odaklanarak kişisel güven duygunu pekiştirebilirsin.",
+      "genel": "Maddi ve manevi değerlerini yeniden gözden geçirme isteğiyle haftaya başlangıç yapabilirsin. 9 Aralık'ta kişisel kaynaklar alanında gerçekleşen Yeni Ay, bütçeni düzenlemek ve yeteneklerini değerlendirmek adına yeni adımlar atmana imkan tanıyor. Aynı gün yönetici gezegenin Mars'ın Merkür ile kurduğu sert etkileşim, sosyal çevrenle diyaloglarında sabırsız kelimeler kullanmana yol açabileceğinden sakinliğini koruman faydalı olur. Cuma günü Satürn'ün Koç burcunda ileri seyre geçmesiyle günlük tempondaki belirsizlikler son buluyor. Cumartesi günü Mars ile Venüs arasındaki olumlu açı, ikili ilişkilerinde tutkulu ama dengeli bir akış yaratacaktır.",
+      "askIliskide": "İlişkinde karşılıklı değer ve güven konularını gözden geçirebileceğin bir hafta. Hafta ortasında arkadaşların ve partnerin arasındaki dengeyi korumak, olası tartışmaların önüne geçer. Cumartesi günü birlikteliğinize hak ettiği ilgiyi rahatlıkla verebilirsin.",
+      "askYalniz": "Öz değer duygunu yükselttikçe hayatına çekeceğin insanların niteliği de değişiyor. Hafta ortasında tanışacağın kişilerle fikir ayrılıkları yaşanabileceğinden yargıda bulunmak için acele etmemek iyi olur. Hafta sonu çekiciliğinle dikkatleri üzerine toplayabilirsin.",
+      "kariyer": "Maddi konularda ve kişisel yeteneklerini işe yansıtma aşamasında taze kararlar gündeme gelebilir. Hafta ortasındaki tempolu görüşmelerde kelimelerini özenle seçmek planlarını korur. Cuma gününden itibaren iş disiplinini artırarak hedeflerine odaklanabilirsin.",
+      "saglik": "Günün getirdiği zihinsel yorgunluğu üzerinden atmak için ilgini çeken dingin hobilere zaman ayırabilirsin. Bedensel ritmine uygun bir dinlenme düzeni oluşturmak zihnini rahatlatacaktır."
+    },
+    "sagittarius": {
+      "ad": "Yay",
+      "ozet": "Kendi merkezinizde yenilenip kişisel hedeflerine taze bir heyecanla odaklanabilirsin.",
+      "genel": "Güneş'in burcundaki seyrinin sürdüğü bu hareketli dönemde, kişisel motivasyonun ve yaşam enerjin öne çıkıyor. 9 Aralık'ta burcunda gerçekleşen Yeni Ay, kişisel hedeflerinde ve kendini dış dünyaya ifade etme biçiminde taze bir sayfa açıyor. Hafta ortasında iş yükün sebebiyle zihninde sabırsızlık hissedebilirsin, adımlarını sakince atmak fayda getirir. Cuma günü Satürn'ün Koç burcunda ileri harekete geçmesiyle yaratıcı projelerindeki bekleyiş sona eriyor. 13 Aralık Pazar günü yönetici gezegenin Jüpiter'in geri seyre başlaması ise içsel inançlarını ve hayat amacını derinlemesine gözden geçirmen için özel bir dönem başlatıyor.",
+      "askIliskide": "Kendi isteklerin ile ilişkinin getirdiği sorumlulukları dengeleyebileceğin bir haftadasın. Hafta ortasında dışarıdan kaynaklanan stres sebebiyle partnerine karşı sabırsız olmamaya özen gösterebilirsin. Haftanın ikinci yarısında birlikte keyifli adımlar atabilirsiniz.",
+      "askYalniz": "Spot ışıklarının üzerinde olduğu, yenilenmiş bir hisle hareket ettiğin bir zaman dilimindesin. Yeni Ay etkisiyle hayatına yeni bir insanın dahil olma ihtimali beliriyor. Kendini olduğun gibi serbestçe ifade ettiğinde sana uygun insanları çekeceksin.",
+      "kariyer": "Bireysel girişimlerin ve heyecan duyduğun yeni projelerin açısından karar aşamasındasın. Hafta ortasında görüşmeler yürütürken aceleci kararlar almaktan kaçınmak yararına olur. Cuma gününden itibaren planlarında somut neticeler almaya başlayabilirsin.",
+      "saglik": "Yüksek enerjini korumak adına temponu aşırı zorlamadan dengeli adımlarla ilerleyebilirsin. Günün sonunda zihnini sakinleştirecek ve ruhunu dinlendirecek zamanlar yaratmak iyi gelir."
+    },
+    "capricorn": {
+      "ad": "Oğlak",
+      "ozet": "Zihnini dinginleştirip ruhsal dünyanda temiz bir sayfa açarak kendini yenileyeceğin bir zamana giriyorsun.",
+      "genel": "Kendi kabuğuna çekilip içindeki seslere kulak vermek bu haftanın ana temasını oluşturuyor. 9 Aralık'ta gerçekleşen Yeni Ay, zihinsel karmaşadan arınman ve geçmiş yükleri tamamen arkanda bırakman adına duru bir alan açıyor. Hafta ortasında vizyonunla ilgili zihnini kurcalayan bazı soru işaretleri belirebilir, olaylara geniş bir çerçeveden bakmak sana kolaylık sağlar. Cuma günü yönetici gezegenin Satürn'ün gerilemesini tamamlamasıyla ev ve aile konularındaki sıkışıklık yerini rahatlamaya bırakıyor. Yine Cuma günü kesinleşen zihinsel destekleyici açılar sayesinde, aldığın kararları çok daha somut ve güvenli adımlarla hayata geçirebilirsin.",
+      "askIliskide": "Partnerinle baş başa kalmak ve sessiz anları paylaşmak aranızdaki bağı güçlendirebilir. Hafta ortasındaki olası fikir ayrılıklarında dinleyici kalmayı seçmek faydalı olur. Hafta sonuna doğru ilişkinizde güven duygusu yeniden ön plana çıkıyor.",
+      "askYalniz": "Kendi iç dünyanda bir denge kurma ve geçmişin izlerinden özgürleşme sürecindesin. Birine kapılarını açmadan önce tam olarak ne istediğini anlamak sana berraklık kazandırır. Hafta sonu daha hazır ve açık bir ruh hali hissedebilirsin.",
+      "kariyer": "Temeli önceden atılmış projeleri sahne arkasında tamamlamak için verimli bir dönem. Hafta ortasındaki yoğun diyaloglarda sakinliğini koruyarak pürüzleri çözebilirsin. Cuma günü yönetici gezegeninin düz harekete başlamasıyla uzun süredir yavaşlayan işlerini kolayca düzene sokabilirsin.",
+      "saglik": "Zihinsel yüklerini hafifletmek adına günün sonunda kendine sakin ve kaliteli zamanlar ayırabilirsin. Düzenli uyku saatleri ve sessiz anlar genel dengeni korumana belirgin bir şekilde yardımcı olur."
+    },
+    "aquarius": {
+      "ad": "Kova",
+      "ozet": "Sosyal bağlarını tazeleyip geleceğe dönük hedeflerine odaklanarak yeni adımlar atabilirsin.",
+      "genel": "Geleceğe dair umutlar ve dahil olduğun topluluklar bu dönemin odak noktasına yerleşiyor. 9 Aralık tarihindeki Yeni Ay, sosyal çevrende yenilikler yapman ve yeni ortak hayallere adım atman adına ferah bir zemin hazırlıyor. Hafta ortasında maddi konularda veya paylaşımlarda yaşanabilecek ufak gerginlikleri mantığınla sakinleştirebilirsin. Cuma günü yönetici gezegenin Satürn'ün Koç burcundaki retrosunun bitmesiyle iletişim kanallarındaki tıkanıklıklar dağılmaya başlıyor. Haftanın sonuna doğru güçlenen olumlu etkilerle uzun vadeli planlarını somutlaştırabilir, arkadaş ortamlarında huzurlu zaman geçirebilirsin.",
+      "askIliskide": "Partnerinle birlikte ortak çevrelere zaman ayırmak ve beraber geleceğe dair sohbetler etmek ilişkiyi canlandırır. Hafta ortasındaki diyaloglarda anlayışlı davranmak ufak pürüzlerin büyümesini engeller. Haftanın son günlerinde paylaşımlarınız daha akıcı hale gelebilir.",
+      "askYalniz": "Arkadaş ortamlarında veya katıldığın organizasyonlarda zihinsel olarak uyum yakalayabileceğin biriyle tanışabilirsin. Salı günü konuşmalarında açık bir dil tercih etmek yanlış anlaşılmaların önüne geçer. Cuma gününden sonra kuracağın diyaloglarda çok daha rahat hissedebilirsin.",
+      "kariyer": "Takım çalışmaları ve geleceğe dönük projelere odaklanacağın tempolu günlerden geçiyorsun. Hafta ortasında bütçe ayrıntılarına dikkat etmek ve acele kararlardan kaçınmak fayda sağlar. Cuma günü güçlenen diyalog imkanlarıyla tasarılarını hayata geçirebilirsin.",
+      "saglik": "Zihinsel temponun yükseldiği anlarda kısa nefes molaları vermek zihnini dinlendirir. Gün içindeki hareket ritmini dengede tutarak içsel enerjini koruyabilirsin."
+    },
+    "pisces": {
+      "ad": "Balık",
+      "ozet": "Kariyer yolculuğunda yeni hedefler belirleyip hayallerini somut adımlara dönüştürebilirsin.",
+      "genel": "Kariyer hedeflerin ve toplum içindeki görünürlüğün bu haftanın ana yönünü çiziyor. 9 Aralık'taki Yeni Ay, mesleki yaşamında hevesle adım atabileceğin taze bir sayfa açmana olanak veriyor. Hafta ortasında ikili diyaloglarda doğabilecek fikir ayrılıklarında sakin kalmayı tercih etmek ilişkileri korur. 13 Aralık'ta yönetici gezegenin Jüpiter'in retro harekete geçmesi, günlük çalışma temponu yeniden gözden geçirmeni gerektirebilir. Aynı gün Neptün'ün düz seyrine geçişiyle zihnindeki kafa karışıklıkları yerini netliğe bırakıyor.",
+      "askIliskide": "Birlikteliğinizdeki sorumlulukların paylaşıldığı ve geleceğe yönelik konuşmaların öne çıktığı bir hafta. Hafta ortasındaki diyalog pürüzlerinde partnerine karşı yapıcı kalmak bağı destekler. Hafta sonuna doğru aranızdaki şefkat hissi derinlik kazanabilir.",
+      "askYalniz": "İş ortamında veya mesleki etkinliklerde ilgini çekebilecek biriyle karşılaşma olasılığın bulunuyor. Hafta ortasında tanıştığın kişileri hemen karara bağlamak yerine gözlemlemeye zaman tanımak iyi gelebilir. Hafta sonu ne tür bir ilişki istediğini daha net kavrayabilirsin.",
+      "kariyer": "Sorumluluklarının arttığı ve emeğinin öne çıktığı bir süreçtesin. Hafta ortasında iş birliklerindeki görüş ayrılıklarını uzlaşmacı davranarak kolaylıkla aşabilirsin. Pazar gününden itibaren mesleki alışkanlıklarını ve günlük akışını düzenlemek için fırsat bulabilirsin.",
+      "saglik": "Günün getirdiği yükleri hafifletmek adına akşam saatlerinde dinlenmeye zaman ayırmalısın. Zihnini dinlendirecek huzurlu aktiviteler ruhsal dengeni destekler."
+    }
+  }
+}
