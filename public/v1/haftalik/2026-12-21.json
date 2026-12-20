@@ -1,0 +1,213 @@
+{
+  "baslangic": "2026-12-21",
+  "bitis": "2026-12-27",
+  "uretildi": "2026-12-20T23:57:19Z",
+  "model": "gemini-3.6-flash",
+  "gokyuzu": {
+    "konumlar": {
+      "Güneş": {
+        "burc": "Yay",
+        "retro": false
+      },
+      "Merkür": {
+        "burc": "Yay",
+        "retro": false
+      },
+      "Venüs": {
+        "burc": "Akrep",
+        "retro": false
+      },
+      "Mars": {
+        "burc": "Başak",
+        "retro": false
+      },
+      "Jüpiter": {
+        "burc": "Aslan",
+        "retro": true
+      },
+      "Satürn": {
+        "burc": "Koç",
+        "retro": false
+      },
+      "Uranüs": {
+        "burc": "İkizler",
+        "retro": true
+      },
+      "Neptün": {
+        "burc": "Koç",
+        "retro": false
+      },
+      "Plüton": {
+        "burc": "Kova",
+        "retro": false
+      }
+    },
+    "olaylar": [
+      {
+        "tarih": "2026-12-21",
+        "saat": "23:50",
+        "tur": "gecis",
+        "metin": "Güneş Oğlak burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-22",
+        "saat": "01:27",
+        "tur": "gecis",
+        "metin": "Ay İkizler burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-23",
+        "saat": "14:38",
+        "tur": "aci",
+        "metin": "Güneş–Neptün kare"
+      },
+      {
+        "tarih": "2026-12-23",
+        "saat": "21:03",
+        "tur": "aci",
+        "metin": "Merkür–Jüpiter üçgen"
+      },
+      {
+        "tarih": "2026-12-24",
+        "saat": "00:58",
+        "tur": "gecis",
+        "metin": "Ay Yengeç burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-24",
+        "saat": "04:28",
+        "tur": "evre",
+        "metin": "Dolunay, Yengeç 2°",
+        "evre": "Dolunay"
+      },
+      {
+        "tarih": "2026-12-25",
+        "saat": "21:23",
+        "tur": "gecis",
+        "metin": "Merkür Oğlak burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-26",
+        "saat": "00:12",
+        "tur": "gecis",
+        "metin": "Ay Aslan burcuna geçiyor"
+      },
+      {
+        "tarih": "2026-12-26",
+        "saat": "22:47",
+        "tur": "aci",
+        "metin": "Merkür–Neptün kare"
+      }
+    ]
+  },
+  "burclar": {
+    "aries": {
+      "ad": "Koç",
+      "ozet": "Haftanın başında kariyerinde belirginleşen hedefler, evindeki ve ailendeki duygusal dengeyle birleşiyor.",
+      "genel": "Haftaya dış dünyadaki hedeflerine ve uzun vadeli planlarına odaklanarak giriyorsun. 21 Aralık'ta Güneş'in iş ve toplum hayatını simgeleyen alanına geçişiyle birlikte gözler üzerine çevrilebilir. Hafta ortasında 23 Aralık'taki Güneş-Neptün karesi zihnini biraz karıştırsa da hemen ardından gelen Merkür-Jüpiter desteği özgüvenini tazeliyor. 24 Aralık Perşembe günkü Yengeç Dolunayı ise ev, aile ve aidiyet konularında belirgin bir farkındalık getirebilir. İletişimde netleşmeye başladığın hafta sonuna doğru iç sesini dinlemek sana yol gösterecektir.",
+      "askIliskide": "Partnerinle birlikte eviniz ve geleceğiniz hakkında samimi konuşmalar yapabilirsiniz. Perşembe günkü Dolunay civarında duygusal hassasiyetler artsa da birbirinize sığınmak bağınızı güçlendirebilir. Birbirinizin sınırlarına saygı duymak bu dönemde ilişkide huzuru artırır.",
+      "askYalniz": "İç dünyanda güven aradığın bir dönemden geçiyorsun. Çevrendekilerle kuracağın bağlarda yüzeysel yakınlıklardan ziyade samimiyet arayabilirsin. Hafta ortasındaki sosyal hareketlilik, sana benzer değerlere sahip biriyle tanışma alanı yaratabilir.",
+      "kariyer": "Sorumluluklarının arttığı ve emeğinin karşılığını almak istediğin bir haftadasın. Pazartesi gecesinden itibaren iş hayatındaki hedeflerin daha net bir görünürlük kazanabilir. 23 Aralık civarında verilen sözlere temkinli yaklaşmak, planlarını adımlayarak ilerletmek daha faydalı olabilir.",
+      "saglik": "Yoğun temponun getirdiği zihinsel yorgunluğu akşam saatlerinde kendinle kalarak hafifletebilirsin. Uyku ritmine özen göstermek ve gün içinde kısa molalar vermek enerjini dengede tutacaktır."
+    },
+    "taurus": {
+      "ad": "Boğa",
+      "ozet": "Zihnindeki kalıpları kırmaya hazırlandığın bu süreçte yakın çevrenle olan iletişimin derinleşiyor.",
+      "genel": "Dünyayı ve hayatı okuma biçiminin kabuk değiştirdiği bir zamandasın. 21 Aralık'ta Güneş'in yön değiştirmesiyle hayata daha geniş bir pencereden bakma eğilimindesin. Hafta ortasında 24 Aralık Perşembe günü gerçekleşen Dolunay, yakın çevren, kardeşlerin veya iletişim projelerinle ilgili süreçlerde bir tamamlanma getirebilir. Çarşamba günü Güneş ve Neptün arasındaki açı bazı belirsizlikler hissettirse de aynı gün Merkür'ün desteği zihnini toparlamana yardım ediyor. Hafta sonuna doğru Merkür'ün burç değiştirmesiyle düşüncelerini daha somut adımlara dönüştürmek kolaylaşabilir. İç sesini dinlemek ve planlarını aceleye getirmemek sana iyi gelecektir.",
+      "askIliskide": "Sevdiğin kişiyle kurduğun iletişimde şeffaf ve açık olmak bu hafta her zamankinden daha değerli. Hafta ortasında kelimelerini seçerek konuşmak olası yanlış anlamaların önüne geçebilir. Birlikte yapacağınız kısa bir plan veya sohbet bağınızı güçlendirebilir.",
+      "askYalniz": "Yakın çevrenden veya günlük rotalarından biriyle sürpriz bir etkileşim başlayabilir. Düşüncelerinizi rahatça paylaşabildiğinizi fark etmek aranızda tatlı bir çekim yaratabilir. Acele etmeden, zamanın akışına güvenerek ilerlemek en iyisi olacaktır.",
+      "kariyer": "Eğitim, iletişim veya yarım kalmış işlerin haftanın odağında yer alıyor. Çarşamba günü detaylarda kaybolmamaya özen göstermeli, resmi işlerini dikkatle yürütmelisin. Cuma gününden itibaren yeni kararlarını daha kararlı ve ayakları yere basan bir şekilde sunabilirsin.",
+      "saglik": "Gün içindeki temponu yavaşlatmak zihnini dinlendirmenin en kolay yolu olabilir. Akşam saatlerinde dingin aktiviteler seçmek uyku kaliteni artıracak ve sana güç katacaktır."
+    },
+    "gemini": {
+      "ad": "İkizler",
+      "ozet": "Ortaklı değerler ve kendi öz kaynakların arasında sağlam ve dengeli adımlar atacağın bir hafta.",
+      "genel": "İlişkilerin getirdiği sorumluluklar ve ortak paylaşımlar bu hafta ana gündemini oluşturuyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle ortak kaynaklar ve derin bağlar daha fazla dikkat isteyebilir. Yöneticin Merkür'ün 23 Aralık'ta Jüpiter ile kurduğu olumlu açı olayları geniş bir çerçeveden görmene katkı sağlıyor. 24 Aralık Perşembe günkü Dolunay ise kendi bütçen ve öz değerlerin üzerinde durmanı simgeliyor. Hafta sonuna doğru 26 Aralık Cumartesi günü Merkür-Neptün karesi gerçekleşirken zihnini bulandıran ayrıntılardan uzak durman faydalı olur. Kararlarını alırken adımlarını sağlam atmaya özen gösterebilirsin.",
+      "askIliskide": "Partnerinle güven ve paylaşım konularını yeniden ele alma ihtiyacı hissedebilirsin. Perşembe günkü Dolunay, ilişkide nerede durduğunuza dair net bir farkındalık sunabilir. Karşılıklı empati gösterdiğiniz sürece aranızdaki anlayış derinleşecektir.",
+      "askYalniz": "Yeni bir ilişki konusunda beklentilerini gözden geçirebilirsin. Hafta ortasında tanışabileceğin biri zihinsel olarak seni etkileyebilir ancak karşı tarafı tanımak için zaman tanımak faydalıdır. İletişimde açık ifadeler kullanmak belirsizlikleri engeller.",
+      "kariyer": "İletişim trafiğinin yoğunlaştığı bir dönemden geçiyorsun. Çarşamba günü Merkür'ün sunduğu destekle fikirlerini doğru yerlere ulaştırabilirsin. Ancak Cuma ve Cumartesi günleri detay gerektiren belgeleri ve anlaşmaları iki kez kontrol etmeyi ihmal etmemelisin.",
+      "saglik": "Gün içinde zihinsel olarak çok aktif olman akşamları yorgunluk hissi yaratabilir. Nefes egzersizleri veya sessiz yürüyüşlerle günün stresini geride bırakmayı deneyebilirsin."
+    },
+    "cancer": {
+      "ad": "Yengeç",
+      "ozet": "Kendi ihtiyaçlarınla ilişkilerin arasındaki dengeyi bulurken hayatında yeni bir sayfa açıyorsun.",
+      "genel": "Kendini merkeze aldığın ve yaşamındaki ilişkileri tarttığın önemli bir döneme giriyorsun. 21 Aralık'ta Güneş'in Oğlak burcuna geçişiyle odağın ikili ilişkilere ve ortaklıklara kayıyor. 24 Aralık Perşembe günü senin burcunda gerçekleşecek Dolunay, kişisel duruşun ve hedeflerin hususunda belirleyici bir farkındalık yaratabilir. Hafta ortasında Güneş-Neptün karesi nedeniyle kafa karışıklıkları yaşayabilirsin ama hislerine güvenmek sana güç verecektir. Hafta sonuna doğru düşüncelerini daha somut bir şekilde ifade etme fırsatı bulacaksın. Kendi sınırlarını çizmek bu dönemde sana iyi gelir.",
+      "askIliskide": "Burcundaki Dolunay, ilişkinle ilgili bastırdığın duyguları gün yüzüne çıkarabilir. İhtiyaçlarını partnerine samimiyetle anlatmak aranızdaki bağı yenileyebilir. Birlikte dinlemeyi ve anlamayı seçtiğinizde uyum yakalamanız kolaylaşır.",
+      "askYalniz": "Duygusal olarak ne istediğini daha net görebileceğin bir süreçtesin. Karşına çıkabilecek adaylarda güven ve samimiyet kriterleri ön plana çıkıyor. Hafta sonuna doğru gelişen sohbetler beklenmedik bir yakınlaşmaya zemin hazırlayabilir.",
+      "kariyer": "İş birlikleri ve ortaklı işler bu hafta daha fazla mesai gerektirebilir. Karşı tarafın beklentilerini doğru anlamak ve kendi şartlarını net ortaya koymak işlerini kolaylaştırır. Çarşamba günü dalgınlıklardan kaçınmak için planlı ilerlemekte fayda var.",
+      "saglik": "Duygusal yoğunluğun arttığı günlerde dinlenmeye ekstra zaman ayırmalısın. Kendine ait sakin bir alan yaratmak ve bedeninin işaretlerini dinlemek enerjini tazeler."
+    },
+    "leo": {
+      "ad": "Aslan",
+      "ozet": "Günlük hayatını düzene sokarken iç dünyanda sessiz ve derin bir arınma deneyimliyorsun.",
+      "genel": "Temponu biraz yavaşlatıp kendi içine çekilme arzusu taşıdığın bir dönem başlıyor. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle çalışma hayatın ve günlük sorumlulukların ön plana çıkabilir. 24 Aralık Perşembe günü gerçekleşen Dolunay ise bilinçaltını, sezgilerini ve dinlenme ihtiyacını aydınlatıyor. Çarşamba günü burcunda geri harekette olan Jüpiter'in Merkür ile yaptığı güzel açı, geçmişteki bazı konuları yeniden değerlendirme fırsatı verebilir. Hafta sonuna doğru Ay'ın burcuna geçmesiyle canlılığın artacak ve kendini daha rahat ifade edebileceksin. Bu akışta bedenine zaman tanımak sana iyi gelir.",
+      "askIliskide": "İlişkinde bazı şeyleri gözden geçirmek ve içsel olarak sakinleşmek isteyebilirsin. Partnerinle yoğun gürültüden uzak, baş başa anlar paylaşmak aranızdaki şefkati güçlendirir. Birbirinize zaman tanımak bu hafta hassasiyetleri azaltır.",
+      "askYalniz": "Kalbini dinlendirmek ve geçmiş deneyimlerden ders çıkarmak istediğin bir dönemdesin. Hafta sonuna doğru artan enerjinle birlikte sosyal çevrende dikkat çekebilirsin. Yine de adımlarını aceleye getirmeden akışa bırakmak en doğrusudur.",
+      "kariyer": "Günlük iş yükün ve yapılacaklar listen bu hafta biraz kabarabilir. Düzenli ve disiplinli çalışmak işlerini zamanında tamamlamana yardım eder. Hafta ortasında belirsiz durumlar oluşsa da hafta sonuna doğru kontrolü yeniden eline alabilirsin.",
+      "saglik": "Zihinsel karmaşayı azaltmak için zihnini boşaltacak aktivitelere yönelebilirsin. Düzenli uyku saatleri oluşturmak ve aşırı yorgunluktan kaçınmak canlılığını korur."
+    },
+    "virgo": {
+      "ad": "Başak",
+      "ozet": "Yaratıcı yönlerini öne çıkarırken sosyal çevrenle hayallerini paylaşacağın bir dönemdesin.",
+      "genel": "Hayatın keyifli taraflarına odaklanmak ve hedeflerini gözden geçirmek istediğin bir haftaya giriyorsun. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle hobilerin, yaratıcılığın ve hayattan aldığın tat ön plana çıkabilir. Yöneticin Merkür'ün 23 Aralık'taki olumlu açısı geleceğe dair ufkunu genişleten düşünceleri beraberinde getirebilir. 24 Aralık Perşembe günkü Dolunay ise arkadaşlık ilişkilerinde ve dahil olduğun gruplarda bazı netleşmeler sağlayabilir. Hafta sonu Merkür'ün zorlayıcı açısı nedeniyle ev ve ailevi konularda dalgınlıklara dikkat etmelisin. Yine de sakin kaldığında planlarını başarıyla yürütebilirsin.",
+      "askIliskide": "Sevdiğin kişiyle birlikte keyifli vakit geçirmek ve romantizmi artırmak için güzel fırsatların var. Hafta ortasındaki Dolunay, arkadaş grubunuzla ilgili bir konuyu gündeme getirebilir. Açık iletişim kurduğunuzda ilişki kaliteniz yükselecektir.",
+      "askYalniz": "Aşka ve heyecanlara daha açık olduğun bir haftadasın. Arkadaş çevren aracılığıyla yeni bir insanla tanışma olasılığın yüksek. Hafta sonuna doğru romantik beklentilerinde gerçekçi kalmak ve karşı tarafı olduğu gibi gözlemlemek faydalı olur.",
+      "kariyer": "Yaratıcılık gerektiren projelerde kendini göstermen kolaylaşıyor. Çarşamba günü yeni fikirler sunmak ve iş birliği yapmak için uygun koşullar oluşabilir. Hafta sonuna doğru ise evraklar ve anlaşmalar hususunda ayrıntıları iyice incelemek yarar sağlar.",
+      "saglik": "Enerjini doğru işlere yönlendirdiğinde kendini daha zinde hissedeceksin. Açık havada kısa yürüyüşler yapmak ve zihnini dinlendirmek günün temposunu dengeler."
+    },
+    "libra": {
+      "ad": "Terazi",
+      "ozet": "Kariyer hedeflerin ve ev yaşamın arasında bir denge kurarak geleceğini sağlamlaştırıyorsun.",
+      "genel": "Köklerine, evine ve geleceğe dair sorumluluklarına odaklandığın bir haftadasın. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle ev, aile ve içsel huzur konuları öncelik kazanıyor. 24 Aralık Perşembe günü kariyer alanında gerçekleşen Dolunay, iş hayatında sürüncemede kalan bir konuyu netleştirebilir. Hafta ortasında Güneş-Neptün karesi nedeniyle yakın çevrenle iletişimde kafa karışıklıkları yaşanabilir. Hafta sonuna doğru Merkür'ün burç değiştirmesiyle düşüncelerini daha kararlı bir zemine oturtma imkanı bulabilirsin. Dengede kalmak bu süreçte sana güç verir.",
+      "askIliskide": "Ailevi konular veya ev ortamı ilişkinin ana gündemi haline gelebilir. Sevdiklerinle aranda duygusal bağları güçlendirecek konuşmalar yapabilirsin. Hafta ortasında anlayışlı bir tutum sergilemek partnerinle arandaki uyumu korur.",
+      "askYalniz": "İş ortamında veya toplumsal alanlarda dikkat çekebileceğin bir dönem. Sorumluluk sahibi ve ne istediğini bilen kişilere karşı ilgi duyabilirsin. Aceleci davranmadan, insanları tanımak için zaman kollamak en iyisidir.",
+      "kariyer": "Perşembe günkü Dolunay iş hayatın ve hedeflerin hususunda önemli bir görünürlük sağlayabilir. Emek verdiğin projenin sonuçlarını almaya başlayabilirsin. İletişimde netleşmeye dikkat ettiğin takdirde haftayı verimli kapatacaksın.",
+      "saglik": "Bedeninin verdiği dinlenme sinyallerini göz ardı etmemelisin. Yoğun çalışma temposu sonrası evinde geçireceğin huzurlu saatler zihinsel olarak tazelenmeni sağlar."
+    },
+    "scorpio": {
+      "ad": "Akrep",
+      "ozet": "Düşüncelerini netleştirirken yakın çevrenle kurduğun bağlarda samimiyeti öne çıkarıyorsun.",
+      "genel": "Zihinsel trafiğinin ve iletişim ihtiyacının yükseldiği bir zaman dilimindesin. 21 Aralık'ta Güneş'in Oğlak burcuna geçişiyle yakın çevren, kısa yolculuklar ve öğrenme süreçleri daha fazla gündemine oturabilir. 24 Aralık Perşembe günü gerçekleşen Dolunay, bakış açın, eğitimlerin veya uzaklarla ilgili planların alanında bir netleşme getirecektir. Çarşamba günü yaşanabilecek zihin dağınıklıklarına karşı dikkatli davranmanda fayda var. Hafta sonuna doğru düşüncelerini daha disiplinli bir şekilde ifade edebilir, fikirlerini hayata geçirme imkanı bulabilirsin. Derin sezgilerine güvenmek sana rehberlik edecektir.",
+      "askIliskide": "İletişimin derinleştiği, partnerinle daha sık fikir alışverişinde bulunacağın bir süreçtesin. Hafta ortasında duygusal ifadelerde abartıdan kaçınmak gerekebilir. Birbirinizi dinlemek ve anlayış göstermek bağınızı tazeleyecektir.",
+      "askYalniz": "Yakın çevrenden veya yeni bir ortama girdiğinde tanışacağın biri ilgini çekebilir. Düşünsel olarak uyum yakalayabildiğin kişilerle daha rahat bağ kurabilirsin. Hafta sonuna doğru sohbetlerin dozu artabilir.",
+      "kariyer": "İletişim, yazışma ve anlaşmaların öne çıktığı haftada detayları gözden kaçırmamak önemli. Çarşamba günü mali detaylarda dikkatli olmak şart. Cuma gününden itibaren zihinsel odaklanman artacağı için işlerini daha kolay toparlayabilirsin.",
+      "saglik": "Zihinsel yoğunluk gün sonunda biriken bir gerginliğe yol açabilir. Sessiz alanlarda vakit geçirmek ve zihnini yavaşlatacak rutinler edinmek enerjini dengeler."
+    },
+    "sagittarius": {
+      "ad": "Yay",
+      "ozet": "Güneş burcundan ayrılırken kendi öz değerlerine ve maddi kaynaklarına odaklanıyorsun.",
+      "genel": "Yaş günü dönemini geride bırakırken kendi kaynaklarını ve üretkenliğini gözden geçirme zamanındasın. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle kişisel değerlerin ve bütçen ön plana çıkıyor. 23 Aralık'ta burcundaki Merkür'ün yöneticin Jüpiter ile yaptığı olumlu açı sana geniş bir vizyon sunabilir. Ancak aynı gün Güneş-Neptün etkileşimi nedeniyle kararlarında temkinli kalmakta fayda var. 24 Aralık Perşembe günkü Dolunay ise ortaklı kaynaklar ve paylaşımlar alanında bir tamamlanma getirecektir. Hafta sonuna doğru adımlarını daha somut atmayı tercih edeceksin.",
+      "askIliskide": "İlişkide güven ve ortak değerler konusunun öne çıktığı bir haftadasın. Dolunay zamanı duygusal derinlik artabilir, bu da paylaşımlarınızı daha samimi hale getirebilir. Karşılıklı beklentileri açıkça konuşmak aranızdaki huzuru korur.",
+      "askYalniz": "Kendine verdiğin değeri sorguladığın ve daha sağlam ilişkiler aradığın bir dönem. Hafta ortasındaki sosyal etkileşimlerde çekiciliğinle öne çıkabilirsin. Zamanla olgunlaşacak tanışmalara şans vermek sana kazandırabilir.",
+      "kariyer": "Kendi becerilerini kazanca dönüştürme planları yapabilirsin. Çarşamba günü yeni fikirler doğsa da hemen karar vermek yerine Cuma gününü beklemek daha sağlıklı olur. Finansal konularda detaylı düşünerek ilerlemek başarı getirir.",
+      "saglik": "Enerjini doğru zamanlayarak kullanmak bu hafta oldukça değerli. Harcadığın çabanın ardından kaliteli bir uyku çekmek ve kendini ödüllendirmek tazelenmeni sağlar."
+    },
+    "capricorn": {
+      "ad": "Oğlak",
+      "ozet": "Güneş'in burcuna geçişiyle tazelenirken ilişkilerinde yeni dengeler kuracağın bir hafta.",
+      "genel": "Senin dönemin başlıyor; ışığın ve canlılığın gözle görünür şekilde yükseliyor. 21 Aralık'ta Güneş'in burcuna geçmesiyle kendine olan güvenin ve hedeflerin öne çıkabilir. 24 Aralık Perşembe günü karşıt burcunda gerçekleşecek Dolunay ise ikili ilişkilerini veya iş ortaklıklarını aydınlatıyor. Bu süreçte karşı tarafın hislerine kulak vermek dengeyi kurmanı kolaylaştıracaktır. Çarşamba günü yaşanabilecek kafa karışıklıklarına karşı net kalmaya çalışmalısın. Cuma günü Merkür'ün de burcuna geçiş yapmasıyla zihinsel olarak kontrolü tam anlamıyla eline alacak, planlarını rahatça uygulamaya koyabileceksin.",
+      "askIliskide": "Karşıt burcundaki Dolunay, ilişkinle ilgili önemli farkındalıklar yaşatabilir. Partnerinin ihtiyaçlarını anlamaya çalışırken kendi sınırlarını da koruyabilirsin. Karşılıklı anlayış ve empati sayesinde aranızdaki bağ yenilenme fırsatı bulur.",
+      "askYalniz": "Işıltının arttığı bu hafta çevrenin ilgisini kolayca çekebilirsin. Yeni bir insanla tanışmak ve samimi bir iletişim kurmak için güzel zamanlar var. Kendini olduğun gibi ifade etmek karşı tarafta güven uyandıracaktır.",
+      "kariyer": "Hayatının iplerini eline aldığın bir dönemdesin. Yeni projeler başlatmak ve sorumluluk üstlenmek için motive hissedebilirsin. Cuma gününden itibaren düşüncelerini çok daha kararlı ve ikna edici şekilde sunman mümkün olacaktır.",
+      "saglik": "Yüksek enerjini doğru yönlendirerek hareket halinde kalmak iyi gelir. Temponu korurken zihnini boşaltacak kısa yürüyüşler yapmak ve yeterli dinlenmek sana güç katacaktır."
+    },
+    "aquarius": {
+      "ad": "Kova",
+      "ozet": "İç dünyana çekilip dinlenirken günlük temponu ve alışkanlıklarını yeniden düzenliyorsun.",
+      "genel": "İçsel bir hazırlık ve kabuk değiştirme sürecine adım atıyorsun. 21 Aralık'ta Güneş'in Oğlak burcuna geçişiyle bilinçaltın, sezgilerin ve dinlenme ihtiyacın vurgulanabilir. 24 Aralık Perşembe günü gerçekleşen Dolunay, günlük işlerin, çalışma ortamın ve yaşam ritmin üzerinde netleşmeler getirecektir. Hafta ortasında sosyal çevrenle ilişkilerinde bazı karmaşık durumlar hissetsen de iç sesine yönelmek seni rahatlatır. Hafta sonuna doğru Merkür'ün yön değiştirmesi de zihnini sakinleştirmene ve bitmesi gereken konuları kapatmana yardım edebilir. Bu akışta acele etmeden ilerlemelisin.",
+      "askIliskide": "Duygularını kendi içinde değerlendirmek ve sakin kalmak istediğin bir haftadasın. Partnerinle baş başa vakit geçirmek, gürültülü ortamlardan uzak durmak ilişkinize huzur getirebilir. Şefkatli bir dil kullanmak anlayışı artırır.",
+      "askYalniz": "Kalbini yeni bir ilişkiye açmadan önce geçmişi geride bırakma arzusunda olabilirsin. Kendi başına geçireceğin zamanlar zihnini berraklaştıracaktır. Hafta sonuna doğru duygusal olarak ne istediğini daha iyi kavrayabilirsin.",
+      "kariyer": "Temponu geride durarak ayarlamak isteyebilirsin. Masa başı işler, planlama ve eksik tamamlamak için oldukça verimli bir hafta. Perşembe günkü Dolunay ile birlikte süregelen bir iş projesini başarıyla sonlandırabilirsin.",
+      "saglik": "Zihinsel olarak dinlenmeye ve kaliteli bir uyku düzenine ihtiyaç duyabilirsin. Günün stresini meditasyon veya sakinleştirici aktivitelerle üzerinden atmak enerjini yenileyecektir."
+    },
+    "pisces": {
+      "ad": "Balık",
+      "ozet": "Geleceğe dair hayallerini yenilerken aşkta ve yaratıcı projelerinde duygusal doyuma ulaşıyorsun.",
+      "genel": "Umutlarını ve sosyal çevreni hareketlendiren güzel bir döneme adım atıyorsun. 21 Aralık'ta Güneş'in Oğlak burcuna geçmesiyle gelecek planların, arkadaşlıkların ve grup çalışmaların öncelik kazanabilir. 23 Aralık'ta yöneticin Jüpiter'in Merkür ile yapacağı olumlu açı vizyonunu genişletirken yaratıcı fikirler doğurabilir. 24 Aralık Perşembe günkü Dolunay ise aşk hayatında, hobilerinde ve kendini ifade ettiğin alanlarda bir tamamlanma sunacaktır. Hafta sonu Merkür ve Neptün arasındaki sert etki zihnini biraz bulandırsa da sezgilerine güvenmek doğru yolda kalmanı sağlar.",
+      "askIliskide": "Sevdiğin kişiyle birlikte geleceğe dair ortak hayaller kurabileceğiniz bir dönemdesin. Perşembe günkü Dolunay, aranızdaki duygusal bağı ve romantizmi görünür kılabilir. İçten paylaşımlar yapmak ilişkinizin neşesini tazeleyecektir.",
+      "askYalniz": "Sosyal çevrenizden veya katıldığın etkinliklerden biriyle aranda sürpriz bir çekim doğabilir. Romantik hislerin ön plana çıktığı bu haftada heyecan verici gelişmeler yaşanabilir. Hafta sonu beklentilerinde gerçekçi kalmak yarar sağlar.",
+      "kariyer": "Grup projeleri ve ekip çalışmaları bu hafta meyvelerini vermeye başlıyor. Çarşamba günü vizyoner fikirlerini ekibinle paylaşarak takdir toplayabilirsin. Hafta sonuna doğru iletişimde yanlış anlamalara meydan vermemek için ifadelerini açık tutmalısın.",
+      "saglik": "Ruhunu besleyecek sanat ve doğa aktivitelerine zaman ayırmak sana çok iyi gelecektir. Bedeninin ritmini zorlamadan günlük hareketliliğini korumak enerjini yüksek tutar."
+    }
+  }
+}
