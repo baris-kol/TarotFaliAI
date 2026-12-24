@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Sana bir fal açıldı · Arkanay</title>
+<meta name="description" content="Dokun, kartlar kendi telefonunda tek tek açılsın.">
+<meta property="og:title" content="Sana bir fal açıldı">
+<meta property="og:description" content="Dokun, kartlar kendi telefonunda tek tek açılsın.">
+<meta property="og:site_name" content="Arkanay">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://baris-kol.github.io/TarotFaliAI/fal/">
+<meta property="og:image" content="https://baris-kol.github.io/TarotFaliAI/fal/arkanay.jpg">
+<style>
+:root{--zemin:#f7f4fb;--yazi:#1a1526;--soluk:#56506b;--altin:#765619;--cizgi:rgba(184,145,63,.34);--panel:rgba(255,255,255,.72)}
+@media(prefers-color-scheme:dark){:root{--zemin:#0b0714;--yazi:#f5f1e8;--soluk:#a9a3b8;--altin:#e8c36a;--cizgi:rgba(232,195,106,.24);--panel:rgba(255,255,255,.04)}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:32px 20px;background:var(--zemin);color:var(--yazi);font:17px/1.6 system-ui,sans-serif;text-align:center}
+main{width:100%;max-width:400px}
+img{width:96px;height:96px;border-radius:24px;display:block;margin:0 auto 28px}
+h1{margin:0 0 8px;font-size:28px;line-height:1.25;font-weight:600;text-wrap:balance}
+p{margin:0;color:var(--soluk)}
+.ac{display:block;margin:28px 0 0;padding:16px 24px;border-radius:16px;background:#e8c36a;color:#1a1526;font-weight:600;text-decoration:none}
+.kod{margin-top:32px;padding:20px;border:1px solid var(--cizgi);border-radius:16px;background:var(--panel);font-size:15px}
+.kod strong{display:block;margin:12px 0;color:var(--altin);font:600 17px/1.5 ui-monospace,monospace;letter-spacing:.06em;overflow-wrap:anywhere;user-select:all}
+button{min-height:44px;padding:8px 20px;border:1px solid var(--cizgi);border-radius:12px;background:none;color:var(--altin);font:600 15px system-ui,sans-serif;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid var(--altin);outline-offset:3px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+  <img src="arkanay.jpg" alt="Arkanay" width="96" height="96">
+  <h1 id="baslik">Sana bir fal açıldı</h1>
+  <p id="aciklama">Kartlar kendi telefonunda, aynı sırayla açılacak.</p>
+  <a class="ac" id="ac" href="https://play.google.com/store/apps/details?id=com.kodentra.arkanay">Falı Arkanay'da aç</a>
+  <section class="kod" id="kutu" hidden>
+    <p>Arkanay'ı yeni indirdiysen: Başkası İçin Fal &gt; Gelen fal kodunu aç bölümüne bu kodu yapıştır.</p>
+    <strong id="kod"></strong>
+    <button type="button" id="kopyala">Kodu kopyala</button>
+  </section>
+</main>
+<script>
+(function () {
+  var store = 'https://play.google.com/store/apps/details?id=com.kodentra.arkanay';
+  var match = /ARK[0-9A-Z]{2}(?:-[0-9A-Z]{1,5})+/.exec(location.hash.toUpperCase());
+  var open = document.getElementById('ac');
+  if (!match) {
+    document.getElementById('baslik').textContent = 'Bu bağlantı eksik görünüyor';
+    document.getElementById('aciklama').textContent = 'Sana gönderilen mesajdaki bağlantının tamamına dokun ya da kodu Arkanay uygulamasına yapıştır.';
+    open.textContent = "Arkanay'ı Google Play'de gör";
+    return;
+  }
+  var code = match[0];
+  var copy = document.getElementById('kopyala');
+  function copyCode() {
+    if (!navigator.clipboard) return Promise.reject();
+    return navigator.clipboard.writeText(code);
+  }
+  document.getElementById('kod').textContent = code;
+  document.getElementById('kutu').hidden = false;
+  if (/android/i.test(navigator.userAgent)) {
+    open.href = 'intent://fal/' + code + '#Intent;scheme=arkanay;package=com.kodentra.arkanay;S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+    open.addEventListener('click', function () { copyCode().catch(function () {}); });
+  } else {
+    document.getElementById('aciklama').textContent = 'Arkanay şimdilik yalnız Android telefonlarda. Bu bağlantıyı Android telefonunda aç.';
+    open.textContent = "Arkanay'ı Google Play'de gör";
+  }
+  copy.addEventListener('click', function () {
+    copyCode().then(function () { copy.textContent = 'Kopyalandı'; }, function () {
+      var range = document.createRange();
+      range.selectNodeContents(document.getElementById('kod'));
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      copy.textContent = 'Seçildi, şimdi kopyala';
+    });
+  });
+})();
+</script>
+</body>
+</html>
