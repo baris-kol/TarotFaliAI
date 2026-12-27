@@ -1,7 +1,232 @@
 {
   "surum": 1,
-  "guncellendi": "2026-12-20T23:57:19Z",
+  "guncellendi": "2026-12-27T15:19:00Z",
   "donemler": [
+    {
+      "baslangic": "2026-12-28",
+      "bitis": "2027-01-03",
+      "uretildi": "2026-12-27T15:19:00Z",
+      "model": "gemini-3.6-flash",
+      "gokyuzu": {
+        "konumlar": {
+          "Güneş": {
+            "burc": "Oğlak",
+            "retro": false
+          },
+          "Merkür": {
+            "burc": "Oğlak",
+            "retro": false
+          },
+          "Venüs": {
+            "burc": "Akrep",
+            "retro": false
+          },
+          "Mars": {
+            "burc": "Başak",
+            "retro": false
+          },
+          "Jüpiter": {
+            "burc": "Aslan",
+            "retro": true
+          },
+          "Satürn": {
+            "burc": "Koç",
+            "retro": false
+          },
+          "Uranüs": {
+            "burc": "İkizler",
+            "retro": true
+          },
+          "Neptün": {
+            "burc": "Koç",
+            "retro": false
+          },
+          "Plüton": {
+            "burc": "Kova",
+            "retro": false
+          }
+        },
+        "olaylar": [
+          {
+            "tarih": "2026-12-28",
+            "saat": "01:13",
+            "tur": "gecis",
+            "metin": "Ay Başak burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-30",
+            "saat": "02:28",
+            "tur": "aci",
+            "metin": "Güneş–Satürn kare"
+          },
+          {
+            "tarih": "2026-12-30",
+            "saat": "05:27",
+            "tur": "gecis",
+            "metin": "Ay Terazi burcuna geçiyor"
+          },
+          {
+            "tarih": "2026-12-30",
+            "saat": "21:59",
+            "tur": "evre",
+            "metin": "Son Dördün, Terazi 9°",
+            "evre": "Son Dördün"
+          },
+          {
+            "tarih": "2026-12-31",
+            "saat": "02:55",
+            "tur": "aci",
+            "metin": "Merkür–Satürn kare"
+          },
+          {
+            "tarih": "2026-12-31",
+            "saat": "15:03",
+            "tur": "aci",
+            "metin": "Güneş–Mars üçgen"
+          },
+          {
+            "tarih": "2027-01-01",
+            "saat": "02:30",
+            "tur": "aci",
+            "metin": "Merkür–Mars üçgen"
+          },
+          {
+            "tarih": "2027-01-01",
+            "saat": "13:16",
+            "tur": "gecis",
+            "metin": "Ay Akrep burcuna geçiyor"
+          },
+          {
+            "tarih": "2027-01-01",
+            "saat": "20:08",
+            "tur": "aci",
+            "metin": "Güneş–Merkür kavuşum"
+          },
+          {
+            "tarih": "2027-01-03",
+            "saat": "20:55",
+            "tur": "aci",
+            "metin": "Venüs–Jüpiter kare"
+          },
+          {
+            "tarih": "2027-01-03",
+            "saat": "23:57",
+            "tur": "gecis",
+            "metin": "Ay Yay burcuna geçiyor"
+          }
+        ]
+      },
+      "burclar": {
+        "aries": {
+          "ad": "Koç",
+          "ozet": "Hedeflerine ulaşırken günlük düzeninin gücünden destek alacağın bir haftaya giriyorsun.",
+          "genel": "Yılın bu son günlerinde bakışların doğal olarak geleceğe ve uzun vadeli hedeflerine kayabilir. Hafta ortasında Satürn'ün zorlayıcı açısı omuzlarındaki sorumluluk hissini artırsa da perşembeden itibaren yöneticin Mars'ın Güneş ve Merkür ile kurduğu destekleyici temaslar sana aradığın pratik gücü veriyor. Emeklerinin karşılığını somut adımlarla görmek işlerini kolaylaştıracak. 1 Ocak civarında zihinsel berraklığın artarken haftayı planlı hareket ederek kapatabilirsin. Önündeki döneme net ve kararlı bir duruşla odaklanabilirsin.",
+          "askIliskide": "İlişkinde ortak hedefler üzerine konuşmak için sakin bir dönem. Hafta sonunda günlük koşturmacanın dışına çıkıp birlikte vakit geçirmek aranızdaki bağı güçlendirebilir.",
+          "askYalniz": "Yeni bir bağ kurmadan önce kendi beklentilerini ve sınırlarını gözden geçirmek isteyebilirsin. Çalışma ortamında ya da günlük koşturmacan esnasında dikkatini çekecek biriyle karşılaşman olası.",
+          "kariyer": "Kariyer alanında attığın adımlar hafta ortasından itibaren daha net sonuçlar vermeye başlıyor. Sorumlulukların artabilir ancak detaylara odaklanarak işlerini planlı şekilde tamamlayabilirsin.",
+          "saglik": "Haftalık temposunu ayarlarken dinlenme zamanlarına sadık kalman zihnini rahatlatacaktır. Hareket ritmini korumak stres yönetimine yardımcı olabilir."
+        },
+        "taurus": {
+          "ad": "Boğa",
+          "ozet": "Hayata bakışını genişletirken ilişkilerinde dengeyi korumaya odaklanacağın bir zaman dilimindesin.",
+          "genel": "Yeni ufuklara açılma ve zihnini zenginleştirme arzusuyla haftaya başlıyorsun. Uzak planlar ve öğrenme süreçleri ön plana çıkarken hafta ortasındaki açılar seni bazı kalıplaşmış düşüncelerini sorgulamaya yöneltebilir. Yöneticin Venüs'ün karşıt evindeki varlığı ikili ilişkileri gündeminin merkezinde tutuyor. Pazar günü Venüs ile geri hareketteki Jüpiter arasındaki açı, beklentileri abartma eğilimi yaratabilir. Aşırıya kaçmadan adımları sakin atmak hafta sonunu huzurla tamamlamanı sağlayacaktır.",
+          "askIliskide": "Birlikteliğinde uyumu yakalamak için açık bir iletişim dili benimseyebilirsin. Hafta sonuna doğru abartılı tepkilerden kaçınarak partnerinin hislerine alan açmak ilişkiyi dengeler.",
+          "askYalniz": "Hayatına yeni birini dahil etme isteğin artabilir. Hafta sonu gerçekleşen etkileşimlerde beklentilerini gerçekçi tutmak daha sağlıklı başlangıçlar yapmanı sağlar.",
+          "kariyer": "Vizyonunu büyütmek ve yeni hedefler koymak için uygun koşullar mevcut. Çalışma hayatında detay gerektiren konuları sakinlikle ele alıp planlarını uzun vadeye yayabilirsin.",
+          "saglik": "Zihinsel yoğunluğu dengede tutmak için gün içinde kısa mola aralıkları yaratabilirsin. Dinlenme saatlerini düzenlemek enerjini korumana katkı sağlar."
+        },
+        "gemini": {
+          "ad": "İkizler",
+          "ozet": "Derinlemesine düşünme ve ortak kaynakları düzenleme ihtiyacının öne çıktığı bir hafta.",
+          "genel": "Zihninin derinliklerine inmek ve yarım kalmış finansal ya da duygusal meseleleri çözmek isteyebilirsin. 31 Aralık'ta yöneticin Merkür'ün Satürn ile yapacağı açı zihinsel olarak seni biraz kısıtlanmış hissettirebilir ancak hemen ardından gelen Mars desteği ve Güneş kavuşumu aradığın çözümleri sunuyor. Cuma günü düşüncelerini eyleme dönüştürme hususunda net bir kararlılık kazanacaksın. Paylaşımlı konularda mantıklı adımlar atmak haftanın sonuna doğru seni rahatlatacak. Dengeli kararlarla ilerlemek güç kazandıracak.",
+          "askIliskide": "Duygusal anlamda dürüst ve derin paylaşımlar yapmak ilişkinize ivme katabilir. Hafta ortasındaki zihinsel gerilimi partnerine yansıtmadan sakin konuşmalar yapabilirsin.",
+          "askYalniz": "Yüzeysel sohbetler yerine güven veren ve derinliği olan temaslar arayabilirsin. Duygusal sınırlarını koruyarak yeni insanlarla tanışmaya açık olman mümkün.",
+          "kariyer": "Bütçe, ortaklı işler veya alacak-verecek dengesi üzerine odaklanman gerekebilir. Cuma günkü kavuşum etkisiyle karmaşık görünen konuları pratik şekilde çözüme kavuşturabilirsin.",
+          "saglik": "Zihin trafiğinin yoğunlaştığı günlerde meditasyon veya sakin yürüyüşler yapabilirsin. Düzenli uyku ritmi haftalık yorgunluğu atmana yardımcı olur."
+        },
+        "cancer": {
+          "ad": "Yengeç",
+          "ozet": "İkili ilişkilerde denge kurmayı ve eski yükleri geride bırakmayı deneyimleyeceğin bir dönem.",
+          "genel": "Hayatındaki önemli insanlarla olan bağların ve ortaklıkların ön plana çıktığı bir süreçtesin. Hafta ortasında Terazi burcunda gerçekleşen Son Dördün aşaması, iç dünyan ile ilişkilerin arasındaki dengeyi yeniden kurman gerektiğine işaret ediyor. Karşındaki kişilerin beklentileri zaman zaman seni zorlasa da Cuma gününden itibaren iletişim kanalları daha net açılıyor. Hafta sonuna doğru duygusal derinliğin artarken kendi ihtiyaçlarını unutmadan adımlar atmak huzur getirecektir. İçsel dengene sadık kalarak ilişkilerini yönetebilirsin.",
+          "askIliskide": "Partnerinle arandaki bağları güçlendirmek için açık bir diyalog ortamı yaratabilirsin. İletişimde kırıcı olmaktan kaçınıp ortak noktada buluşmak ilişkinize güven verecektir.",
+          "askYalniz": "Yeni tanışmalarda karşındaki kişinin dürüstlüğü ve güvenilirliği senin için belirleyici olabilir. Duygusal dünyanı hemen açmak yerine zamana yayarak ilerlemek iyi gelecektir.",
+          "kariyer": "Ortaklaşa yürütülen projelerde iş birliği yapmak öne çıkıyor. Karar alma süreçlerinde acele etmeden, sözleşme ve ayrıntıları dikkatle incelemek yararlı olacaktır.",
+          "saglik": "Hafta ortasında değişen duygusal dalgalanmaları dengelemek için sakin ortamlarda zaman geçirebilirsin. Bedenini yormayan ritmik hareketler zihnini tazeleyebilir."
+        },
+        "leo": {
+          "ad": "Aslan",
+          "ozet": "Günlük yaşam ritmini düzenlerken sorumluluklar ile hedeflerin arasında denge bulabilirsin.",
+          "genel": "Günlük iş yükün ve alışkanlıkların haftanın ana temasını oluşturuyor. Çarşamba günü yöneticin Güneş'in Satürn ile oluşturduğu kare açı kısıtlanmışlık hissi yaratsa da hemen ardından gelen Mars üçgeni aksiyon almanı kolaylaştırıyor. Yılın son günlerinde biriken işleri organize etmek ve pratik çözümler üretmek sana güç katacaktır. 1 Ocak'taki Güneş-Merkür kavuşumu ile günlük planlarını çok daha net bir zihinle yapılandırabilirsin. Düzen kurmak zihinsel rahatlama getirecek.",
+          "askIliskide": "Birlikte rutin işleri halletmek ve birbirinize pratik destekler sunmak aradaki bağı kuvvetlendirir. Yoğun temposunda partnerine zaman ayırmayı ihmal etmemelisin.",
+          "askYalniz": "Günlük hayatın akışı içinde ya da sorumluluk alanlarında tanışabileceğin kişiler ilgini çekebilir. Samimi ve abartısız iletişim tarzı ilişkileri başlatabilir.",
+          "kariyer": "Çalışma ortamında üzerindeki yük artabilir ancak pratik zekanla sorunları çözebilirsin. İş arkadaşlarınla kuracağın net iletişim cuma gününden itibaren işlerini hızlandıracak.",
+          "saglik": "Günlük temposunu planlarken kendine dinlenme aralıkları yaratmak enerjini yüksek tutar. Bedensel ritmini aşırı zorlamadan düzenli hareket etmek faydalı olacaktır."
+        },
+        "virgo": {
+          "ad": "Başak",
+          "ozet": "Yaratıcı gücünü ortaya koyarken keyif aldığın alanlara vakit ayırmak sana iyi gelecek.",
+          "genel": "Hayattan keyif alma ve kendini özgürce ifade etme arzun haftanın ilk günlerinde yükseliyor. Perşembe günü yöneticin Merkür'ün Satürn ile açısı zihinsel bir duraksama getirse de burcundaki Mars ile kurduğu olumlu bağ hemen ardından hareket kabiliyetini artırıyor. Cuma günü Güneş ile Merkür'ün kavuşumu aşk ve yaratıcılık alanında net kararlar almanı sağlayabilir. Kendi isteklerine odaklanarak haftayı tamamlayabilirsin. Pratik zekanı samimi duygularınla birleştirebileceğin bir zamandasın.",
+          "askIliskide": "Sevgilinle birlikte keyifli aktivitelere zaman ayırmak aranızdaki sıcaklığı artırır. Perşembe günkü olası iletişim tıkanıklıklarını cuma günkü samimi konuşmalarla rahatça aşabilirsiniz.",
+          "askYalniz": "İlgi duyduğun alanlarda kendini gösterirken dikkat çekici karşılaşmalar yaşayabilirsin. Kendini olduğun gibi ifade etmek yeni başlangıçlar için kapı aralayabilir.",
+          "kariyer": "Yaratıcılık gerektiren projelerde ve kişisel girişimlerinde enerjini rahatça ortaya koyabilirsin. İletişimde netleşen konular sayesinde işlerini cuma gününden itibaren hızla tamamlayabilirsin.",
+          "saglik": "Fiziksel enerjinin yüksek olduğu bu dönemde sporu günlük akışına dahil edebilirsin. Tempolu hareket etmek zihinsel gerginliği atmana yardımcı olur."
+        },
+        "libra": {
+          "ad": "Terazi",
+          "ozet": "Ev ve aile konularında denge ararken kendi değerlerinin arkasında duracağın bir dönem.",
+          "genel": "Odağının daha çok ev, aile ve kişisel alanına kaydığı bir haftaya adım atıyorsun. Çarşamba günü burcunda gerçekleşen Son Dördün, hayatındaki fazlalıklardan arınma ve duygusal bir netleşme ihtiyacı getirebilir. Yöneticin Venüs'ün maddi değerler alanındaki seyri ve Pazar günü Jüpiter ile yapacağı kare açı, harcamalarda veya özdeğer algında aşırıya kaçma eğilimini tetikleyebilir. Hafta sonu dengeli ve temkinli kalarak huzuru koruyabilirsin. İçsel dünyanda sakinliği yakalamak önceliğin olabilir.",
+          "askIliskide": "Evinde partnerinle huzurlu vakit geçirmek ilişkine iyi gelebilir. Duygusal netleşmeler sayesinde aranızdaki bağları daha sağlam bir zemine oturtma fırsatı bulabilirsin.",
+          "askYalniz": "Geçmişten gelen duygusal kalıpları geride bırakmak yeni ilişkilere yer açmanı sağlar. Öz değerini hatırlayarak hareket etmek daha sağlıklı bağlar kurmana yardım eder.",
+          "kariyer": "Evden yürütülen işler veya ailevi finansal konular gündemini meşgul edebilir. Hafta sonuna doğru bütçe planlamalarında aşırı iyimser davranmaktan kaçınmak faydalı olur.",
+          "saglik": "Zihnini ve bedenini dinlendirmek için yaşam alanında sakin köşeler yaratabilirsin. Yoğun duygusal günlerde nefes egzersizleri yapabilir veya sakin kalmaya odaklanabilirsin."
+        },
+        "scorpio": {
+          "ad": "Akrep",
+          "ozet": "İletişim trafiğinin hızlandığı bu dönemde yakın çevrenden alacağın destekler öne çıkıyor.",
+          "genel": "Yakın çevrenle bağlarının güçlendiği ve iletişim kanallarının hareketlendiği bir dönemdesin. Yöneticin Mars'ın gelecek planları alanından sunduğu destekler, fikirlerini eyleme dönüştürmeni kolaylaştırıyor. Özellikle Perşembe ve Cuma günleri gerçekleşen olumlu açılar, zihinsel projelerini çevrenle paylaşmak ve destek bulmak için elverişli zemin yaratıyor. Cuma günü burcuna geçen Ay ile birlikte duygusal derinliğin artabilir ve hafta sonunu sezgilerine güvenerek geçirebilirsin. Sakin ama kararlı adımlar atmak sana güç katacak.",
+          "askIliskide": "Partnerinle yapacağın samimi sohbetler aranızdaki anlayışı artıracaktır. Fikir ayrılıklarını yapıcı bir şekilde konuşarak ortak bir dilde buluşabilirsiniz.",
+          "askYalniz": "Çevrenle olan yoğun iletişimin içinde ilgini çekecek bir zihinsel uyum yakalayabilirsin. Kendini gizlemek yerine açıkça ifade ettiğinde daha çekici olacaksın.",
+          "kariyer": "Kısa seyahatler, toplantılar ve yazışmalar yoğunlaşabilir. Çevrenden gelen pratik fikirler sayesinde projelere yeni bir bakış açısı getirebilir ve işlerini hızlandırabilirsin.",
+          "saglik": "Zihinsel temponun yüksek olduğu günlerde kısa yürüyüşlerle zihnini boşaltabilirsin. Uyku ritmine dikkat etmek enerjini korumanı sağlayacaktır."
+        },
+        "sagittarius": {
+          "ad": "Yay",
+          "ozet": "Maddi kaynaklarını gözden geçirirken abartılı adımlardan kaçınman gereken bir süreç.",
+          "genel": "Maddi güvence, kişisel kaynaklar ve özdeğer konuları bu hafta önceliğin haline geliyor. Yöneticin Jüpiter'in retro hareketi sürerken inançlarını ve uzun vadeli vizyonunu yeniden değerlendiriyorsun. Pazar günü Venüs ile Jüpiter arasındaki kısıtlayıcı açı, özellikle finansal konularda ya da ilişkilerde abartılı beklentilere girme riskine dikkat çekiyor. Hafta sonu daha gerçekçi ve ayağı yere basan kararlar alarak içsel dengeni koruyabilirsin. Öz kaynaklarına odaklanmak güven hissini pekiştirecektir.",
+          "askIliskide": "Birlikteliğinde değer görmek ve takdir edilmek isteyebilirsin. Hafta sonu oluşabilecek abartılı beklentileri kenara bırakıp anın tadını çıkarmak ilişkiyi rahatlatır.",
+          "askYalniz": "Yeni bir ilişki beklentisinde çıtayı çok yüksek tutmak zaman zaman hayal kırıklığı yaratabilir. Kendine ve karşı tarafa zaman tanıyarak ilerlemek daha sağlıklı olacaktır.",
+          "kariyer": "Maddi konularda gelir gider dengesini kurmak önem kazanıyor. Bütçeni planlarken uzun vadeli hedeflerini göz önünde bulundurmak ve riskli adımlardan sakınmak yararlı olur.",
+          "saglik": "Aşırı hareketlilik yerine dengeli bir günlük ritim benimsemek enerjini yükseltir. Zihnini dinlendirecek hobiler edinmek stres seviyeni düşürecektir."
+        },
+        "capricorn": {
+          "ad": "Oğlak",
+          "ozet": "Kendini yeniden tanımlarken geçmiş sorumluluklarınla dengeli bir bağ kurabilirsin.",
+          "genel": "Güneş'in burcundaki seyri ve yaş günü döneminle birlikte tüm dikkatler senin üzerine çevriliyor. Hafta ortasında yöneticin Satürn'ün Güneş ve Merkür ile oluşturacağı kare açılar ailevi konularda kısıtlanmış hissetmene yol açabilir. Ancak Cuma günü gerçekleşecek Güneş-Merkür kavuşumu ile kişisel hedeflerin konusunda zihinsel bir berraklığa ulaşıyorsun. Kendine olan güvenini tazeleyerek ve isteklerini açıkça dile getirerek haftayı verimli kapatabilirsin. Adımlarını kararlılıkla atabileceğin bir zamandasın.",
+          "askIliskide": "Kendi sınırlarını ve isteklerini partnerinle paylaşmak için net bir zaman dilimi. Hafta ortasındaki soğuk hava yerini Cuma gününden itibaren samimi paylaşımlara bırakıyor.",
+          "askYalniz": "Kendini her zamankinden daha net ifade ettiğin bir dönemdesin. Kararlı ve duruşu olan tavrın yakın çevrendeki insanların dikkatini çekebilir.",
+          "kariyer": "Bireysel kararlarını hayata geçirmek için zihinsel güç kazanıyorsun. Sorumlulukların getirdiği baskıyı planlı çalışarak aşabilir ve kendi projelerini öne çıkarabilirsin.",
+          "saglik": "Zihinsel yüklerin arttığı anlarda esnetme hareketleri ve sakin yürüyüşler yapmak iyi gelecektir. Kendi ritmine uygun bir dinlenme programı uygulayabilirsin."
+        },
+        "aquarius": {
+          "ad": "Kova",
+          "ozet": "İç dünyana dönerek zihnini dinlendireceğin ve gereksiz yüklerden arınacağın bir dönem.",
+          "genel": "Zihninin geride kalan konularla meşgul olabileceği, kendi kabuğuna çekilme ihtiyacı duyacağın bir haftadasın. Hafta ortasında yöneticin Satürn'ün Güneş ve Merkür ile kurduğu sert temalar, iletişimde veya yakın çevrenle olan diyaloglarında tıkanıklıklara sebep olabilir. Zihnini zorlamak yerine akışa bırakmak ve kabullenici olmak sana iyi gelecektir. Cuma günkü kavuşum etkisiyle sezgilerin güçlenirken kendi içsel doğrularına odaklanarak huzuru bulabilirsin. Dinlenmeye zaman ayırmak yenilenmeni sağlar.",
+          "askIliskide": "Partnerinle baş başa kalıp gözlerden uzak zaman geçirmek ilişkinize şifa olabilir. İletişim gerilimlerinde ısrarcı olmak yerine birbirinize alan tanımak daha sağlıklıdır.",
+          "askYalniz": "Kalabalık ortamlardan ziyade kendi iç dünyanda kalmak isteyebilirsin. Eski ilişkileri veya duygusal bağları zihninde tamamlamak yeni başlangıçlar için zemin hazırlar.",
+          "kariyer": "Arka planda yürütülen işler ve stratejik planlamalar için uygun bir hafta. Açık alanda mücadele etmek yerine eksikleri tamamlayıp hazırlık yapmak daha verimli olur.",
+          "saglik": "Kaliteli uyku ve dinlenme saatlerine özen göstermen gereken bir dönem. Günlük koşturmacayı azaltıp zihnini yormayan aktivitelere zaman ayırabilirsin."
+        },
+        "pisces": {
+          "ad": "Balık",
+          "ozet": "Sosyal çevrenle bağlarını güçlendirirken günlük ritminde dengeli hareket edeceğin bir hafta.",
+          "genel": "Geleceğe dair umutların ve sosyal çevrenin ön planda olduğu bir döneme giriyorsun. Yöneticin Jüpiter'in günlük rutinler alanındaki geri hareketi sürerken iş ve yaşam dengeni yeniden gözden geçiriyorsun. Pazar günü Venüs ile Jüpiter arasındaki gerilimli açı, sosyal ilişkiler veya harcamalar hususunda sınırları aşma meyli verebilir. Hafta sonu abartılı beklentileri bir kenara bırakıp dostlarınla dengeli ilişkiler kurmak içini rahatlatacaktır. Kendi değerlerine odaklanarak ilerleyebilirsin.",
+          "askIliskide": "Arkadaşlık duygusunun ön plana çıktığı bir bağ kurmak partnerinle arandaki samimiyeti artırır. Hafta sonu abartılı beklentilere girmemek ilişkinin huzurunu korur.",
+          "askYalniz": "Sosyal gruplar veya arkadaş çevren vasıtasıyla yeni insanlarla tanışabilirsin. Ortak hedefleri ve değerleri paylaştığın biriyle yakınlık kurman olasıdır.",
+          "kariyer": "Ekip çalışmaları ve geleceğe dönük projeler hız kazanabilir. Günlük iş temposunda detayları gözden kaçırmamak ve gerçekçi hedefler belirlemek başarı getirir.",
+          "saglik": "Zihinsel dinlenmeye ihtiyacın olan bu dönemde açık havada zaman geçirebilirsin. Günlük rutinlerini aşırı yüklemeden dengeli bir şekilde sürdürmek enerjini korur."
+        }
+      }
+    },
     {
       "baslangic": "2026-12-21",
       "bitis": "2026-12-27",
@@ -212,195 +437,6 @@
           "askYalniz": "Sosyal çevrenizden veya katıldığın etkinliklerden biriyle aranda sürpriz bir çekim doğabilir. Romantik hislerin ön plana çıktığı bu haftada heyecan verici gelişmeler yaşanabilir. Hafta sonu beklentilerinde gerçekçi kalmak yarar sağlar.",
           "kariyer": "Grup projeleri ve ekip çalışmaları bu hafta meyvelerini vermeye başlıyor. Çarşamba günü vizyoner fikirlerini ekibinle paylaşarak takdir toplayabilirsin. Hafta sonuna doğru iletişimde yanlış anlamalara meydan vermemek için ifadelerini açık tutmalısın.",
           "saglik": "Ruhunu besleyecek sanat ve doğa aktivitelerine zaman ayırmak sana çok iyi gelecektir. Bedeninin ritmini zorlamadan günlük hareketliliğini korumak enerjini yüksek tutar."
-        }
-      }
-    },
-    {
-      "baslangic": "2026-12-14",
-      "bitis": "2026-12-20",
-      "uretildi": "2026-12-13T23:47:51Z",
-      "model": "gemini-3.6-flash",
-      "gokyuzu": {
-        "konumlar": {
-          "Güneş": {
-            "burc": "Yay",
-            "retro": false
-          },
-          "Merkür": {
-            "burc": "Yay",
-            "retro": false
-          },
-          "Venüs": {
-            "burc": "Akrep",
-            "retro": false
-          },
-          "Mars": {
-            "burc": "Başak",
-            "retro": false
-          },
-          "Jüpiter": {
-            "burc": "Aslan",
-            "retro": true
-          },
-          "Satürn": {
-            "burc": "Koç",
-            "retro": false
-          },
-          "Uranüs": {
-            "burc": "İkizler",
-            "retro": true
-          },
-          "Neptün": {
-            "burc": "Koç",
-            "retro": false
-          },
-          "Plüton": {
-            "burc": "Kova",
-            "retro": false
-          }
-        },
-        "olaylar": [
-          {
-            "tarih": "2026-12-15",
-            "saat": "07:36",
-            "tur": "gecis",
-            "metin": "Ay Balık burcuna geçiyor"
-          },
-          {
-            "tarih": "2026-12-17",
-            "saat": "08:43",
-            "tur": "evre",
-            "metin": "İlk Dördün, Balık 25°",
-            "evre": "İlk Dördün"
-          },
-          {
-            "tarih": "2026-12-17",
-            "saat": "17:34",
-            "tur": "gecis",
-            "metin": "Ay Koç burcuna geçiyor"
-          },
-          {
-            "tarih": "2026-12-19",
-            "saat": "00:21",
-            "tur": "aci",
-            "metin": "Güneş–Jüpiter üçgen"
-          },
-          {
-            "tarih": "2026-12-19",
-            "saat": "23:30",
-            "tur": "gecis",
-            "metin": "Ay Boğa burcuna geçiyor"
-          }
-        ]
-      },
-      "burclar": {
-        "aries": {
-          "ad": "Koç",
-          "ozet": "Uzak hedeflerine odaklanırken günlük temponu dengelemek öne çıkıyor.",
-          "genel": "Haftanın ilk günlerinde zihnini uzak planlar, keşifler ve yeni düşünceler meşgul edebilir. Salı günü Balık burcundaki duygusal geçişle birlikte biraz kendi kabuğuna çekilip dinlenmek ve sezgilerine kulak vermek isteyebilirsin. Perşembe günü burcunda gerçekleşen İlk Dördün sana ertelediğin hedeflere doğru güçlü bir adım atma kararlılığı kazandırıyor. Cumartesi günü gerçekleşen Güneş ile retro Jüpiter arasındaki olumlu üçgen açı, yaratıcı projelerinde veya kişisel alanında beklediğin bir desteği hissettirebilir. Dönemin sonuna doğru günlük sorumlulukların ile büyük beklentilerin arasında sağlıklı bir denge yakalaman kolaylaşıyor. Bu süreçte sabırlı hareket etmek sana güç katacaktır.",
-          "askIliskide": "Partnerinle ortak geleceğiniz ve hayalleriniz üzerine konuşmak için sakin bir dönemdesin. Perşembe sonrasında duygularını daha açık ifade etmek aranızdaki samimiyeti pekiştirebilir. Birlikte vakit geçirmek ilişkinize dengeli bir huzur getirecektir.",
-          "askYalniz": "Farklı çevrelerden veya uzaklardan insanlarla iletişim kurma ihtimalin yükseliyor. Kendine özgü duruşunla dikkat çekebilir, samimi sohbetler başlatabilirsin. Acele etmeden karşındaki kişiyi tanımaya zaman ayırmak iyi bir fikir olabilir.",
-          "kariyer": "Günlük iş yükün ve detay gerektiren görevlerin hafta başında artış gösterebilir. Çalışma ortamında planlı ilerlemek ve sorumlulukları zamana yaymak verimini yükseltecektir. Hafta sonuna doğru fikirlerini üstlerinle paylaşmak için zemin bulabilirsin.",
-          "saglik": "Hafta ortasında uyku ritmine dikkat etmek ve dinlenmeye zaman ayırmak iyi gelebilir. Temponu dengede tutmak zihinsel rahatlığını korumana yardımcı olur."
-        },
-        "taurus": {
-          "ad": "Boğa",
-          "ozet": "Ortak paylaşımlar ve ilişkilerdeki derin bağlar bu hafta ön plana çıkıyor.",
-          "genel": "Haftaya başlarken ilişkilerinde güven, samimiyet ve ortak değerler arayışın ön plana çıkabilir. Salı günü arkadaş çevrenden gelebilecek haberler veya sosyal diyaloglar dikkatini başka tarafa çekebilir. Perşembe günü gerçekleşen İlk Dördün ile birlikte içsel bir değerlendirme yapıp bazı ertelemeleri sonlandırmak isteyebilirsin. Cumartesi günü gerçekleşen Güneş-Jüpiter üçgeni ev ve aile yaşamında huzurlu bir akış hissetmene yardım eder. Akşam saatlerinde Ay'ın senin burcuna geçişiyle kendine odaklanma arzun artıyor. Hafta genelinde sakin kalmak kararlarını netleştirecektir.",
-          "askIliskide": "Partnerinle aranızdaki bağın derinleştiği ve karşılıklı anlayışın önem kazandığı bir haftadasın. Şeffaf diyaloglar kurarak aranızdaki güveni artırabilirsiniz. Baş başa geçirilecek sakin saatler ilişkinize çok iyi gelecektir.",
-          "askYalniz": "Karşılıklı güven hissedebileceğin biriyle karşılaşma veya tanışma olasılığın bulunuyor. İlk izlenimlerde aceleci kararlar vermek yerine zamana yayarak ilerlemek seni koruyacaktır. Doğal akışında gelişen diyaloglara şans tanıyabilirsin.",
-          "kariyer": "Maddi planlamalarda ve ortaklaşa yürütülen projelerde dikkatli adımlar atabilirsin. Ayrıntıları iyi incelemek ve finansal dengeleri korumak önem kazanıyor. Hafta sonuna doğru kişisel becerilerini işte sergilemek kolaylaşabilir.",
-          "saglik": "Hafta sonuna doğru kendi ritmine dönmek ve zihnini boşaltmak enerjini tazeleyecektir. Günün yorgunluğunu dinlendirici aktivitelerle atmayı ertelememelisin."
-        },
-        "gemini": {
-          "ad": "İkizler",
-          "ozet": "Birebir diyaloglar ve ortaklaşa işler bu hafta öncelikli gündemini oluşturabilir.",
-          "genel": "İkili ilişkiler ve ortak yürütülen işler haftanın ilk günlerinde zihnini fazlasıyla meşgul edebilir. Karşındaki insanların beklentilerini anlamak ve ortak bir zeminde buluşmak bu dönemde kolaylaşıyor. Salı gününden itibaren sezgisel tarafın güçlenirken, Perşembe günü Balık burcunda şekillenen İlk Dördün safhası hedeflerin ve sorumlulukların konusunda bazı kararlar almanı destekleyebilir. Cumartesi günü Güneş ile retro Jüpiter arasında kurulan uyumlu üçgen açı ise ufkunu genişleten diyaloglara zemin hazırlıyor. Çevrenden alacağın fikirsel destekler sayesinde zihnindeki belirsizlikleri dağıtabilirsin. İletişimi açık tutmak ve paylaşımda bulunmak haftanın genelinde sana güç katacaktır.",
-          "askIliskide": "Partnerinle açık iletişim kurmak aranızdaki empatiyi artırabilir. Zihninden geçenleri sakince paylaşmak yanlış anlaşılmaların önüne geçer. İki tarafın da birbirini dinlemesi ilişkiyi daha sağlam bir noktaya taşıyabilir.",
-          "askYalniz": "Yeni insanlarla temas kurarken kendiliğinden gelişen bir samimiyet yakalayabilirsin. Sohbetlerin derinleşmesi zihinsel olarak seni tatmin edebilir. Karşındaki insanın yaklaşımını gözlemlemek için uygun bir süreçtesin.",
-          "kariyer": "Ortak yürütülen görevlerde ve iş birliklerinde yapıcı adımlar öne çıkabilir. Sözleşmeler, görüşmeler ve mesleki diyaloglar Perşembe gününden itibaren ivme kazanabilir. Düşüncelerini net bir biçimde aktarmak ve yapıcı tavrını korumak ortak projelerde istediğin zemini hazırlamana yardımcı olur.",
-          "saglik": "Zihinsel yoğunluğun arttığı anlarda kısa molalar vermek ve sessiz kalmak dengeni korumanı sağlar. Günlük temponu aşırı hızlandırmadan yürütmek zihnine iyi gelecektir."
-        },
-        "cancer": {
-          "ad": "Yengeç",
-          "ozet": "Günlük temponu düzenlemek ve sorumluluklarını sıraya koymak zihnini rahatlatabilir.",
-          "genel": "Hafta başı günlük iş yükün ve organize edilmesi gereken sorumlulukların bir miktar artış gösterebilir. Salı günü sezgilerinin yükseldiğini ve bakış açının genişlediğini hissederek olaylara çok daha esnek bir pencereden yaklaşabilirsin. Perşembe günü belirginleşen İlk Dördün safhası, geleceğe yönelik niyetlerinde ve planlarında önemli kararlar almanı destekleyebilir. Cumartesi günü Güneş ile retro Jüpiter arasındaki olumlu üçgen açı ise günlük çalışma alanında ve kişisel kaynak yönetiminde rahatlatıcı bir akış yakalamana yardım eder. Haftayı eksikleri toparlayan düzenlemelerle tamamlamak iç huzurunu güçlendirecektir. Kendine özel zamanlar ayırarak günlük temponu dengede tutmayı öncelik haline getirebilirsin.",
-          "askIliskide": "Birlikte günlük sorumlulukları üstlenmek aranızdaki dayanışmayı ve uyumu güçlendirebilir. Küçük jestler ve karşılıklı anlayış ilişkinin havasını yumuşatacaktır. Birlikte evde zaman geçirmek huzur getirebilir.",
-          "askYalniz": "Günlük hayatın olağan akışı veya çalışma ortamı içinde doğal şekilde gelişen tanışmalar yaşanabilir. Karşındaki kişinin sorumluluk sahibi tavırları ilgini çekebilir. Zamana yayarak duygularını gözlemlemeyi tercih edebilirsin.",
-          "kariyer": "Çalışma ortamında düzen kurmak ve biriken işleri sıraya koymak seni rahatlatacaktır. Detaylı görevleri haftanın ilk yarısında tamamlamak ilerleyen günlerde hareket alanı kazanmanı sağlayabilir. Planlı hareket etmek verimini artırır.",
-          "saglik": "Günlük koşturmaca içinde dinlenme aralıkları yaratmak bedensel dengeni korumanı sağlar. Zihnini yoran yoğun düşüncelerden uzaklaşmak adına akşam saatlerini sakin geçirebilirsin."
-        },
-        "leo": {
-          "ad": "Aslan",
-          "ozet": "Yaratıcı projelerine vakit ayırmak ve eğlenceli anların tadını çıkarmak haftanı renklendirebilir.",
-          "genel": "Özgüveninin yükseldiği, hevesle öne çıkmak istediğin bir haftaya giriş yapıyorsun. Haftanın ilk günlerinde yaratıcı uğraşlara ve sana keyif veren konulara yönelmek içindeki yaşam sevincini belirgin şekilde besleyebilir. Perşembe günü Ay'ın büyüyen evresindeki İlk Dördün ile birlikte ortak paylaşımların ve duygusal yatırımların konusunda dengeli adımlar atma ihtiyacı hissedebilirsin. Cumartesi günü burcundaki retro Jüpiter ile Güneş arasındaki uyumlu açı, geçmişte başlattığın kişisel projeleri yeniden parlatmana zemin hazırlıyor. Kendini samimiyetle ifade ettiğinde çevrenle olan iletişimin gözle görülür biçimde güçlenebilir. İçsel ritmini koruyarak enerjini üretken alanlara aktarmak haftayı doyumla tamamlamana katkı sağlar.",
-          "askIliskide": "Partnerinle ortak hobilerinize zaman ayırmak ve birlikte neşeli anlar yaratmak aranızdaki bağı güçlendirebilir. İletişiminizde içtenliği koruduğunda paylaştığınız sevginin derinleştiğini fark edebilirsin. Birbirinize vereceğiniz küçük alanlar ilişkiye tazelik katar.",
-          "askYalniz": "Görünürlüğünün arttığı bu dönemde katıldığın sosyal ortamlarda doğal tavırlarınla dikkat çekebilirsin. Seninle aynı keyifleri paylaşan biriyle samimi bir sohbet başlatmak iyi gelebilir. Akışta kalmak heyecanlı gelişmelere zemin hazırlar.",
-          "kariyer": "Yaratıcılık gerektiren işlerde özgün fikirlerini ortaya koymak için uygun bir dönemdesin. Hafta sonuna doğru ortaklı yürütülen projelerde ve sunumlarda kendini çok daha rahat ifade edebilirsin. Üstlendiğin görevleri planlı bir şekilde ele almak işlerini hafifletir.",
-          "saglik": "Yoğun temponun getirdiği hareketliliği dengede tutabilmek adına düzenli uyku saatlerine özen göstermen faydalı olur. Gün içinde vereceğin kısa mola anları zihinsel dinginliğini korumana imkan tanır."
-        },
-        "virgo": {
-          "ad": "Başak",
-          "ozet": "Yaşam alanında ve iç dünyanda düzen sağlamak zihnini hafifleterek sana huzur getirebilir.",
-          "genel": "Evin, ailen ve geçmişten gelen köklerin haftanın ana temasını oluşturuyor. Hafta başında yaşam alanında düzenlemeler yapmak veya ailevi sohbetlere vakit ayırmak sana kendinizi güvende hissettirebilir. Salı günü Ay'ın burç değiştirmesiyle birlikte ikili ilişkilerde empatiye ve karşılıklı anlayışa daha çok ihtiyaç duyabilirsin. Perşembe günü meydana gelen İlk Dördün evresi, ortaklaşa yürütülen işlerde veya ilişkilerde bir konuyu karara bağlamanı kolaylaştırabilir. Cumartesi günü Güneş ile retro Jüpiter arasındaki olumlu açı, geçmiş deneyimlerinden güç alarak içsel bir huzura ulaşmanı destekler. Zihnindeki karmaşayı adım adım ele alarak dönemi sakince yönetebilirsin.",
-          "askIliskide": "Partnerinle ev ortamında baş başa vakit geçirmek ve samimi sohbetler etmek bağınızı sağlamlaştırabilir. Birbirinizin duygusal beklentilerine kulak vermek aranızdaki güven hissini artırır. Şefkatli bir yaklaşım aranızdaki uyumu besler.",
-          "askYalniz": "Geçmişten tanıdığın veya sana tanıdık bir güven duygusu veren insanlarla yolların kesişebilir. Yeni bir adımı aceleye getirmeden, karşınızdaki kişinin yaklaşımını zamana yayarak gözlemlemek zihnini daha rahat kılacaktır.",
-          "kariyer": "İş yaşamında detaylara verdiğin önem ve sergilediğin özen çevrenin takdirini kazanabilir. Çalışma ortamını, dosyalarını veya yapılacaklar listeni düzenlemek günlük verimini belirgin şekilde yükseltir. Hafta ortasında üstlendiğin sorumlulukları planlı adımlarla tamamlayarak rahatlayabilirsin.",
-          "saglik": "Zihinsel yükünü hafifletmek adına akşam saatlerinde sakin aktivitelerle dinlenmeye zaman ayırabilirsin. Temponu aşırı zorlamadan dengeli hareket etmek bedensel ritmini korur."
-        },
-        "libra": {
-          "ad": "Terazi",
-          "ozet": "İletişim trafiğinin hızlandığı bu dönemde düşüncelerini dengeli biçimde ifade edebilirsin.",
-          "genel": "Zihninin oldukça aktif olduğu, fikir alışverişlerinin ve kısa seyahat planlarının öne çıktığı bir haftadasın. Hafta başında yakın çevrenle sürdürdüğün temaslar hareket kazanabilir. Salı günüyle birlikte günlük rutinlerini düzenlemek ve işlerini planlamak için sezgilerinden yararlanmak isteyebilirsin. Perşembe günü beliren İlk Dördün karesi, çalışma ortamındaki sorumluluklarını netleştirmeni ve bir karara varmanı kolaylaştırabilir. Cumartesi günü gerçekleşen Güneş ile retro Jüpiter arasındaki üçgen açı, sosyal çevrenden ve uzun vadeli hedeflerinden güç almanı sağlar. Yakın bağlarını koruyarak yapıcı diyaloglar geliştirmek haftanın akışını güzelleştirecektir.",
-          "askIliskide": "Partnerinle aranızda süregelen diyalogların derinleştiği ve netleştiği bir haftadasın. Olası pürüzleri zarafetle ele almak çözümü kolaylaştırır. Birlikte geçireceğiniz keyifli vakitler ilişkinize denge ve neşe taşıyacaktır.",
-          "askYalniz": "İletişim kanalları veya arkadaş çevren vasıtasıyla yeni birisiyle tanışma olasılığın yüksek görünüyor. Akıcı sohbetleriyle zihnine hitap eden birisiyle yakınlaşabilir, içten paylaşımlarla keyifli ve taze bir akış yakalayabilirsin.",
-          "kariyer": "Görüşmelerin, yazışmaların ve proje sunumlarının öne çıktığı bir süreçten geçiyorsun. Fikirlerini net bir dille aktarmak iş arkadaşlarının desteğini almanı sağlayabilir. Bütçe ve kaynak kullanımında dengeli davranarak iş akışını güvenle sürdürebilirsin.",
-          "saglik": "Temponun ve iletişim trafiğinin yoğunlaştığı günlerde kısa zihinsel aralar vermek dengeni korur. Akşam saatlerini daha sakin geçirmek zihnini dinlendirip yenilenmene katkı sağlar."
-        },
-        "scorpio": {
-          "ad": "Akrep",
-          "ozet": "Öz değerine odaklanmak ve kişisel kaynaklarını yapılandırmak sana güven kazandırabilir.",
-          "genel": "Maddi konular, harcamalar ve kişisel değerlerin bu hafta öncelikli gündemini oluşturabilir. Hafta başında bütçeni gözden geçirmek ve kaynaklarını doğru yönlendirmek isteyebilirsin. Salı gününden sonra yaratıcı uğraşlarında ve duygusal yaşamında daha sezgisel bir yaklaşım benimsemen mümkün. Perşembe günü gerçekleşen İlk Dördün etkileriyle birlikte bir hobin, projen ya da duygusal bir konuda net adımlar atma fırsatı bulabilirsin. Cumartesi günü Güneş ile retro Jüpiter arasındaki uyumlu açı, geleceğe dönük hedeflerinde kendinden emin hissetmeni destekliyor. İç sesine güvenerek adımlarını sakince atmak haftayı huzurla tamamlamana yardımcı olacaktır.",
-          "askIliskide": "Birlikteliğinde samimiyet, güven ve duygusal netlik arayışı ön plana çıkabilir. Partnerine hislerini açıkça dile getirmek aranızdaki bağı güçlendirebilir. Ortak gelecek hedefleri üzerine konuşmak aranızdaki bağları daha da sağlamlaştırır.",
-          "askYalniz": "Gizemli ve duru duruşunla çevrendekilerin dikkatini rahatça çekebileceğin bir süreçtesin. Yeni tanışmalarda yüzeysel diyaloglar yerine daha anlamlı ve derin paylaşımlar aramak sana kendini çok daha iyi hissettirebilir.",
-          "kariyer": "Kişisel yeteneklerini kazanca dönüştürme ve iş projelerini somutlaştırma isteğin yüksek olabilir. Kararlılıkla yürüttüğün işlerde emeklerinin karşılığını almaya başlamak zihnini rahatlatır. Görüşmelerden ve ortaklı işlerden yapıcı sonuçlar almak adına adımlar atabilirsin.",
-          "saglik": "Yoğun geçen günlerin ardından zihinsel olarak dinlenmeye zaman ayırmak iyi gelir. Kendine özel vakitler yaratmak ve sakin kalmak enerjini tazelemeni kolaylaştırır."
-        },
-        "sagittarius": {
-          "ad": "Yay",
-          "ozet": "Niyetlerini ve kişisel hedeflerini açıkça ortaya koyabileceğin canlı bir dönemdesin.",
-          "genel": "Güneş ve Merkür'ün burcundaki seyri sayesinde haftaya yüksek bir farkındalık ve kişisel motivasyonla adım atıyorsun. Doğum günü döneminde hedeflerini gözden geçirmek sana taze bir bakış açısı sunabilir. Salı günü Ay'ın Balık geçişiyle birlikte yuva ve aileye dair konulara empatiyle yaklaşman gerekebilir. Perşembe günü meydana gelen İlk Dördün evresi, ev yaşamın veya içsel güvenliğinle ilgili konularda netleşmeler getirebilir. Cumartesi günü burcundaki Güneş ile yönetici gezegenin retro Jüpiter arasındaki üçgen açı, inançlarını ve yaşam hedeflerini güçlendiriyor. İyimserliğini koruyarak atacağın adımlar çevrene de güven verici bir etki yayacaktır.",
-          "askIliskide": "Duygularını ve beklentilerini içtenlikle paylaşmak ilişkinize taze bir hava kazandırabilir. Birlikte heyecan verici yeni planlar yapmak ve merak ettiğiniz konular üzerine sohbet etmek aranızdaki neşeli bağı oldukça canlı tutacaktır.",
-          "askYalniz": "Özgün ve kendinden emin tavırlarınla çevrenin ilgisini kolayca toplayabileceğin bir dönemdesin. Sosyal ortamlarda rahat iletişimin sayesinde yeni insanlarla hızlıca yakınlaşabilir, sürpriz ve keyifli diyaloglara adım atabilirsin.",
-          "kariyer": "İnisiyatif alabileceğin ve yeteneklerini sergileyebileceğin durumlar ön plana çıkabilir. Yeni projeler başlatmak veya hedeflerini sunmak için haftanın ikinci yarısındaki yapıcı akıştan faydalanabilirsin. Kararlı duruşun işlerini başarıyla tamamlamana yardım eder.",
-          "saglik": "İçsel motivasyonun yüksek olsa da bedenini aşırı yormadan dengeli bir ritim yakalaman önem taşır. Zihnini boşaltmak ve tazelenmek adına açık havada vakit geçirebilirsin."
-        },
-        "capricorn": {
-          "ad": "Oğlak",
-          "ozet": "İç dünyana çekilip sakince plan yapmak geleceğe güvenle bakmanı sağlayabilir.",
-          "genel": "Haftaya biraz kendi kabuğuna çekilerek, dinlenerek ve zihnini toparlayarak başlayabilirsin. Gözlerden uzak kalıp zihinsel enerjini korumak sana iyi gelebilir. Salı gününden itibaren yakın çevrenden gelebilecek duyarlı haberler gündeminde yer bulabilir. Perşembe günü Balık burcunda gerçekleşen İlk Dördün ile birlikte iletişimde ve yakın çevre ilişkilerinde belirsiz olan durumlar netlik kazanabilir. Cumartesi günü Güneş ile retro Jüpiter arasındaki olumlu üçgen açı, içsel dengeni bulmana ve geleceğe dönük planlarını olgunlaştırmana imkan tanır. Stratejilerini sakince belirleyip kararlılıkla ilerlemek haftanın en büyük kazancı olacaktır.",
-          "askIliskide": "Partnerinle kalabalıktan uzak, sakin ortamlarda baş başa vakit geçirmek bağınızı besleyebilir. Birbirinize sunacağınız duygusal destek, birlikteliğinizin temelini daha sağlam bir noktaya taşıyacak, aranızdaki güveni artıracaktır.",
-          "askYalniz": "Kendi alanında kalıp geçmiş tecrübeleri sakince değerlendirmek isteyeceğin bir dönemdesin. Yeni tanışma süreçlerinde hiç acele etmeden, hislerinden tam olarak emin biçimde ilerlemek sana huzur verecektir.",
-          "kariyer": "İş yaşamında strateji üretmek ve eksik kalan detayları tamamlamak için uygun koşullar bulunuyor. Arka planda yürüttüğün detaylı projelere odaklanmak verimini belirgin biçimde yükseltecektir. Planlı hareket ederek birikmiş iş yükünü rahatça hafifletebilirsin.",
-          "saglik": "Düşünce yoğunluğunu azaltmak adına kaliteli uykuya ve dinlenmeye öncelik vermelisin. Günlük temponu düşürerek iç sesini dinlemek bedensel dengeni korumana yardımcı olur."
-        },
-        "aquarius": {
-          "ad": "Kova",
-          "ozet": "Sosyal çevrenle bağlarını güçlendireceğin ve gelecek planlarına odaklanacağın bir hafta.",
-          "genel": "Arkadaşlar, dahil olduğun topluluklar ve geleceğe dair hedeflerin bu haftanın ana odağını oluşturuyor. Hafta başında grup faaliyetlerinde bulunmak veya sosyal sorumluluklara zaman ayırmak zihnini tazeleyebilir. Salı günü gerçekleşen Ay geçişiyle birlikte maddi ve manevi kaynaklarınla ilgili konular duygusal bir farkındalıkla gündeme gelebilir. Perşembe günü yaşanan İlk Dördün evresi, bütçeni düzenleme ve harcama alışkanlıklarını netleştirme konusunda kararlı davranmanı sağlayabilir. Cumartesi günü Güneş ile retro Jüpiter arasındaki yapıcı üçgen açı, ortak yürütülen işlerde destek görmene zemin hazırlar. İletişimde açık tutum sergilemek verimini artıracaktır.",
-          "askIliskide": "Ortak hayaller kurmak ve sosyal etkinliklere birlikte katılmak ilişkinize neşe taşıyabilir. Fikirlerinizi özgürce paylaşmak ve birlikte geleceği konuşmak aranızdaki duygusal uyumu gözle görülür şekilde besler ve güçlendirir.",
-          "askYalniz": "Arkadaş ortamlarında veya ortak ilgi alanlarına sahip olduğun gruplarda yeni biriyle yolların kesişebilir. Zihinsel açıdan kolayca iletişim kurabildiğin biriyle sohbet etmek sana duygusal anlamda da keyif verecektir.",
-          "kariyer": "Ekip çalışmalarında ve ortak yürütülen projelerde yapıcı adımlar atabilirsin. Güçlü iletişim becerilerin sayesinde karmaşık durumları çözebilir, düşüncelerini netlikle aktarabilirsin. Birlikte hareket etmek iş hayatında hedeflediğin verimi rahatça yakalamanı kolaylaştırır.",
-          "saglik": "Sosyal temponun yarattığı zihinsel yorgunluğu akşam saatlerinde sakince dinlenerek dengeleyebilirsin. Düzenli kısa molalar vermek gün içindeki odağını yüksek tutmanı sağlar."
-        },
-        "pisces": {
-          "ad": "Balık",
-          "ozet": "Kariyer hedeflerin netleşirken sezgilerin sana yol göstererek işlerini kolaylaştırabilir.",
-          "genel": "Mesleki hedeflerin, sorumlulukların ve toplum önündeki duruşun haftaya damgasını vuruyor. Hafta başında işte üstlendiğin rolleri gözden geçirmek isteyebilirsin. Salı günü burcuna geçen Ay ile birlikte duygusal farkındalığın ve duyarlılığın artış gösterebilir. Perşembe günü burcunda beliren İlk Dördün ile kişisel kararlarında ve duruşunda net bir tutum benimsemen kolaylaşacaktır. Cumartesi günü yönetici gezegenin retro Jüpiter ile Güneş arasındaki üçgen açı, günlük çalışma rutininde ve iş yükünde ferahlık hissetmeni destekliyor. Kendi sezgilerine güvenerek planlı hareket etmek haftayı verimle tamamlamanı sağlar.",
-          "askIliskide": "Partnerinin hislerine karşı duyarlı yaklaşarak aranızdaki empatiyi yükseltebilirsin. Birlikte sakin zamanlar geçirmek ve birbirinizi samimiyetle dinlemek bağınızı belirgin biçimde derinleştirecektir. Karşılıklı anlayış aranızdaki sevgiyi besler.",
-          "askYalniz": "Çevrende oldukça derin ve dikkat çekici bir duruş sergileyebileceğin bir haftadasın. Olgun, sorumluluk sahibi ve değerlerine saygı duyabileceğin insanlarla iletişim kurma olasılığın belirgin biçimde öne çıkıyor.",
-          "kariyer": "Sorumluluk aldığın alanlarda görünürlük kazanabilir, yeteneklerinle dikkat çekebilirsin. İş akışın haftanın ikinci yarısından itibaren belirgin şekilde kolaylaşarak projelerini netleştirmene imkan tanır. Hedeflerine emin adımlarla yürümek olumlu ve kalıcı sonuçlar verecektir.",
-          "saglik": "Sezgisel yoğunluğun hissedildiği günlerde zihinsel olarak rahatlamaya özen göstermelisin. Günün sonunda sakince kalıp dinlenmek enerjini yeniden toplamanı ve tazelenmeni sağlar."
         }
       }
     }
