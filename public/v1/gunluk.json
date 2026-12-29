@@ -1,7 +1,259 @@
 {
   "surum": 1,
-  "guncellendi": "2026-12-28T18:56:32Z",
+  "guncellendi": "2026-12-29T16:36:40Z",
   "gunler": [
+    {
+      "tarih": "2026-12-30",
+      "uretildi": "2026-12-29T16:36:40Z",
+      "model": "gemini-3.6-flash",
+      "gokyuzu": {
+        "gunes": {
+          "burc": "Oğlak",
+          "gecis": null
+        },
+        "ay": {
+          "burc": "Başak",
+          "gecis": {
+            "burc": "Terazi",
+            "saat": "05:27"
+          },
+          "evre": "Son Dördün",
+          "aydinlik": 54
+        },
+        "olay": {
+          "ad": "Son Dördün",
+          "saat": "21:59"
+        },
+        "gezegenler": {
+          "Merkür": {
+            "burc": "Oğlak",
+            "gecis": null,
+            "retro": false
+          },
+          "Venüs": {
+            "burc": "Akrep",
+            "gecis": null,
+            "retro": false
+          },
+          "Mars": {
+            "burc": "Başak",
+            "gecis": null,
+            "retro": false
+          },
+          "Jüpiter": {
+            "burc": "Aslan",
+            "gecis": null,
+            "retro": true
+          },
+          "Satürn": {
+            "burc": "Koç",
+            "gecis": null,
+            "retro": false
+          },
+          "Uranüs": {
+            "burc": "İkizler",
+            "gecis": null,
+            "retro": true
+          },
+          "Neptün": {
+            "burc": "Koç",
+            "gecis": null,
+            "retro": false
+          },
+          "Plüton": {
+            "burc": "Kova",
+            "gecis": null,
+            "retro": false
+          }
+        },
+        "ayAcilari": [
+          {
+            "gezegen": "Neptün",
+            "aci": "karşıt",
+            "saat": "08:31"
+          },
+          {
+            "gezegen": "Uranüs",
+            "aci": "üçgen",
+            "saat": "09:42"
+          },
+          {
+            "gezegen": "Plüton",
+            "aci": "üçgen",
+            "saat": "13:15"
+          },
+          {
+            "gezegen": "Merkür",
+            "aci": "kare",
+            "saat": "19:39"
+          },
+          {
+            "gezegen": "Satürn",
+            "aci": "karşıt",
+            "saat": "20:31"
+          },
+          {
+            "gezegen": "Güneş",
+            "aci": "kare",
+            "saat": "22:00"
+          }
+        ],
+        "gezegenAcilari": [
+          {
+            "gezegenler": [
+              "Güneş",
+              "Satürn"
+            ],
+            "aci": "kare",
+            "fark": 0.4,
+            "yaklasiyor": false,
+            "saat": "02:28"
+          },
+          {
+            "gezegenler": [
+              "Merkür",
+              "Satürn"
+            ],
+            "aci": "kare",
+            "fark": 1.0,
+            "yaklasiyor": true,
+            "saat": null
+          },
+          {
+            "gezegenler": [
+              "Güneş",
+              "Mars"
+            ],
+            "aci": "üçgen",
+            "fark": 1.0,
+            "yaklasiyor": true,
+            "saat": null
+          },
+          {
+            "gezegenler": [
+              "Güneş",
+              "Merkür"
+            ],
+            "aci": "kavuşum",
+            "fark": 1.4,
+            "yaklasiyor": true,
+            "saat": null
+          }
+        ],
+        "retroDonusleri": [],
+        "tutulmalar": []
+      },
+      "burclar": {
+        "aries": {
+          "ad": "Koç",
+          "ozet": "Karşılaşmaların ve karşılıklı adımların öne çıktığı dengeli bir ritim bulma günü.",
+          "genel": "Günün ilk saatlerinden itibaren odağın ikili ilişkilere ve ortaklaşa yürütülen işlere kayabilir. Yönetici gezegenin Mars’ın Güneş ile kurduğu uyumlu bağ, hedeflerine doğru kararlılıkla ilerlerken motivasyonunu yüksek tutmana destek veriyor. Akşama doğru fikir ayrılıkları yaşansa da dinlemeyi seçmek ilişkileri korur. Geceye yakın net kararlar almak için kendi beklentilerini sakince tartabilirsin.",
+          "askIliskide": "Sevgilinle ortak bir karara varmak için sakin konuşmalar yapabilirsiniz. Gün içinde iyi bir dinleyici kalmak, ilişkinizdeki ufak pürüzleri büyümeden çözebilir.",
+          "askYalniz": "Yeni biriyle tanışma fikri zihnini kurcalayabilir. Karşındaki insanı acele etmeden, kendi sınırlarını koruyarak tanımaya çalışmak daha sağlıklı adımlar atmanı sağlar.",
+          "kariyer": "İş ortaklıklarında veya ekip çalışmalarında yapıcı bir tutum sergilemek sana fayda sağlar. Gün boyunca enerjini net hedeflere yönlendirerek projelerinde gözle görülür bir ilerleme kaydedebilirsin.",
+          "saglik": "Günün hareketli temposunda kendine küçük dinlenme alanları yaratmak zihnini sakin tutmana yardım edebilir. Akşam saatlerinde temponu yavaşlatmak iç huzurunu korur."
+        },
+        "taurus": {
+          "ad": "Boğa",
+          "ozet": "Günlük akışı sadeleştirmek ve küçük işleri sıraya koymak zihnini rahatlatabilir.",
+          "genel": "Sabahın erken vakitleriyle birlikte dikkatini yapılacaklar listene ve günlük işlerine yöneltebilirsin. Detaylar ve düzen arayışı öne çıkarken, gün ortasında işlerini toparlamak için zihninde netlik yakalaman kolaylaşabilir. Akşam saatlerinde iletişimde oluşabilecek ufak pürüzlere karşı esnek kalmak faydalı olur. Gün sonuna doğru zihinsel yorgunluğuna teslim olmadan dinlenmeye vakit ayırabilirsin.",
+          "askIliskide": "Birlikte günlük sorumlulukları paylaşmak aranızdaki dayanışmayı güçlendirebilir. Küçük jestler ve yapıcı diyaloglar akşamın havasını yumuşatacaktır.",
+          "askYalniz": "Günlük koşturmaca içinde beklenmedik bir sohbet ilgini çekebilir. Kendini akışa bırakıp insanları oldukları gibi gözlemlemek güzel başlangıçlar sunabilir.",
+          "kariyer": "İş ortamındaki detay gerektiren görevleri tamamlamak adına verimli bir akış yakalayabilirsin. Planlı hareket etmek karmaşık durumların üstesinden kolaylıkla gelmeni sağlar.",
+          "saglik": "Temponu dengede tutmak ve zihnini çok fazla detayla yormamak gün boyu enerjini korur. Geceye doğru sakinleştirici bir rutin ritmini yeniden bulmanı sağlar."
+        },
+        "gemini": {
+          "ad": "İkizler",
+          "ozet": "Yaratıcı yanlarını besleyen alanlara yönelmek zihinsel karmaşayı dağıtmaya yardım edebilir.",
+          "genel": "Sabah saatlerinden itibaren içindeki neşeyi ve yaratıcılığı açığa çıkaracak konulara çekilebilirsin. Yöneticin Merkür’ün Güneş ile yakınlığı zihnini oldukça hareketlendirirken, Satürn ile teması bazı sorumlulukları hatırlatabilir. Akşama doğru iletişimde sabırsız davranmamaya dikkat etmek, yanlış anlaşılmaların önüne geçer. Gece saatlerinde kendi isteklerinle gerçekler arasında bir denge kurabilirsin.",
+          "askIliskide": "Duygularını açıkça ifade ederken kelimelerini dikkatli seçmek önem kazanabilir. Akşam üstü yaşanabilecek kafa karışıklıklarını tatlı dille aşabilirsiniz.",
+          "askYalniz": "İlgi duyduğun biriyle iletişim kurarken beklentilerini çok yüksek tutmamak rahat hareket etmeni sağlar. Kendi doğal halini yansıtman aranızdaki uyum için yeterli olacaktır.",
+          "kariyer": "Zihninde biriken fikirleri somut birer plana dönüştürmek isteyebilirsin. Yoğun iş yükü karşısında panik yapmadan adımlarını teker teker atmak başarı getirir.",
+          "saglik": "Gün içindeki zihinsel yoğunluğu azaltmak için nefesine ve an’a odaklanmak iyi gelecektir. Akşam saatlerinde dijital ekranlardan uzak kalmak zihnini dinlendirir."
+        },
+        "cancer": {
+          "ad": "Yengeç",
+          "ozet": "Evine ve iç dünyana odaklanmak, günün getirdiği dalgalanmaları sakince karşılamanı sağlar.",
+          "genel": "Yöneticin Ay’ın yuva alanına geçişiyle birlikte yaşam alanın ve ailevi konular ön plana çıkıyor. Günün ilk yarısında sezgilerin oldukça güçlü seyrederken, iç huzurunu koruyacak düzenlemeler yapabilirsin. Akşama doğru yakınlarınla diyaloglarında sınırlarını net ama nazikçe çizmek faydalı olur. Gece saatleşen Son Dördün evresi, eski kalıpları geride bırakıp yeniliklere yer açman için uygun bir zemin hazırlıyor.",
+          "askIliskide": "Ev ortamında geçireceğiniz huzurlu vakitler aranızdaki bağı derinleştirebilir. Duygusal hassasiyetlerini partnerinle paylaşmaktan çekinmeyebilirsin.",
+          "askYalniz": "Geçmişe takılı kalmak yerine kendi duygusal ihtiyaçlarını anlamaya zaman ayırabilirsin. Kendi içinde yakalayacağın huzur, doğru insanları sana çekecektir.",
+          "kariyer": "İş ve ev hayatı arasındaki dengeyi korumak bugün ekstra özen gerektirebilir. Günün ikinci yarısında acil olmayan konuları erteleyip önceliklerini yeniden sıralayabilirsin.",
+          "saglik": "Duygusal dalgalanmaların enerjini düşürmesine izin vermemek adına dinlenmeye vakit ayırmalısın. Sakin bir ortamda bulunmak zihinsel dengeni hızla tazeler."
+        },
+        "leo": {
+          "ad": "Aslan",
+          "ozet": "Yakın çevrenle olan diyaloglarında net ve yapıcı adımlar atmak gününü kolaylaştırır.",
+          "genel": "Sabah saatleriyle birlikte iletişim trafiğin hareketlenebilir ve çevrendekilerle düşüncelerini paylaşma ihtiyacın artabilir. Yöneticin Güneş’in Mars ile kurduğu dinamik temas seni harekete geçmeye teşvik ederken, Satürn baskısı sabırlı olmanı söylüyor. Akşam saatlerinde zihinsel bir yoğunluk hissedebilirsin. Gece gerçekleşen Son Dördün evresinde, sana yük olan hedefleri sadeleştirerek hafifleyebilirsin.",
+          "askIliskide": "Karşılıklı konuşmalarda baskıcı görünmek yerine dinleyici tarafı seçmek ilişkiyi besler. Akşam saatlerinde doğabilecek fikir ayrılıklarını olgunlukla karşılayabilirsiniz.",
+          "askYalniz": "Yeni insanlarla iletişim kurarken kendin olmaktan vazgeçmemelisin. Yakın çevren aracılığıyla tanışabileceğin biriyle samimi bir sohbet başlatabilirsin.",
+          "kariyer": "Yazışmalar ve görüşmeler gün boyunca zamanını alabilir. Planlarında kararlı ilerlerken detayları gözden kaçırmamak uzun vadeli projelerine sağlamlık kazandırır.",
+          "saglik": "Gün içindeki temponun zihnini yormasına izin vermemeli, kısa mola aralıkları yaratmalısın. Akşam vakitlerinde zihnini boşaltacak sakin aktivitelere yönelebilirsin."
+        },
+        "virgo": {
+          "ad": "Başak",
+          "ozet": "Maddi ve manevi kaynaklarını korurken esnek kalmak, günün ritmini daha sağlıklı tutar.",
+          "genel": "Erken saatlerden itibaren kişisel değerlerin ve bütçenle ilgili başlıklar gündemine gelebilir. Yöneticin Merkür’ün Güneş ile ortaklığı zihnine berraklık katarken, Satürn’ün oluşturduğu açı bazı konularda sınırları yeniden çizmeni isteyebilir. Akşama doğru iletişimde yaşanabilecek ufak pürüzlere takılmamaya çalışmak mantıklı bir tutum olur. Geceye doğru harcamalarını ve ihtiyaçlarını gözden geçirebilirsin.",
+          "askIliskide": "İlişkide güven duygusunu pekiştirmek için samimi paylaşımlar yapabilirsiniz. Partnerinin ihtiyaçlarına karşı duyarlı olmak aranızdaki bağı güçlendirir.",
+          "askYalniz": "Kendi değerini başkalarının onayına bağlamadan hareket etmek sana çekicilik katacaktır. Sezgilerine güvenerek yeni tanıştığın kişileri sakince tartabilirsin.",
+          "kariyer": "Bütçe planlaması yaparken ve kaynakları yönetirken gerçekçi davranmak önem taşıyor. İş hayatında sorumluluklarını aksatmadan ilerlemek emin adımlarla yükselmeni sağlar.",
+          "saglik": "Zihinsel yoğunluğu fiziksel olarak dengede tutmak için bedeninin ritmine kulak verebilirsin. Akşam vakti sakinleşmek günün yorgunluğunu üzerinden atmana yardım eder."
+        },
+        "libra": {
+          "ad": "Terazi",
+          "ozet": "Kendi ihtiyaçlarını ön plana alırken ilişkilerdeki dengeyi sakince koruyabilirsin.",
+          "genel": "Erken saatlerde burcuna geçen Ay ile birlikte kendi görünümün ve kararların odak noktası haline geliyor. Günün ilk yarısında çevrene uyum sağlama arzun yüksekken, akşam saatlerinde karşına çıkan sorumluluklar seni biraz zorlayabilir. İkili ilişkilerde kendi sınırlarını hatırlatmak ve beklentilerini açıkça söylemek önem kazanıyor. Gece saatlerinde kişisel alanına çekilip günün muhasebesini yapabilirsin.",
+          "askIliskide": "Birlikteliğinizde kendi isteklerini özgürce ifade edebilirsin. Ortak kararlar alırken karşılıklı alanlara saygı duymak uyumu beraberinde getirecektir.",
+          "askYalniz": "Kendi duruşunu ve tarzını sergilemek çevrendekilerin dikkatini çekebilir. Yeni biriyle tanışırken aceleci davranmayıp olayları zamanın akışına bırakabilirsin.",
+          "kariyer": "Kişisel projelerini öne çıkarmak ve kendi hedeflerine odaklanmak için zemin müsait. Üzerindeki sorumlulukları sırayla ele alarak net sonuçlar üretebilirsin.",
+          "saglik": "Kendi ritmine uygun bir gün geçirmek için bedeninin verdiği sinyalleri dinlemek iyi gelecektir. Akşam saatlerinde kendinle baş başa kalmak zihnini tazeler."
+        },
+        "scorpio": {
+          "ad": "Akrep",
+          "ozet": "Arka planda kalıp iç dünyana vakit ayırmak, zihinsel enerjini toplamana katkı sağlar.",
+          "genel": "Sabahın ilk ışıklarıyla birlikte daha sakin ve gözlemci bir tutum benimsemek isteyebilirsin. Yönetici gezegenin Mars’ın Güneş ile olan güçlü bağı, geri planda kalarak yürütülen işlerde yüksek bir verim elde etmeni sağlar. Akşam saatlerinde zihninde beliren kaygılara prim vermeden dinlenmeye odaklanmak yerinde olur. Geceye doğru kendi iç huzurunu yakaladığında olaylara çok daha berrak bir gözle bakabilirsin.",
+          "askIliskide": "Duygularınızı daha derin ve sakin bir zeminde paylaşma şansı bulabilirsiniz. Sessizliği paylaşmak bile aranızdaki yakınlığı artırmaya yeterli olur.",
+          "askYalniz": "Geçmişten gelen duygusal yükleri serbest bırakmak yeni sayfalara yer açar. Kendi içinizdeki dinginliği keşfettiğinizde daha sağlıklı bağlar kurabilirsiniz.",
+          "kariyer": "Görünürde olmayan stratejik planlar ve hazırlıklar üzerinde durmak kazandıracaktır. Tek başına çalışarak yürütülen görevlerde detayları başarıyla tamamlayabilirsin.",
+          "saglik": "Kalabalık ortamların getirdiği zihinsel yorgunluktan uzaklaşmak iyi gelecektir. Erken saatlerde dinlenmeye geçmek içsel dengeni yeniden kurmana yardımcı olur."
+        },
+        "sagittarius": {
+          "ad": "Yay",
+          "ozet": "Gelecek hayallerini gözden geçirirken dostlarınla yapıcı paylaşımlarda bulunabilirsin.",
+          "genel": "Güne sosyal çevrenle ve uzun vadeli hedeflerinle ilgilenerek başlayabilirsin. Yöneticin Jüpiter’in geri hareketi geçmişteki planları ve unutulmuş fırsatları yeniden tartmana olanak tanıyor. Akşam saatlerinde arkadaş ortamlarında yaşanabilecek görüş ayrılıklarını büyütmeden sakince ele almakta fayda var. Gece saatleşen Son Dördün ile birlikte artık sana hizmet etmeyen hedeflerden özgürleşebilirsin.",
+          "askIliskide": "Ortak sosyal aktivitelere katılmak aranızdaki neşeyi tazeleyebilir. Geleceğe dair sohbet ederken birbirinizin fikirlerine açık olmak ilişkinizi güçlendirir.",
+          "askYalniz": "Arkadaş grubun veya sosyal platformlar vasıtasıyla yeni bir yüzle karşılaşabilirsin. Ortak zevkler üzerinden başlayan diyaloglar keyifli bir akış kazanabilir.",
+          "kariyer": "Ekip çalışmalarında ve grup projelerinde yapıcı fikirlerinle öne çıkabilirsin. İleriye dönük stratejileri belirlerken geçmiş tecrübelerini göz önünde bulundurmak işini kolaylaştırır.",
+          "saglik": "Kalabalıkların getirdiği hareketlilik gün sonunda zihnini yorabilir. Akşam saatlerinde tek kalabileceğin bir alan yaratmak dengeni korumanı sağlar."
+        },
+        "capricorn": {
+          "ad": "Oğlak",
+          "ozet": "Kariyer hedeflerine odaklanırken üzerindeki baskıyı sabırla yönetmeyi seçebilirsin.",
+          "genel": "Sabahın ilk saatleriyle birlikte kariyerin ve sorumlulukların ön plana çıkıyor. Burcunda ilerleyen Güneş’in yöneticin Satürn ile girdiği sert etkileşim, üstlendiğin yükleri daha somut hissettirebilir. Akşam saatlerinde otorite figürleriyle ya da iş yükünle ilgili konularda esnek davranmak gerilimi engeller. Geceye doğru hedeflerini yeniden gözden geçirerek adımlarını daha sağlam atabilirsin.",
+          "askIliskide": "Sorumlulukların getirdiği yorgunluğu ilişkinize yansıtmamaya özen gösterebilirsin. Günün sonunda partnerinle karşılıklı anlayış geliştirmek aradaki bağı korur.",
+          "askYalniz": "İki tarafın da sınırlarına saygı duyduğu olgun bir ilişki arayışında olabilirsin. Karşındaki insanı gözlemlerken acele karar vermekten kaçınmak faydalı olur.",
+          "kariyer": "Profesyonel alanda kararlılıkla ilerlerken kurallara uymak önem taşıyor. Üzerindeki görevleri sabırla tamamlamak uzun vadeli başarılarının temeli olacaktır.",
+          "saglik": "Günün getirdiği sorumluluk stresi karşısında zihnini esnetmeyi deneyebilirsin. Akşam vakitlerinde kendini yormayacak bir akış seçmek enerjini tazeler."
+        },
+        "aquarius": {
+          "ad": "Kova",
+          "ozet": "Hayata geniş bir açıdan bakmak ve zihnini yeni düşüncelere açmak ferahlık getirir.",
+          "genel": "Sabah saatlerinden itibaren vizyonunu genişletecek konulara ve yeni araştırmalara yönelebilirsin. Yöneticin Satürn’ün Güneş ve Merkür ile kurduğu açılar, kendi inançların ile sorumlulukların arasında bir denge kurman gerektiğini hatırlatıyor. Akşama doğru iletişimde katı fikirlerden kaçınmak ol olası tartışmaları önleyecektir. Geceye doğru zihninde netleşen fikirlerle hedeflerini güncelleyebilirsin.",
+          "askIliskide": "Farklı bakış açılarına açık olmak ilişkinizdeki ufak tıkanıklıkları aşmanızı sağlar. Akşam saatlerinde derin sohbetlerle ortak bir noktada buluşabilirsiniz.",
+          "askYalniz": "Yeni bir şeyler öğrenebileceğin alanlarda ilgi çekici insanlarla karşılaşabilirsin. Düşünsel anlamda uyuştuğun kişilerle diyalog kurmak sana iyi gelecektir.",
+          "kariyer": "Eğitim, planlama veya vizyon projelerinde derinleşmek adına uygun adımlar atabilirsin. Zihnindeki karmaşık fikirleri düzenleyerek daha net kararlar verebilirsin.",
+          "saglik": "Aşırı zihinsel yorgunluğun önüne geçmek için arada mola vermeyi unutmamak yerinde olur. Akşam saatlerinde sessiz bir ritim tutturmak zihnini dinlendirir."
+        },
+        "pisces": {
+          "ad": "Balık",
+          "ozet": "Derinlerde kalan duyguları anlamak ve gereksiz bağları bırakmak hafifleme getirir.",
+          "genel": "Erken saatlerden itibaren duygusal paylaşımlar ve dönüşüm gerektiren konular gündemini oluşturabilir. Yöneticin Jüpiter’in geri hareketi, geçmişte yarım kalmış meseleleri olgun bir bakışla yeniden ele almana imkan tanıyor. Akşam saatlerinde finansal veya manevi paylaşımlarda sınırlarını korumaya özen göstermelisin. Gece gerçekleşen Son Dördün ile birlikte seni duygusal olarak yoran durumları geride bırakabilirsin.",
+          "askIliskide": "Duygusal anlamda daha açık ve samimi olmak aranızdaki güveni pekiştirir. Akşam üstü iç dünyanı sevgiline açmak ilişkideki derinliği artıracaktır.",
+          "askYalniz": "Karşılıklı güvenin olmadığı durumlardan uzak durma eğiliminde olabilirsin. Kendi sezgilerine kulak vererek kimin sana gerçekten iyi geldiğini tartabilirsin.",
+          "kariyer": "Ortaklaşa yürütülen bütçeler veya projeler üzerinde durmak gerekebilir. İdari ve finansal ayrıntıları gözden geçirerek adımlarını daha sağlam atabilirsin.",
+          "saglik": "İçsel bir dönüşüm sürecinden geçerken ruhsal dengeni korumaya özen gösterebilirsin. Zihnini dinginleştirecek sakin aktivitelere zaman ayırmak enerjini yeniler."
+        }
+      }
+    },
     {
       "tarih": "2026-12-29",
       "uretildi": "2026-12-28T18:56:32Z",
@@ -388,202 +640,6 @@
           "askYalniz": "Yakın bir arkadaşın aracılığıyla veya samimi bir ortamda yeni biriyle tanışma olasılığın yüksek. Dürüst ve net yaklaşımlar ilgini çekecektir.",
           "kariyer": "İş birliği gerektiren projelerde uzlaşmacı tavrın sayesinde olumlu sonuçlar alabilirsin. Karşılıklı görev dağılımlarını netleştirmek işini kolaylaştırır.",
           "saglik": "Günün getirdiği hareketlilik karşısında kendi sınırlarını bilerek dinlenmeye vakit ayırmalısın."
-        }
-      }
-    },
-    {
-      "tarih": "2026-12-27",
-      "uretildi": "2026-12-26T23:40:04Z",
-      "model": "gemini-3.6-flash",
-      "gokyuzu": {
-        "gunes": {
-          "burc": "Oğlak",
-          "gecis": null
-        },
-        "ay": {
-          "burc": "Aslan",
-          "gecis": null,
-          "evre": "Küçülen Ay",
-          "aydinlik": 84
-        },
-        "olay": null,
-        "gezegenler": {
-          "Merkür": {
-            "burc": "Oğlak",
-            "gecis": null,
-            "retro": false
-          },
-          "Venüs": {
-            "burc": "Akrep",
-            "gecis": null,
-            "retro": false
-          },
-          "Mars": {
-            "burc": "Başak",
-            "gecis": null,
-            "retro": false
-          },
-          "Jüpiter": {
-            "burc": "Aslan",
-            "gecis": null,
-            "retro": true
-          },
-          "Satürn": {
-            "burc": "Koç",
-            "gecis": null,
-            "retro": false
-          },
-          "Uranüs": {
-            "burc": "İkizler",
-            "gecis": null,
-            "retro": true
-          },
-          "Neptün": {
-            "burc": "Koç",
-            "gecis": null,
-            "retro": false
-          },
-          "Plüton": {
-            "burc": "Kova",
-            "gecis": null,
-            "retro": false
-          }
-        },
-        "ayAcilari": [
-          {
-            "gezegen": "Venüs",
-            "aci": "kare",
-            "saat": "06:29"
-          },
-          {
-            "gezegen": "Jüpiter",
-            "aci": "kavuşum",
-            "saat": "19:39"
-          }
-        ],
-        "gezegenAcilari": [
-          {
-            "gezegenler": [
-              "Merkür",
-              "Neptün"
-            ],
-            "aci": "kare",
-            "fark": 0.9,
-            "yaklasiyor": false,
-            "saat": null
-          }
-        ],
-        "retroDonusleri": [],
-        "tutulmalar": []
-      },
-      "burclar": {
-        "aries": {
-          "ad": "Koç",
-          "ozet": "Yaratıcı yönünü öne çıkarırken akşama doğru içsel heyecanını sevdiklerinle paylaşabilirsin.",
-          "genel": "Sahneye koymak istediğin özgün fikirler gün boyunca dikkatini çekebilir. Sabah saatlerinde arzuların ile beklentilerin arasında kısa süreli bir uyumsuzluk hissetsen de günün ilerleyen zamanında coşkun yeniden yükselebilir. Akşama doğru Jüpiter ile kurulan yakın temas, geçmişte rafa kaldırdığın bir hobiyi veya projeyi tekrar gündeme getirebilir. Kendi ritmini koruyarak hareket etmek sana keyif verecektir.",
-          "askIliskide": "Partnerinle ortak bir hobi etrafında buluşmak aranızdaki bağı güçlendirebilir. Birlikte vakit geçirirken esnek ve anlayışlı davranmak ilişkinize tatlı bir uyum getirir.",
-          "askYalniz": "Kendini rahatça ifade edebildiğin ortamlarda dikkat çekici insanlarla karşılaşabilirsin. Geçmişten gelen bir tanıdık akşam saatlerinde zihnini kurcalayabilir.",
-          "kariyer": "Eğlenceli veya yaratıcı projelerde kendi tarzını ortaya koymak isteyebilirsin. Uzun vadeli hedeflerine odaklanarak sorumluluklarını adım adım tamamlamak işlerini kolaylaştırır.",
-          "saglik": "Gün içindeki tempo yükseldikçe kendine küçük mola alanları yaratabilirsin. Dinlenme zamanlarını aksatmamak zihinsel canlılığını korumanı sağlar."
-        },
-        "taurus": {
-          "ad": "Boğa",
-          "ozet": "Yaşam alanında sıcaklık ararken sabah saatlerinde duygusal isteklerinle denge kurmak isteyebilirsin.",
-          "genel": "Yuvanın getirdiği güven hissi gün boyu içini kaplayabilir. Sabah erken saatlerde Venüs ile kurulan sert açı, kişisel arzularınla sevdiklerinin beklentileri arasında ufak gerilimler hissettirebilir. Akşam saatlerine doğru ev ortamında geçmiş güzel anıları yad etmek veya yarım kalan bir düzenlemeyi tamamlamak iyi gelecektir. Köklerine odaklanarak hareket etmek zihnindeki belirsizlikleri dağıtabilir.",
-          "askIliskide": "Birlikte yaşadığınız alanda huzurlu bir ortam yaratmak ilişkiyi besleyebilir. İletişimde küçük alınganlıkları büyütmeden dinlemeyi seçmek aradaki güveni artırır.",
-          "askYalniz": "Yakın çevrenin aracılığıyla ev ortamına benzeyen sıcak bir mekanda yeni biriyle sohbet başlatabilirsin. Samimi tavırların karşı tarafta güven uyandıracaktır.",
-          "kariyer": "Arka planda kalan evrakları veya organizasyon detaylarını tamamlamak verimliliğini artırabilir. Gelecek planlarında acele etmeden sağlam temeller atmayı seçebilirsin.",
-          "saglik": "Evde geçireceğin sakince vakitler günün yorgunluğunu atmana destek olur. Kendine ayıracağın kısa bir sessizlik süresi zihnini toparlar."
-        },
-        "gemini": {
-          "ad": "İkizler",
-          "ozet": "Zihnindeki yoğun düşünce trafiğinde akşam saatlerinde tanıdık biriyle sohbet etmek ferahlık getirebilir.",
-          "genel": "Yakın çevrenle olan diyalogların hız kazandığı bir süreçten geçiyorsun. Yöneticin Merkür'ün Neptün ile yaptığı kare açının etkileri sürerken, duyduğun bilgilere hemen odaklanmak yerine netleşmesini beklemek akıllıca olur. Akşam saatlerinde Jüpiter'in getirdiği genişleme hissi, yarım kalmış sohbetleri tamamlamana zemin hazırlar. Düşüncelerini aktarırken kelimelerini özenle seçmen anlaşılmanı kolaylaştırır.",
-          "askIliskide": "İletişimde net kalmak partnerinle arandaki yanlış anlaşılmaların önüne geçer. Akşam saatlerinde birlikte samimi bir sohbet yürütmek bağlarınızı tazeler.",
-          "askYalniz": "Kısa yolculuklar ya da mesajlaşmalar esnasında ilgini çekecek biriyle diyalog kurabilirsin. Konuşurken abartılı ifadeler yerine doğallığını koruman faydalı olur.",
-          "kariyer": "Yazılı veya sözlü işlerde detayları gözden kaçırmamak için daha dikkatli ilerlemelisin. Zihinsel karmaşayı önlemek için görev listesi çıkarıp ilerlemek kazandırır.",
-          "saglik": "Gün boyu süren zihinsel yoğunluğu azaltmak için akşam saatlerinde ekranlardan uzak durabilirsin. Kısa yürüyüşler yapmak bedenine iyi gelir."
-        },
-        "cancer": {
-          "ad": "Yengeç",
-          "ozet": "Kendi bütçeni ve kaynaklarını gözden geçirirken akşam saatlerinde içsel güvenin yükselebilir.",
-          "genel": "Maddi konular ve öz değer algın günün odağını oluşturuyor. Yöneticin Ay'ın sabah Venüs ile yaptığı kare açı, harcama yaparken duygusal kararlar almana sebep olabilir. Akşama doğru gerçekleşen Jüpiter kavuşumu ise geçmiş bir yatırımı veya yeteneğini yeniden değerlendirme şansı verebilir. Kendine verdiğin değeri başkalarının onayına bağlamadan hareket etmek ruhsal olarak seni rahatlatacaktır.",
-          "askIliskide": "Partnerinle ortak harcamalar veya gelecek hedefleri üzerine yapıcı konuşmalar gerçekleştirebilirsin. Birbirinize hissettiğiniz değeri açıkça dile getirmek ilişkiyi güçlendirir.",
-          "askYalniz": "Kendi değerini hissettikçe çevrene yansıttığın çekim gücü artacaktır. Ortak zevklere sahip olduğun bir ortamda sakin ve doğal bir etkileşim doğabilir.",
-          "kariyer": "Kişisel bütçeni planlamak ve işteki konumunu güçlendirmek için kararlı adımlar atabilirsin. Emeklerinin karşılığını almak adına adil değerlendirmeler yapmak faydalı olur.",
-          "saglik": "Bedeninin ritmine kulak vererek temponu ayarlamak gün boyu enerjini korumanı sağlar. Akşam sakinleşmeye vakit ayırmak uykunu daha verimli kılar."
-        },
-        "leo": {
-          "ad": "Aslan",
-          "ozet": "Bireysel hedeflerinde akşam saatlerinde içsel coşkuyu hissederek adımlarını atabilirsin.",
-          "genel": "Kendi duruşunu ve isteklerini açıkça ortaya koymak istediğin bir akıştasın. Sabah saatlerinde içsel huzursuzluk hissettiren ufak pürüzlerle karşılaşsan da gün ilerledikçe kendi kontrolünü ele alıyorsun. Burcunda retro yapan Jüpiter ile kavuşan Ay, akşam saatlerinde geçmişteki özlemlerini ve kişisel projelerini tekrar masaya yatırmana vesile olabilir. Kendine olan inancını koruyarak yoluna devam edebilirsin.",
-          "askIliskide": "Sevginizi ifade ederken partnerinize de alan tanımak ilişkinizdeki uyumu artırır. Akşam saatlerinde birlikte romantik ve sıcak anlar paylaşabilirsiniz.",
-          "askYalniz": "Karizmatik duruşunla girdiğin ortamlarda kolayca dikkat çekebilirsin. Geçmişten gelen birinin mesajı akşam saatlerinde zihninde yeniden bir merak uyandırabilir.",
-          "kariyer": "İş hayatında kendi yeteneklerinle ön plana çıkmak ve liderlik almak isteyebilirsin. Günlük rutinlerini aksatmadan uzun vadeli planlarına odaklanmak başarı getirir.",
-          "saglik": "Yüksek enerjini dengeli kullanmak gün sonunda aşırı yorulmanın önüne geçer. Akşam saatlerinde zihnini boşaltacak aktivitelere yönelmek iyi gelecektir."
-        },
-        "virgo": {
-          "ad": "Başak",
-          "ozet": "İç dünyana çekilip dinlenmek, akşam saatlerinde zihnindeki belirsizlikleri dağıtmaya yardım edebilir.",
-          "genel": "Biraz geri planda kalıp içsel dengeni aramak isteyebilirsin. Yöneticin Merkür'ün Neptün ile olan gergin açısı, gün içinde dalgınlıklara ve netleşmeyen haberlere zemin hazırlayabilir. Akşam saatlerinde Jüpiter desteğiyle sezgilerin güçlenirken içsel bir ferahlık hissedebilirsin. Kendine baskı yapmadan olayları akışına bırakmak gün boyunca zihnini rahat tutmana olanak sağlar.",
-          "askIliskide": "İletişimde kırıcı olmamak adına duygularını süzgeçten geçirerek aktarabilirsin. Partnerinle sessiz ama huzurlu anlar paylaşmak aranızdaki anlayışı derinleştirir.",
-          "askYalniz": "Yalnız kalma arzun yüksek olduğu için yeni tanışmalara mesafeli yaklaşabilirsin. Kendi iç dünyanla ilgilenmek ve hislerini anlamlandırmak bu dönemde daha kıymetlidir.",
-          "kariyer": "Detay gerektiren işlerde aceleci davranmayıp bilgileri teyit etmekte fayda var. Arka planda yürüttüğün projelerde eksikleri sakince tamamlamak seni rahatlatır.",
-          "saglik": "Gün boyu zihinsel dinlenmeye öncelik vermek stres seviyeni gözle görülür şekilde düşürecektir. Sakin bir ortamda vakit geçirmek enerjini tazeler."
-        },
-        "libra": {
-          "ad": "Terazi",
-          "ozet": "Dostlarınla bir araya gelmek akşam saatlerinde umutlarını tazelemene zemin hazırlayabilir.",
-          "genel": "Geleceğe dair isteklerin ve sosyal çevren gün boyunca ön planda kalıyor. Yöneticin Venüs'ün sabah Ay ile yaptığı kare açı, ilişkilerde ufak çatışmalara neden olsa da hoşgörünle bu durumu aşabilirsin. Akşam saatlerinde gerçekleşen Jüpiter teması, eski arkadaşlarınla buluşmak veya yarım kalmış bir grup projesini canlandırmak için uygun koşullar yaratabilir. İletişimde dengede kalmak içini rahatlatır.",
-          "askIliskide": "Sosyal ortamlarda partnerinle birlikte yer almak bağlarınızı canlandırabilir. Sabahki ufak gerginlikleri akşamın sıcak sohbetleriyle kolayca eritebilirsiniz.",
-          "askYalniz": "Ortak arkadaş çevreniz üzerinden yeni biriyle tanışma olasılığın yüksek. İlk izlenimlerde aceleci kararlar vermeden akışı izlemek yararlı olacaktır.",
-          "kariyer": "Ekip çalışmalarında uzlaşmacı bir rol üstlenmek işlerin hızlanmasını sağlar. Uzun vadeli hedeflerin için geçmiş planları tekrar değerlendirmek kazanç getirecektir.",
-          "saglik": "Sosyal tempo içinde kendi kişisel sınırlarını koruyarak hareket etmek enerjini dengeler. Akşamı sakin hobilere ayırmak zihnini dinlendirir."
-        },
-        "scorpio": {
-          "ad": "Akrep",
-          "ozet": "Hedeflerine odaklanırken akşam saatlerinde toplumsal alanda duruşunu güçlendirebilirsin.",
-          "genel": "Kariyerin ve hedeflerin doğrultusunda adımlar atmak gün boyu önem kazanıyor. Sabah saatlerinde burcundaki Venüs'ün Ay ile olan sert açısı, duygusal beklentilerinle iş sorumlulukların arasında kısa süreli bir gelgit yaratabilir. Akşam gerçekleşen Jüpiter kavuşumu ise mesleki alanda geçmiş başarılarını hatırlayarak özgüven tazelenmesine imkan sunar. Sakin ve kararlı tavrınla sorumluluklarını yönetebilirsin.",
-          "askIliskide": "İş ve özel hayat dengesini kurmak partnerinle arandaki uyumu korur. Akşam saatlerinde ona vakit ayırarak ortak konuları konuşmak aranızı ısıtır.",
-          "askYalniz": "Toplumsal etkinliklerde ya da iş çevresinde dikkat çeken biriyle yolların kesişebilir. Güçlü duruşun karşı tarafta merak uyandıracaktır.",
-          "kariyer": "Sorumluluklarını büyük bir disiplinle yerine getirmek üstlerinin güvenini pekiştirir. Uzun vadeli kariyer kararlarında acele etmeden planlı ilerlemek kazandırır.",
-          "saglik": "Gün içindeki yoğun stresi yönetebilmek adına temponu aşamalı olarak ayarlamalısın. Akşam vakitlerinde zihinsel olarak rahatlamaya odaklanmak fayda sağlar."
-        },
-        "sagittarius": {
-          "ad": "Yay",
-          "ozet": "Ufkunu genişleten konulara eğilirken akşam saatlerinde hayata dair inancını tazeleyebilirsin.",
-          "genel": "Yeni şeyler öğrenme arzusu ve hayata geniş açıdan bakma isteği gün boyu seninle. Yöneticin Jüpiter'in retro konumda Ay ile akşam yapacağı kavuşum, geçmişte başladığın bir eğitimi ya da seyahat planını yeniden düşünmene vesile olabilir. Sabahki hafif huzursuzlukları bir kenara bırakıp zihnini besleyen konulara odaklanmak sana iyi gelecektir. Keşfetme isteğini dengeli adımlarla destekleyebilirsin.",
-          "askIliskide": "Partnerinle vizyonunuzu paylaşmak ve ortak hedefler koymak ilişkinize heyecan katar. Birlikte yeni fikirler keşfetmek aranızdaki bağı güçlendirir.",
-          "askYalniz": "Farklı kültürlerden ya da öğrenim ortamından bir insan ilgini çekebilir. Zihinsel olarak seni uyaracak derin sohbetler romantik hisler doğurabilir.",
-          "kariyer": "Yurt dışı, eğitim ya da araştırma odaklı projelerde sağlam adımlar atabilirsin. Geçmişteki tecrübelerini mevcut işlerine yansıtmak başarını artıracaktır.",
-          "saglik": "Hayatın akışına duyduğun güven zihinsel gerginliğini hafifletecektir. Tempolu günün ardından akşam saatlerinde sakin bir açık hava yürüyüşü yapabilirsin."
-        },
-        "capricorn": {
-          "ad": "Oğlak",
-          "ozet": "İçsel dönüşüm süreçlerinde ve ortak konularda akşam saatlerinde derin bir kavrayış yakalayabilirsin.",
-          "genel": "Burcundaki Güneş ve Merkür seni odak noktası yaparken gün boyu ortak kaynaklar ve duygusal bağlar öne çıkıyor. Sabah saatlerinde bazı harcamalar veya duygusal uyumsuzluklar hissetsen de akşam gerçekleşen Ay-Jüpiter kavuşumu içsel bir rahatlama getirecektir. Geçmişte yaşanan bir pürüzü olgunlukla çözüme ulaştırabilirsin. Kendi sınırlarını korurken paylaşımda açık olmak dengeni destekler.",
-          "askIliskide": "Partnerinle derin ve samimi duygusal paylaşımlar yapmak güveni artırır. Geçmişten kalan ufak bir konuyu sakince konuşarak çözüme kavuşturabilirsiniz.",
-          "askYalniz": "Duygusal olarak yüzeysel olmayan, derin bağlar kurabileceğin kişilere çekilebilirsin. Kendini açarken zamana yaymayı tercih etmek daha güvende hissettirir.",
-          "kariyer": "Ortaklaşa bütçeler veya iş paylaşımlarında gerçekçi adımlar atabilirsin. Güneş'in burcundaki varlığı hedeflerine kararlılıkla ulaşmana destek sağlar.",
-          "saglik": "Yoğun sorumlulukların getirdiği yükü hafifletmek için zaman yönetimine dikkat etmelisin. Gün sonunda zihnini boşaltacak bir rutine zaman ayırmak iyi gelir."
-        },
-        "aquarius": {
-          "ad": "Kova",
-          "ozet": "İkili ilişkilerinde dengeyi ararken akşam saatlerinde samimi bağlar kurabilirsin.",
-          "genel": "Karşıt alanındaki vurgu gün boyunca ortaklıklar ve ilişkileri gündeme getiriyor. Sabah saatlerindeki Ay-Venüs kresi, sosyal ilişkilerinde küçük uyumsuzluklar yaratabilir fakat yapıcı tavrınla durumu dengeleyebilirsin. Akşam saatlerinde Ay'ın Jüpiter ile birleşmesi, eski bir dostla ya da partnerle samimi bir diyaloğa zemin hazırlar. Karşındaki insanları dikkatle dinlemek aradaki bağları sağlamlaştıracaktır.",
-          "askIliskide": "Partnerinle empati kurarak konuşmak gün içindeki olası gerginlikleri ortadan kaldırır. Akşam saatlerinde birlikte vakit geçirmek ilişkinize sıcaklık katar.",
-          "askYalniz": "Karşında kendine güvenen ve seni anlayan insanları görmek isteyebilirsin. Sosyal ortamlarda samimi bir karşılaşma zihninde olumlu izler bırakabilir.",
-          "kariyer": "Ortaklaşa yürütülen işlerde karşılıklı uzlaşma sağlamak projelerin ilerlemesini kolaylaştırır. Başkalarının tecrübelerinden yararlanarak mevcut planlarını sakince gözden geçirebilirsin.",
-          "saglik": "İlişkilerden aldığın duygusal yansımalar beden ritmini etkileyebilir. Günün sonunda kendi başına kalabileceğin sakin alanlar yaratmak zihnini dinlendirir."
-        },
-        "pisces": {
-          "ad": "Balık",
-          "ozet": "Günün temposunu sakin adımlarla yönetirken akşam saatlerinde zihnindeki yüklerin hafiflediğini hissedebilirsin.",
-          "genel": "Günlük sorumlulukların ve çözüm bekleyen detayların arasında kendi temposunu bulmak zihnini rahatlatabilir. Yönetici gezegenin Jüpiter’in retro hareketi devam ederken akşam saatlerinde Ay ile birleşmesi, geçmişten kalan yarım işleri tamamlaman için sana belirgin bir kolaylık sunuyor. Sabah vakitlerindeki kararsızlık hissini bir kenara bırakıp sakin adımlarla ilerlemek iş yükünü belirgin şekilde hafifletir. Masandaki işleri sıraya koyarak ilerlediğinde akşamı huzurla karşılayabilirsin.",
-          "askIliskide": "Günlük işlerin yoğunluğu arasında sevdiğin kişiye ufak bir alan açmak bağınızı güçlendirebilir. Akşam saatlerinde birlikte sakince vakit geçirmek aranızdaki paylaşımı derinleştirecektir.",
-          "askYalniz": "Günün koşturmacası esnasında ya da sıradan işlerin ortasında tatlı bir diyalog başlayabilir. Beklentisiz ve samimi adımlarla ilerlediğinde zihnini dinlendiren bir yakınlık hissetmen mümkün.",
-          "kariyer": "Birikmiş belgeleri ve detay isteyen görevleri düzenlemek adına verimli bir gün geçirebilirsin. Eski projelerin üzerinden geçip eksikleri kapattığında yeni adımlar için zihninde ferah bir alan açılacaktır.",
-          "saglik": "Günün hareketli temposunda zihnini yormamak için kısa mola zamanları yaratabilirsin. Akşam saatlerinde dingin bir ritme geçmek içsel dengeni korumana yardımcı olur."
         }
       }
     }
